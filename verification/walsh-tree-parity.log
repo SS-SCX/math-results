@@ -1,0 +1,5 @@
+'Walsh.walsh_log_div_sqrt_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Walsh.walsh_signedRelative_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Walsh.walsh_ratio_tendsto_of_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Walsh.walsh_diameter_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Walsh.walsh_central_bicentral' depends on axioms: [propext, Classical.choice, Quot.sound]

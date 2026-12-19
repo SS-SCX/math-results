@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Maksa.unitEq_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maksa.unitEq_localAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maksa.extendSolution_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maksa.extendSolution_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maksa.extendSolution_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maksa.unitEq_iff_existsUnique_derivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maksa.weightedUnitEquation_iff_existsUnique_derivation' depends on axioms: [propext, Classical.choice, Quot.sound]

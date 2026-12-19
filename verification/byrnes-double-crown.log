@@ -1,0 +1,15 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking CoversRank
+Checking Triangle
+Checking Projection
+Checking LocalLattice
+Checking Principal
+Checking Scope
+'Byrnes.CrownAt.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Byrnes.CrownAt.nonincidences' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ByrnesMain
+'Byrnes.double_crown_iff_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Byrnes.modular_of_crown_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Byrnes.byrnes_all_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Byrnes.byrnes_modular_all_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified all seven modules and six terminal axiom reports.

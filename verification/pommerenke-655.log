@@ -1,0 +1,54 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking CantorGeometry
+'Pommerenke.cantorPoint_closedEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.cantorCylinder_dist_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.cantorHomeo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.angle_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.angle_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CantorPolarEnergy
+'Pommerenke.logEnergyKernel_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.logEnergyKernel_toReal_off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.logEnergy_ge_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.cantorSet_isLogPolar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.logEnergyInfimum_eq_top_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.cantorSet_unitDiskLogCapacity_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CantorSize
+'Pommerenke.cantorSet_logarithmicHausdorff_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PositiveLogAtom
+'Pommerenke.logAtom_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.logAtom_poisson_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.logAtom_re_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.weightedLogSum_deriv_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.weightedLogSum_abs_im_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.PositiveLogBlock.ofWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.logAtomDen_sq_norm_on_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.logAtom_re_close_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.logAtom_re_far_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AtomicApproximation
+'Pommerenke.cantor_block_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ResidualIteration
+'Pommerenke.cantor_real_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StarlikeLogLift
+'Pommerenke.starlikeMap_radial_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.logLift_secant_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.logLift_secant_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.starlikeMap_injOn_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.angleAt_slope_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.angleAt_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.angleSelector_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.selectedLogRadius_strictMonoOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.starlikeMap_smul_mem_openImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.starlikeMap_starConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.boundaryAngle_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.starlikeMap_boundary_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.boundaryAngle_ae_deriv_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CylinderData
+'Pommerenke.binaryValue_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.binaryValue_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.cantorDatum_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pommerenke.cantorDatum_firstOne_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InfiniteImageLength
+'Pommerenke.cantor_image_Hausdorff_one_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Pommerenke
+'Pommerenke.pommerenke_problem_6_55_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pommerenke Problem 6.55 clean replay verified.

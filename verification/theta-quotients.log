@@ -1,0 +1,20 @@
+Toolchain: leanprover/lean4:v4.19.0
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking dependency Mathlib/Analysis/SpecialFunctions/Complex/Analytic.lean
+Checking Difference.lean
+Checking MeanValue.lean
+Checking Sparse.lean
+Checking Ratio.lean
+Checking Jacobi.lean
+Checking Counterexamples.lean
+'ThetaRatios.DRZ_1_1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Conventional.lean
+'ThetaRatios.DRZ_Fourier_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaRatios.DRZ_Fourier_false_on_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Regions.lean
+'ThetaRatios.DRZ_Fourier_counterexample_regions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Logarithm.lean
+'ThetaRatios.log_jacobi_witness_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaRatios.Chouikha_log_Fourier_false_on_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 9 project modules and 6 standard-axiom audits.

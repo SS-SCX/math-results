@@ -1,0 +1,46 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking WuUnitaryTracking
+'WuTakahashi.unitary_tracking_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuL2Model
+'WuTakahashi.permutationL2_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.synthesisL2_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.ext_L2_basisVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuWeightedShift
+'WuTakahashi.weightedShift_basisVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.reducesBilateral_of_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuSummableTail
+'WuTakahashi.summable_defect_tail_reduces_bilateral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuCycleGeometry
+'WuTakahashi.CycleWindows.label_rotate_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.CycleWindows.unitary_apply_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuTakahashiGreedyState
+'WuTakahashi.crossingAngle_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.greedyState_base_eventually_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuTakahashiGreedyRows
+'WuTakahashi.coordinateRow_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.coordinateRow_step_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.greedyRayRow_temporally_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuTakahashiGreedyBilateral
+'WuTakahashi.bilateralGreedyRow_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.exists_bilateral_real_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuCycleCompression
+'WuTakahashi.CycleWindows.embedding_is_oneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuCyclePurePoint
+'WuTakahashi.CycleWindows.unitary_purePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuNonsummableAssembly
+'WuTakahashi.nonsummable_tails_have_finite_cycle_one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuNoPurePointOrbit
+'WuTakahashi.ReducesBilateral.not_purePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuClassification
+'WuTakahashi.nonsummable_tails_have_purePoint_one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.oneStep_finite_cycle_iff_both_nonsummable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuTelescopingScalar
+'WuTakahashi.telescopingWeight_divergent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.rho_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuTelescopingOperator
+'WuTakahashi.Ttel_C11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.Ttel_strict_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.Ttel_cnu' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuQuestion51Counterexample
+'WuTakahashi.WuTakahashi_question51_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified 16 clean modules and 6 theorem axiom lists.

@@ -1,0 +1,50 @@
+Lean version 4.19.0; mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+Checking SteinhausGeometry.lean
+'SteinhausC15.psi_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.vertex_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.center_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinhausTiling.lean
+'SteinhausC15.center_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.vertex_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.tiling_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinhausPartition.lean
+'SteinhausC15.tiling_pairwise_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinhausSize.lean
+'SteinhausC15.compact_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.tile_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinhausLocal.lean
+'SteinhausC15.locallyFiniteOnCompacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.center_nonconvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinhausVolume.lean
+'SteinhausC15.vertexTile_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.centerTile_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.vertexTile_volume_toReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.centerTile_volume_toReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.volume_closed_horizontal_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.integral_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinhausSeam.lean
+'SteinhausC15.hausdorffOne_le_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.seamChart_mem_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.seam_path_dist_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinhausPerimeter.lean
+'SteinhausC15.vertex_frontier_subset_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.center_frontier_subset_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.vertex_perimeter_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.center_perimeter_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinhausMeasureTransport.lean
+'SteinhausC15.volume_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinhausC15.hausdorff_frontier_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinhausC15.lean
+'SteinhausC15.steinhaus_C15_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean theorem-module replay passed.

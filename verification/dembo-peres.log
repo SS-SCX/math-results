@@ -1,0 +1,35 @@
+Lean version 4.19.0; mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+Checking DemboBaire.lean
+'DemboPeres.irrationalParameters_not_fsigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DemboMixture.lean
+'DemboPeres.continuous_geometric_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DemboPeres.mix_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DemboMarkerSet.lean
+'DemboPeres.marker_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DemboPeres.cond_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DemboApprox.lean
+'DemboPeres.adjusted_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DemboPeres.approximate_marker_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DemboPath.lean
+'DemboPeres.markerPath_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DemboPeres.markerPath_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DemboFirstHit.lean
+'DemboPeres.hitTest_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DemboCanonicalIID.lean
+'DemboPeres.canonical_iid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DemboEndpoint.lean
+'DemboPeres.demboPeres_L1_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DemboPeres.demboPeres_L1_counterexample_with_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DemboReal.lean
+'DemboPeres.realModel_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DemboPeres.demboPeres_real_L1_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean theorem-module replay passed.

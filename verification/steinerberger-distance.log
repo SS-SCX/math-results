@@ -1,0 +1,7 @@
+'SteinerbergerVariance.shellVariance_hasDerivWithinAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.capped_variance_minimizers_are_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.continuousOn_shellVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.shellVariance_has_global_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.exists_global_capped_minimizer_shell_dge3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

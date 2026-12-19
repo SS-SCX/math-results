@@ -1,0 +1,315 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking CompactPacketStates
+'SheppStratified.measurable_liveClosedFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.measurable_closedFiberState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.measurable_finitePacketState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.measurable_rawRadiusCloudState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.mem_rawRadiusCloudState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.rawRadiusCloudState_antitone_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.rawRadiusCloudState_cemetery_of_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.measurable_refineIntoCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.stateSet_refineIntoCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppSumAsymptotics
+'SheppStratified.harmonic_sum_abs_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.log_harmonic_sum_abs_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.summable_logRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppAvoidProbabilities
+'SheppStratified.avoidEvent_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.avoidEvent_inter_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.avoidEvent_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppAxialLens
+'SheppStratified.axialBall_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.axial_lens_measure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppCovarianceBound
+'SheppStratified.covariance_factor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.covariance_product_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppCoverEvents
+'SheppStratified.coverConfigurations_isOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.tailCoverEvent_eq_iUnion_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_measurableSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppShrink
+'SheppStratified.shrink_single_hit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.shrink_single_hit_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppOrthogonalChart
+'SheppStratified.lpTwo_toProd_volumePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.normalContinuousEquiv_volumePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppScaleBase
+'SheppStratified.ScaleData.measurable_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.G_eq_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.exp_G_le_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ZhouSection4
+'Shepp.Section4.association_decoupling_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shepp.Section4.paperSharedNoiseResistance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shepp.Section4.paperSharedNonextinction_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppCoverMoments
+'SheppStratified.residual_first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.residual_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.normResidualMass_zero_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppCoverTail
+'SheppStratified.coversEveryTail_tail_measurableSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_eq_zero_of_uniform_finite_cover_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppEuclidLens
+'SheppStratified.displacementChart_axial_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.local_axial_lens_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.local_lens_volume_of_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppPointCoverage
+'SheppStratified.coversEveryTail_iUnion_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_singleton_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.A_tendsto_atTop_of_J_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_singleton_eq_one_of_late_proportional_hits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppScaleAtom
+'SheppStratified.lintegral_gamma_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.J_le_atom_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.atom_tsum_top_of_J_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppSuffAnchorEstimates
+'SheppStratified.ScaleData.retain_shrunk_prior_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.retain_shrunk_current_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ZhouGenericPoisson
+'Shepp.Section3.poissonCloudMeasure_cloudAvoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shepp.Section3.finiteCloudMeasure_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shepp.Section5.positivelyAssociated_poissonCloudMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shepp.Section5.positivelyAssociated_finiteCloudMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppNecBound
+'SheppStratified.pair_miss_ratio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.finite_cover_le_one_sub_inv_of_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppFacetGeometry
+'SheppStratified.facet_stratum_uniform_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.facet_single_ball_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.facet_lens_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppHalfspaceLens
+'SheppStratified.tangentPlane_volume_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.tangentHalfspace_ball_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.tangentHalfspace_lens' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppSmoothErrors
+'SheppStratified.shifted_ball_diff_volumeReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.tangentSlab_volume_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppLowerNet
+'SheppStratified.separated_card_mul_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.exists_finite_net_from_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppLogProfile
+'SheppStratified.exp_neg_image_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.integrable_logProfile_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.integrable_exp_rpow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppScalePackets
+'SheppStratified.ScaleData.cut_slope_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.packetWeight_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.packet_tsum_top_of_J_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RawCloudLaws
+'SheppStratified.rawCloudLaw_positiveAssociation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.rawCloudLaw_point_uncovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.rawCloudLaw_kill_ge_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppSharedPath
+'SheppStratified.populationFromPath_map_eq_sharedPopulationLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ZhouReserve
+'Shepp.Section6.reserveCount_eq_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shepp.Section6.summable_reserve_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppTangentGraph
+'SheppStratified.tangentProj_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.UniformTangentGraph.point_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.UniformTangentGraph.local_domain_disagreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.UniformTangentGraph.small_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppDenseProbability
+'SheppStratified.finiteCoverFailure_real_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppJLogCriterion
+'SheppStratified.ScaleData.integrable_actual_cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.J_top_iff_of_log_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppDyadicPotentialBase
+'SheppStratified.ScaleData.G_antitone_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.dyadic_annuli_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.dyadic_annuli_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.lintegral_dyadic_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppRetainedWeights
+'SheppStratified.weighted_exponential_tsum_top_of_removed_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.ScaleData.weighted_retained_atom_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.weighted_retained_hazard_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppCellPath
+'SheppStratified.LocalCellSchedule.stateSet_localResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.LocalCellSchedule.measurableSet_aliveEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.LocalCellSchedule.iUnion_stateSet_localResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.LocalCellSchedule.measure_aliveEvent_le_exp_earlierInnerMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.LocalCellSchedule.lintegral_liveCellCount_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppReserveOverflow
+'Shepp.Section6.countPrefix_mgf_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shepp.Section6.ae_eventually_reserved_totalCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppHolderCharts
+'SheppStratified.graph_power_bound_of_fderiv_holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.UniformTangentGraph.ofHolderCharts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppSmoothLens
+'SheppStratified.UniformTangentGraph.one_ball_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.UniformTangentGraph.two_ball_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppAsymptoticGeometry
+'SheppStratified.power_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.subtractive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.exists_log_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppRadialPotential
+'SheppStratified.ScaleData.dyadic_reference_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.radial_potential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppLabelledSufficiency
+'SheppStratified.LocalCellSchedule.lintegral_labelledPopulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.LocalCellSchedule.labelledPopulation_liveMass_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.LocalCellSchedule.labelledPopulation_alive_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.LocalCellSchedule.labelledKernel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.LocalCellSchedule.labelledTransition_cemetery_of_parent_covered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.LocalCellSchedule.labelledMean_eq_earlierExpectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.LocalCellSchedule.labelledKernel_kill_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.LocalCellSchedule.finiteTime_globalResidual_empty_of_anchor_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppRankCoupling
+'SheppStratified.infiniteIID_map_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ranked_cloud_limsup_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.expIntegral_eq_top_of_bounded_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.rankedFlatCentres_preserves_iid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.rankedFlatCentres_joint_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.flatIID_nested_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.independentPairCloud_interleave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.rankMasterLaw_typeCloud_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.iid_allTail_cover_of_reserved_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppReserveWeights
+'SheppStratified.ScaleData.removedMass_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.reserved_dyadic_hazard_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppHarmonicLogLog
+'SheppStratified.ScaleData.mass_sum_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.J_top_iff_harmonic_loglog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.J_top_iff_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppAhlforsPair
+'SheppStratified.radial_zero_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.radialUpper_no_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.radialUpper_pair_potential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppSingletonMask
+'SheppStratified.poissonType_singleRawPath_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.poissonType_maskClouds_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.poissonType_allTail_of_masked_finiteCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppNormalizedReserve
+'SheppStratified.ScaleData.packet_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.normalized_reserved_dyadic_hazard_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppSparseNec
+'SheppStratified.ScaleData.finite_exp_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_eq_zero_of_sparse_lens' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppHighMoments
+'SheppStratified.ScaleData.J_lower_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.eventually_radius_below_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.ScaleData.summable_radius_high_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppDenseCover
+'SheppStratified.ScaleData.frequently_polynomial_radius_of_nonSummable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.coversEveryTail_eq_one_of_nonSummable_high_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppLocalLensNec
+'SheppStratified.coversEveryTail_eq_zero_of_localLens' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppFacetNec
+'SheppStratified.coversEveryTail_eq_zero_of_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.withinMeasure_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.facetHitCoefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.exists_facetLocalLens' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppFacetPatches
+'SheppStratified.facetStratum_eq_iUnion_compactPatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_facetBody_eq_one_of_compactPatches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.coversEveryTail_single_facet_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppSmoothNec
+'SheppStratified.UniformTangentGraph.one_ball_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.UniformTangentGraph.two_ball_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_eq_zero_of_tangentGraphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppAhlforsTransport
+'SheppStratified.patchLaw_radialUpper_of_inverseLipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.patchLaw_radialLower_of_Lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppBallAhlfors
+'SheppStratified.closedBallLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.closedBallLaw_radialLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.closedBallLaw_radialUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppDenseGeometries
+'SheppStratified.coversEveryTail_eq_one_dense_tangentGraphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_eq_one_dense_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppDyadicCells
+'SheppStratified.dyadicCellSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.eligibleDyadic_card_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.dyadicCell_dist_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.exists_normalized_euclidean_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppInteriorGeometry
+'SheppStratified.unrestricted_lens_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_eq_zero_of_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppFacetAhlfors
+'SheppStratified.facetBallLaw_ahlfors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.facetStratum_countable_ball_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.facetStratum_subsingleton_of_zero_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppScaleAlignedCells
+'SheppStratified.exists_scale_aligned_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppFacetWholeNec
+'SheppStratified.coversEveryTail_eq_zero_of_finite_facet_stratum_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppCompactSufficiency
+'SheppStratified.sparse_cover_every_tail_of_local_ball_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.coversEveryTail_eq_one_of_facet_stratum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_eq_one_of_tangentGraphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppFacetGlobal
+'SheppStratified.facet_exists_positive_stratum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.facetBody_criterion_of_compactBallSufficiency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppInteriorFinal
+'SheppStratified.coversEveryTail_eq_one_of_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_interior_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppFinalFacet
+'SheppStratified.coversEveryTail_facetBody_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_facetBody_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_facet_stratum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_tangentGraphs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppHarmonicFacet
+'SheppStratified.coversEveryTail_facetBody_normalized_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_facetBody_harmonic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppSmoothAtlas
+'SheppStratified.CompactUniformBoundaryAtlas.patch_ahlfors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_domain_probability_of_atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SheppLocalBoundaryPatches
+'SheppStratified.CompactUniformBoundaryAtlas.ofLocalPatches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_domain_probability_of_local_boundary_patches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppSmoothHarmonic
+'SheppStratified.coversEveryTail_domain_harmonic_iff_of_atlas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SheppSmoothLocalHarmonic
+'SheppStratified.coversEveryTail_domain_harmonic_iff_of_local_boundary_patches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Verified 69 clean modules and 10 theorem axiom lists.

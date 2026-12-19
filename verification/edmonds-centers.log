@@ -1,0 +1,39 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking EdmondsWalshCertificate
+'EdmondsWalsh.rawEdgeSq_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsWalsh.rawDual_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsWalsh.rawNormalSq_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsWalsh.distanceTable_facets_not_congruent' depends on axioms: [propext, Quot.sound]
+Checking EdmondsWalshGeometry
+'EdmondsWalsh.vertex_affineIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsWalsh.opposite_facets_not_congruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsWalshBaryCertificate
+'EdmondsWalsh.rawMatrix_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsIncenterGeneric
+'EdmondsWalsh.incenter_from_uniform_normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsV3Counterexample
+'EdmondsWalsh.centroid_is_unique_incenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsWalsh.version3_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsPolynomialIsolator
+'EdmondsPolynomial.finite_array_isolator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsPolynomial.exponent_le_of_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsV2DetectingCore
+'EdmondsPolynomial.center_coincidence_iff_metricTransitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsV2PolynomialPackaging
+'EdmondsPolynomial.center_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsPolynomial.center_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsPolynomial.center_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsPolynomial.eval_centerPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsV2DeletedFacets
+'EdmondsPolynomial.center_coincidence_iff_deletedEquifacetal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsV2FinitePolynomialFamily
+'EdmondsPolynomial.version2_finite_polynomial_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsV3PowerPerimeters
+'EdmondsWalsh.vertex_power_perimeters_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsV2OrbitSpan
+'EdmondsPolynomial.orbitInd_mem_scoreSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsPolynomial.scoreSpan_eq_fixedCoeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdmondsV2OrbitRank
+'EdmondsPolynomial.centerSpan_eq_zeroSumFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdmondsPolynomial.finrank_centerSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified 13 clean modules and 7 theorem axiom lists.

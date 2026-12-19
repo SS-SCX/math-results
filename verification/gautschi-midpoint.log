@@ -1,0 +1,26 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking GautschiWitness
+'GautschiMidpoint.not_antitone_original_positive_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GautschiPolygamma
+'GautschiMidpoint.hasDerivAt_trigamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GautschiCurvatureAlgebra
+'GautschiMidpoint.curvatureCore_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GautschiCurvature
+'GautschiMidpoint.defect_second_pos_of_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GautschiMidpoint.defect_strictConvex_of_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GautschiPositiveTail
+'GautschiMidpoint.midpoint_defect_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GautschiMidpoint.midpoint_defect_le_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GautschiMidpoint.tendsto_midpoint_defect_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GautschiEndpoint
+'GautschiMidpoint.deriv_defect_right_limit_of_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GautschiMidpoint.exact_positive_rational_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GautschiFinal
+'GautschiMidpoint.full_midpoint_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GautschiMidpoint.low_order_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GautschiMidpoint.originalDefect_eq_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GautschiMidpoint.original_2000_counterexample_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GautschiMidpoint.original_2006_not_completely_monotone_even_on_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Verified 7 clean modules and 5 theorem axiom lists.

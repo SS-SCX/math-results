@@ -1,0 +1,245 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking HeatRowExtension
+'AldousTowsner.heatRow_sq_dist_from_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.compatibleRows_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.extendedHeatRow_continuousOn_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.extendedHeatRow_semigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking L2Pullback
+'AldousTowsner.l2_cross_covariance_of_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.l2_row_mean_of_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OriginalRows
+'AldousTowsner.originalHeatRow_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalHeatRow_sq_norm_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RowIntegralOperator
+'AldousTowsner.rowIntegralOperator_coe_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.rowIntegralOperator_diff_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OriginalKernelOperator
+'AldousTowsner.originalKernelOperator_coe_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalKernelOperator_continuousOn_of_continuousOn_L2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AldousTowsner.nonnegative_realL2_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking KernelCoupling
+'AldousTowsner.kernelCouplingLaw_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.kernelCouplingLaw_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.kernelCouplingLaw_integrable_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MarkovOperator
+'AldousTowsner.originalKernelOperator_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalKernelOperator_selfAdj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalKernelOperator_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OriginalCK
+'AldousTowsner.originalHeatRow_chapmanKolmogorov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalKernelOperator_chapmanKolmogorov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalHeatRow_diagonal_of_diagonalCK' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OriginalHeatClock
+'AldousTowsner.originalHeatClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalHeatRow_rational_compatible_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalHeatRow_off_diagonal_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NormalStateTopology
+'AldousTowsner.normalRowsSet_isGδ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.normalRowsSet_conull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.polishSpace_of_iInter_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.normalRowsSet_polish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.conull_subtype_comap_openPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.conull_subtype_comap_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.posRatReal_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.mem_normalRowsSet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.normalRowsSet_exists_complete_compatible_metric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ClippedRowMetric
+'AldousTowsner.clippedRowDistance_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.clippedRowDistance_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.clippedRowDistance_sq_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.clippedRowDistance_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.clippedRowDistance_tendsto_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.isOpen_iff_clippedRowDistance_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.clippedRowMetric_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.clippedRowDistance_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.dyadicRowTime_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.cofinalRowTopologies_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ClosedRowSupport
+'AldousTowsner.closedRowSupport_conull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.closedRowSupportLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.closedRowSupportLaw_openPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.closedRowSupport_map_subset_of_ae_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.closure_conull_rowImage_eq_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.rowLift_map_eq_supportLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.closedRowSupport_polish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.map_restrict_conull_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.exists_supportRowLift_of_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.support_rowCoordinates_closedEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.support_clippedRowMetric_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OriginalRowSupport
+'AldousTowsner.originalRowLift_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalSupportRow_jointAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalSupportRow_pullback_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MeasuredHeatKernel
+'AldousTowsner.measuredHeatKernel_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredHeatKernel_row_barycenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OriginalMeasuredRows
+'AldousTowsner.originalMeasuredHeatRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalMeasuredHeatRows_density_offdiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalMeasuredHeatRows_density_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HeatGap
+'AldousTowsner.rowPhi_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.norm_sub_sq_le_rowGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.norm_sub_le_rowGap_young' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.integral_rowGap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.integral_norm_sub_le_of_jensen_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TimeZeroRows
+'AldousTowsner.tendsto_mean_deviation_of_jensen_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.tendsto_gap_at_normal_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.tendsto_row_coordinate_mean_at_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MeasuredHeatContinuity
+'AldousTowsner.measuredHeatResponse_bounded_continuousAt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredHeatGap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredHeatRow_time_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HeatKernelSemigroup
+'AldousTowsner.measuredHeatKernel_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredHeatKernel_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking KernelGap
+'AldousTowsner.row_gap_monotone_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.row_gap_integrable_and_expected_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.row_gap_expected_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakRows
+'AldousTowsner.tendsto_integral_test_of_coordinate_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking JointZeroFeller
+'AldousTowsner.tendsto_kernel_test_at_normal_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.kernel_test_continuousWithinAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MeasuredNormalFeller
+'AldousTowsner.measuredNormalStates_conull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalStates_polish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredHeatResponse_joint_at_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NormalSubtypeFeller
+'AldousTowsner.restrictKernelToStates_map_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.restrictKernelToStates_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.restrictKernelToStates_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.restrictKernelToStates_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalStates_measurableSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalKernel_conull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalKernel_map_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalKernel_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalKernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalKernel_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalKernel_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalJensenGap_eq_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalResponse_joint_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalResponse_joint_at_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalResponse_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalLaw_map_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalLaw_openPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalKernel_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SeparableHeatRealization
+'AldousTowsner.separable_original_joint_feller' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OriginalArrayLaws
+'AldousTowsner.finitePi_evalPair_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.finite_heatArray_laws_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NormalArrayLaws
+'AldousTowsner.originalNormalLaw_val_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.finite_heatArray_laws_preserved_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CoherentGramRepair
+'AldousTowsner.coherentOriginalHeatData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.coherentHeatGram_diagonal_from_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CountableKernelSigma
+'AldousTowsner.exists_countable_generators_of_measurableSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.exists_countablyGenerated_subSigma_kernels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CountableKernelSigmaL2
+'AldousTowsner.exists_countablyGenerated_subSigma_L2_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.kernelProbability_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.kernelTrim_ae_iff_of_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.positiveRatKernelTime_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.kernelProductSigma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.kernelProduct_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.exists_measurableRepresentative_of_L2_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CoarseHeatTransport
+'AldousTowsner.kernel_trim_id_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.rawHeatData_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.rawHeat_trim_external_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.rawHeatData_trim_L2_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CoarseHeatExistence
+'AldousTowsner.exists_coarsened_heat_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CoarseArrayLaws
+'AldousTowsner.finiteDensityArray_laws_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ArbitraryHeatRealization
+'AldousTowsner.arbitrary_original_joint_feller_and_arrays' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FiniteMarkovCylinder
+'AldousTowsner.Kolmogorov.finiteMarkovKernel_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.Kolmogorov.finiteMarkovKernel_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking KolmogorovCylinderCompact
+'AldousTowsner.Kolmogorov.countablyCompact_closedCompactCylinders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking KolmogorovExtensionPort
+'AldousTowsner.Kolmogorov.isProjectiveLimit_projectiveLimitPolish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking AllTimeMarkovProcess
+'AldousTowsner.Kolmogorov.markovPathLaw_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.Kolmogorov.markovTrajectoryKernel_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.Kolmogorov.markovPathLaw_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalNormalStartPathLaw_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalNormalStartPathLaw_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.originalNormalProcess_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ArbitraryFullProcessRealization
+'AldousTowsner.arbitrary_original_joint_feller_arrays_and_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking HeatTotalVariation
+'AldousTowsner.measuredHeatKernel_totalVariation_at_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NormalKernelQualities
+'AldousTowsner.measuredNormalLaw_full_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalDensity_jointAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalKernel_density_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalKernel_totalVariation_at_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CoupledCanonicity
+'AldousTowsner.positiveRationalTime_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.realGram_dist_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.matchedSamples_rowDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.matchedSamples_clippedDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.exists_isometryEquiv_of_dense_pairwise_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.dense_isometryEquiv_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measurePreserving_of_sample_empirical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.denseRange_of_empiricalTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.matchedSamples_density_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.rowSupportMetric_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.exists_coupled_support_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.map_withDensity_of_measurePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.coupled_complete_heat_support_canonicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.rowJensenGap_eq_of_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.normalRowsSet_mem_iff_of_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CanonicityProbability
+'AldousTowsner.empiricalProb_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.empiricalProb_measure_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.iid_product_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.iid_product_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.ae_empirical_probability_of_iid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.ae_empiricalTests_of_iid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.ae_empiricalTests_infinitePi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.tendsto_probability_of_finite_basic_opens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.empiricalTests_of_finite_basic_opens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.exists_coupling_from_disintegration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.exists_coupling_of_common_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.exists_empirical_matches_of_common_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CanonicityFinal
+'AldousTowsner.original_heat_canonicity_of_equal_finite_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.original_finite_laws_force_equal_infinite_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AldousTowsner.law_eq_of_finset_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.sampledGramArray_law_eq_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.canonicalHeatRowMatch_of_common_infinite_array' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AldousTowsner.canonicalHeatRowMatch_of_common_finite_arrays' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ArbitraryCanonicity
+'AldousTowsner.measure_transport_to_subtype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.measuredNormalStates_eq_NormalRowsForGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AldousTowsner.original_models_isometric_of_equal_finite_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AldousTowsner.arbitrary_raw_heat_canonicity_of_equal_finite_arrays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Verified 45 clean modules and 14 theorem axiom lists.

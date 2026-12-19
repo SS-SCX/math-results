@@ -15,24 +15,25 @@ This repository collects mathematical manuscripts and Lean verification material
 
 ## Additional manuscripts and Lean sources
 
-| Result | Public archive | Verification scope |
-| --- | --- | --- |
-| Jacobi theta quotient counterexamples | [Download](theta-quotients.zip) | Certified counterexamples to the four stated monotonicity claims; see the exact parameter ranges. |
-| Sharp depth of iterated Turán inequalities | [Download](sharp-turan.zip) | The LP+ formulation: depth-three nonnegativity and a depth-four counterexample. |
-| Pólya’s planar centroidal inertia inequality | [Download](polya-inertia.zip) | Planar inequality and its equality case. |
-| Pommerenke Problem 6.55 | [Download](pommerenke-655.zip) | Exact counterexample to the stated boundary-image assertion, not arbitrary polar-set interpolation. |
-| Walsh’s diameter parity for unlabeled trees | [Download](walsh-tree-parity.zip) | Ratio of the two diameter parity counts tends to one for unrestricted finite unrooted trees. |
-| Byrnes’s differential-poset lattice criterion | [Download](byrnes-double-crown.zip) | The criterion uses cover-preserving stacked double crowns. |
-| Schneider’s higher-order difference-body inequality in dimension three | [Download](schneider-petty-3d.zip) | Three-dimensional Schneider and Petty statements, including their equality cases; not a claim in all dimensions. |
-| Wu–Takahashi Question 5.1 | [Download](wu-takahashi.zip) | An actual one-step pure-point unitary extension; no all-powers dilation is asserted. |
-| Dembo–Peres Lebesgue L¹ endpoint | [Download](dembo-peres.zip) | See the exact probability and approximation statements in the Lean sources. |
-| Maksa’s weighted functional equation | [Download](maksa-weighted.zip) | Closed-interval equivalence with a unique Leibniz derivation; the distinct unweighted problem is not certified here. |
-| Steinhaus Problem C15 | [Download](steinhaus-c15.zip) | An exact polygonal tiling construction and the corresponding comparison. |
-| Gautschi midpoint-defect counterexamples | [Download](gautschi-midpoint.zip) | Unrestricted historical statements are refuted; higher-order remarks are not claimed to be formalized. |
-| Edmonds’s simplex center problems | [Download](edmonds-centers.zip) | Certified V2 and V3 endpoints; not every shorter-list or low-dimensional claim in the paper. |
-| Stratified Shepp random covering | [Download](shepp-covering.zip) | Polyhedral and quantitatively charted endpoints; not the independent torus scope. |
-| Orthogonal comass amplification | [Download](orthogonal-comass.zip) | Certified growth rate and weighted upper bounds; not the sharper manuscript denominator. |
-| Aldous–Towsner heat-row realization | [Download](aldous-towsner.zip) | Certified Feller and sampled-array theorem; not every separate canonicity or path-process argument. |
+| Result | Manuscript | Lean sources | Replay log | Verification scope |
+| --- | --- | --- | --- | --- |
+| Jacobi theta quotient counterexamples | [PDF](papers/theta-quotients.pdf) | [Source](theta-quotients.zip) | [Log](verification/theta-quotients.log) | Certified counterexamples to the four stated monotonicity claims; see the exact parameter ranges. |
+| Sharp depth of iterated Turán inequalities | [PDF](papers/sharp-turan.pdf) | [Source](sharp-turan.zip) | [Log](verification/sharp-turan.log) | The LP+ formulation: depth-three nonnegativity and a depth-four counterexample. |
+| Pólya’s planar centroidal inertia inequality | [PDF](papers/polya-inertia.pdf) | [Source](polya-inertia.zip) | [Log](verification/polya-inertia.log) | Planar inequality and its equality case. |
+| Pommerenke Problem 6.55 | [PDF](papers/pommerenke-655.pdf) | [Source](pommerenke-655.zip), [replay package](verification/pommerenke-655-replay.zip) | [Log](verification/pommerenke-655.log) | Exact counterexample to the stated boundary-image assertion, not arbitrary polar-set interpolation. |
+| Walsh’s diameter parity for unlabeled trees | [PDF](papers/walsh-tree-parity.pdf) | [Source](walsh-tree-parity.zip) | [Log](verification/walsh-tree-parity.log) | Ratio of the two diameter parity counts tends to one for unrestricted finite unrooted trees. |
+| Byrnes’s differential-poset lattice criterion | [PDF](papers/byrnes-double-crown.pdf) | [Source](byrnes-double-crown.zip) | [Log](verification/byrnes-double-crown.log) | The criterion uses cover-preserving stacked double crowns. |
+| Schneider’s higher-order difference-body inequality in dimension three | [PDF](papers/schneider-petty-3d.pdf) | [Source](schneider-petty-3d.zip) | [Log](verification/schneider-petty-3d.log) | Three-dimensional Schneider and Petty statements and equality cases. The PDF also discusses applications outside the checked statements. |
+| Wu–Takahashi Question 5.1 | [PDF](papers/wu-takahashi.pdf) | [Source](wu-takahashi.zip) | [Log](verification/wu-takahashi.log) | An actual one-step pure-point unitary extension; no all-powers dilation is asserted. |
+| Dembo–Peres Lebesgue L¹ endpoint | [PDF](papers/dembo-peres.pdf) | [Source](dembo-peres.zip) | [Log](verification/dembo-peres.log) | See the exact probability and approximation statements in the Lean sources. |
+| Maksa’s weighted functional equation | [PDF](papers/maksa-weighted.pdf) | [Source](maksa-weighted.zip) | [Log](verification/maksa-weighted.log) | Closed-interval equivalence with a unique Leibniz derivation; the distinct unweighted problem is not certified here. |
+| Steinhaus Problem C15 | [PDF](papers/steinhaus-c15.pdf) | [Source](steinhaus-c15.zip) | [Log](verification/steinhaus-c15.log) | An exact polygonal tiling construction and the corresponding comparison. |
+| Gautschi midpoint-defect counterexamples | [PDF](papers/gautschi-midpoint.pdf) | [Source](gautschi-midpoint.zip) | [Log](verification/gautschi-midpoint.log) | Unrestricted historical statements are refuted; higher-order remarks are not claimed to be formalized. |
+| Edmonds’s simplex center problems | [PDF](papers/edmonds-centers.pdf) | [Source](edmonds-centers.zip) | [Log](verification/edmonds-centers.log) | Certified V2 and V3 endpoints; not every shorter-list or low-dimensional claim in the paper. |
+| Stratified Shepp random covering | [PDF](papers/shepp-covering.pdf) | [Source](shepp-covering.zip) | [Log](verification/shepp-covering.log) | Polyhedral and quantitatively charted endpoints; not the independent torus scope. |
+| Orthogonal comass amplification | [PDF](papers/orthogonal-comass.pdf) | [Source](orthogonal-comass.zip) | [Log](verification/orthogonal-comass.log) | Certified growth rate and weighted upper bounds; not the sharper manuscript denominator. |
+| Aldous–Towsner heat-row realization | [PDF](papers/aldous-towsner.pdf) | [Source](aldous-towsner.zip), [expanded source](verification/aldous-towsner-expanded.zip) | [Log](verification/aldous-towsner.log) | The expanded archive also certifies product-space starting laws and canonicity; not natural-filtration conditional expectation or sample-path regularity. |
+| Steinerberger's distance-variance problem | [PDF](papers/steinerberger-distance.pdf) | [Partial source](verification/steinerberger-distance-core.zip) | [Log](verification/steinerberger-distance.log) | Shell form and existence in dimensions at least three, and first variation. The optimal radius, uniqueness, dimension threshold, and dimensions one and two are not Lean-certified here. |
 
 ## Reproduction
 

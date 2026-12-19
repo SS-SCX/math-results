@@ -1,0 +1,384 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking BodyCore
+'PolyaInertia.area_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.parallel_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.body_parallel_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.centroid_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsEdges
+'PolyaInertia.Sachs.edge_moment_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.edge_arclength_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.insert_ear_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.corridor_entry_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.convex_union_across_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.ear_two_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.collinear_edges_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.triangle_edge_moment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.focal_sum_ellipse_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.constrained_ellipse_ear_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.finite_constraints_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.choose_ear_across_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.triangle_edge_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.triangle_edge_moment_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.three_point_weighted_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.ellipse_ear_lt_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.ellipse_ear_le_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.upper_semicircle_strict_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.upper_arc_strict_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.ellipse_two_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.arclength_segment_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.segment_boundaryMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.boundary_parallel_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.three_edge_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.three_edge_cubic_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsTangentApex
+'PolyaInertia.Sachs.apex_mem_tangentHalfspaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.apex_on_tangents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.apex_edge_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsAngularGap
+'PolyaInertia.Sachs.AngularGap.cos_le_nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.AngularGap.width_lt_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Erosion
+<local-build>/polya-final-dec17/src/Erosion.lean:16:0: warning: automatically included section variable(s) unused in theorem 'PolyaInertia.mem_erode_iff_closedBall_subset':
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<local-build>/polya-final-dec17/src/Erosion.lean:31:0: warning: automatically included section variable(s) unused in theorem 'PolyaInertia.erode_antitone':
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<local-build>/polya-final-dec17/src/Erosion.lean:38:0: warning: automatically included section variable(s) unused in theorem 'PolyaInertia.isClosed_erode':
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<local-build>/polya-final-dec17/src/Erosion.lean:54:0: warning: automatically included section variable(s) unused in theorem 'PolyaInertia.closedBall_subset_erode':
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'PolyaInertia.isCompact_erode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.erode_nonempty_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.erode_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.inner_homothety_subset_erode' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ErosionLevels
+'PolyaInertia.erode_erode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.frontier_erode_eq_infDist_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Body.exists_final_erosion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BodyDilation
+'PolyaInertia.hausdorff_perimeter_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.perimeter_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.closedBall_subset_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.affine_homothety_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ErosionDilation
+<local-build>/polya-final-dec17/src/ErosionDilation.lean:79:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PolyaInertia.erode_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.erode_sandwich_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BoundaryProjection
+'PolyaInertia.dominates_mapped_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.exists_nearest_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.exists_support_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.exists_frontier_along_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.hausdorff_perimeter_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Isoperimetric/Basic
+Checking Isoperimetric/PrekopaLeindler
+Checking PettyPlanarBM
+'Schneider.planar_brunn_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AreaConcavity
+'PolyaInertia.area_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.erode_area_sqrt_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BodyVolumeTendsto
+'PolyaInertia.area_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.dilation_sandwich_volume_integral_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TangentialSupport
+'PolyaInertia.body_eq_of_subset_and_area_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.exact_homothetic_erosion_of_quadratic_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.support_tangent_of_homothetic_erosion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.isCompact_contactNormals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.contact_halfspace_rep_of_one_homothetic_erosion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SachsAngularContacts
+'PolyaInertia.Sachs.AngularPeriodic.exists_gap_of_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.normal_image_angularContacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsVertex
+'PolyaInertia.Sachs.active_anchor_lengthMoment_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.active_anchor_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.ear_vertex_not_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.ear_vertex_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.aligned_ear_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.focalFrame_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.focalFrame_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.focalFrame_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.focalFrame_segment_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.focalFrame_align' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PolygonCycle
+'PolyaInertia.Sachs.SupportingCycle.edges_overlap_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.SupportingCycle.frontier_moment_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.SupportingCycle.of_ccw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.SupportingCycle.frontier_eq_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsRadial
+'PolyaInertia.Sachs.tangent_ray_mem_of_max_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.tangent_ray_frontier_of_max_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.rotateBy_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.rotateBy_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsTangentLegs
+'PolyaInertia.Sachs.tangentPoint_eq_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.tangentPoint_image_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.AngularGap.radialSector_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsSectorTransport
+'PolyaInertia.Sachs.exists_local_cosMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.radialSector_shift_of_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsRigidity
+'PolyaInertia.SachsRigidity.gapTransferMap_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.SachsRigidity.gapTransferMap_bijOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.SachsRigidity.gapTransferMap_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.SachsRigidity.add_small_gap_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.SachsRigidity.no_infinite_gaps_at_pairwise_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.SachsRigidity.compact_contact_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.SachsRigidity.gapSlope_strict_neg_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.SachsRigidity.infinite_gap_slopes_not_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.SachsRigidity.transfer_two_gap_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.SachsRigidity.gap_slopes_eq_of_local_min_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SachsTangentPerturbation
+'PolyaInertia.Sachs.angularContacts_image_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.tangentBodyOfMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.displaced_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.cutPerturb_displaced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.cutPerturb_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.cutPerturb_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PolygonExtraction
+'PolyaInertia.Sachs.finite_hull_irredundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.finite_convexHull_supporting_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BodyFrontierConnected
+'PolyaInertia.Body.frontier_preconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PolygonSingleCycle
+'PolyaInertia.Sachs.SupportingCycle.isCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PolygonFinEnum
+'PolyaInertia.Sachs.cyclic_fin_enum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.finite_convexHull_fin_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StandardSimplex
+'PolyaInertia.standardSimplex_fubini' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.standardSimplex_monomial_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.standardSimplex_m00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.standardSimplex_m10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.standardSimplex_m01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.standardSimplex_m20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.standardSimplex_m02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.standardSimplex_m11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExactTriangle
+'PolyaInertia.simplex_weighted_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.simplex_affine_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.triCarrier_setIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.triCarrier_centroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.triCarrier_polarMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.frontier_standardSimplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.frontier_triCarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.triCarrier_perimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.polya_for_actual_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+<local-build>/polya-final-dec17/src/ExactTriangle.lean:432:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<local-build>/polya-final-dec17/src/ExactTriangle.lean:435:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'_private.ExactTriangle.0.PolyaInertia.equilateralMap_lengths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaInertia.polya_constant_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EquilateralBodyExample
+'PolyaInertia.triangleBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.polya_constant_attained_by_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PolyCoarea
+'PolyaInertia.map_volume_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.isometric_fiber_fubini' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.isometric_fiber_outer_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.integrableOn_isometric_lineSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.unit_margin_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.polyBody_erode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.polyBody_margin_infDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.activeCell_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.activeCell_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.iUnion_activeCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.poly_frontier_active_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+<local-build>/polya-final-dec17/src/PolyCoarea.lean:420:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'PolyaInertia.polyLayer_pos_eq_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.poly_weighted_coarea' depends on axioms: [propext, Classical.choice, Quot.sound]
+<local-build>/polya-final-dec17/src/PolyCoarea.lean:491:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'PolyaInertia.poly_weighted_coarea_with_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.poly_weighted_coarea_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.poly_area_coarea_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BodyPolytopeApprox
+'PolyaInertia.unit_strict_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.finite_polytope_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BoundaryFinite
+'PolyaInertia.poly_perimeter_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Body.hausdorff_perimeter_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Body.perimeter_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Body.integrableOn_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PositivePerimeter
+'PolyaInertia.Body.perimeter_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsFiniteInduction
+'PolyaInertia.Sachs.finiteHull_sachs_of_strict_ear_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.finite_cycle_sachs_strict_of_strict_ear_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaInertia.Sachs.triangle_body_sachs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.quad_common_midpoint_sachs_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsFrontier
+'PolyaInertia.Sachs.ear_hull_frontier_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.convexHull_delete_tight_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.triangle_hull_interior_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.ear_hull_surgery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.ear_base_side_for_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.boundaryCentroid_mem_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.cap_frontier_outside_base_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.adjacent_segments_aedisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.frontier_triangle_hull_of_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.triangle_hull_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.frontier_glue_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.open_base_interior_of_straddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.frontier_union_strict_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsEarChoice
+'PolyaInertia.Sachs.ccw_ear_chord_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.choose_strict_ear_or_direct_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EarAccounting
+'PolyaInertia.Sachs.ear_boundary_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.ear_replacement_card_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsStep
+'PolyaInertia.Sachs.earHullBoundarySplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.sachs_step_from_ear_descriptor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsAdapter
+'PolyaInertia.Sachs.strict_ear_base_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.sachs_step_strict_ccw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BoundaryWeights
+'PolyaInertia.nested_frontier_integral_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BoundaryTendsto
+'PolyaInertia.dilation_sandwich_perimeter_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.dilation_sandwich_boundaryMoment_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InscribedHullTransfer
+'PolyaInertia.inscribed_finite_convexHull_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.circumscribed_finite_convexHull_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.boundary_bound_of_finite_convexHull_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BodyCoarea
+<local-build>/polya-final-dec17/src/BodyCoarea.lean:68:36: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'PolyaInertia.erode_empty_of_above_inradius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.mixed_boundary_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.body_coarea_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BodyCoareaTail
+'PolyaInertia.body_area_coarea_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.body_polar_coarea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.area_final_erosion_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ErosionPerimeter
+'PolyaInertia.erode_perimeter_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.erode_perimeter_lipschitzOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.erode_perimeter_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BoundaryRigidityBridge
+'PolyaInertia.erosion_boundaryMoment_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+<local-build>/polya-final-dec17/src/BoundaryRigidityBridge.lean:114:36: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'PolyaInertia.boundary_sharp_eq_of_ae_erosion_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RatioBridge
+'PolyaInertia.ratio_nondecreasing_of_area_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ShellCalculus
+<local-build>/polya-final-dec17/src/ShellCalculus.lean:24:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<local-build>/polya-final-dec17/src/ShellCalculus.lean:24:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PolyaInertia.integral_area_perimeter_of_first_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.integral_sharp_of_shell_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ShellGlue
+'PolyaInertia.area_tail_hasDerivWithinAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.area_tail_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.ae_saturation_of_integrated_shell_deficits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.polya_of_exact_perimeter_tail_and_boundary_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking PolyaActualAssembly
+'PolyaInertia.polya_actual_body_of_sachsHall_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.polya_actual_body_of_sachsHall' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsActual
+'PolyaInertia.Sachs.actual_strict_finite_ear_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.sachsHall_actual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.sachs_strict_on_nontriangular_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.polya_actual_body_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsNormalizedCut
+'PolyaInertia.Sachs.normalize_sharp_tangent_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsGapTransfer
+'PolyaInertia.Sachs.tangent_gapTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsGapMeasures
+'PolyaInertia.Sachs.tangent_legs_aedisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.AngularGap.radialSector_measures' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsTangentScalar
+'PolyaInertia.Sachs.tangentS_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.local_min_normalized_change_of_real_competitors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaInertia.Sachs.no_fresh_gap_competitors_at_sharp_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsGapDichotomy
+'PolyaInertia.Sachs.finite_turnGaps_width_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.angularContacts_gap_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsGapDeltas
+'PolyaInertia.Sachs.tangent_gapTransfer_deltas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.sharp_gaps_equal_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.sharp_turn_gaps_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsFreshGapGeometry
+'PolyaInertia.Sachs.fresh_gap_body_and_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.old_contact_arc_radialSector' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ResidualCircleArclength
+'_private.ResidualCircleArclength.0.PolyaInertia.circleMap_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ResidualCircleArclength.0.PolyaInertia.circleMap_locally_coLipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ResidualCircleArclength.0.PolyaInertia.circleMap_lower_on_small_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ResidualCircleArclength.0.PolyaInertia.circleMap_approximate_hausdorff_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaInertia.hausdorff_circleMap_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.map_angle_volume_circleMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.hausdorff_planeCircleMap_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.map_angle_volume_planeCircleMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.moment_planeCircleMap_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.planeCircleMap_turn_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.residual_contact_circle_measure_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsFreshArc
+'PolyaInertia.Sachs.contact_arc_sector_measures' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsFreshGapChanges
+'PolyaInertia.Sachs.fresh_gap_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.no_open_contact_arc_at_sharp_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsFiniteRigidity
+'PolyaInertia.Sachs.triangle_hull_is_actual_triCarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.sachs_finite_boundary_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ShellRatioExactProfile
+'PolyaInertia.sqrt_area_profile_of_ae_ratio_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.area_profile_of_ae_ratio_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsSharpCenter
+'PolyaInertia.Sachs.boundaryMoment_homothetic_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.sharp_homothetic_shell_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.polya_sharp_centered_tangent_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SachsFiniteContact
+'PolyaInertia.Sachs.finite_tangent_rep_is_finite_convexHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.polya_equality_of_finite_centered_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking RadialSectorGluing
+'PolyaInertia.Sachs.isCompact_radialSector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.radialSector_Icc_aedisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.radialSector_full_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.radialSector_adjacent_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.radialSector_adjacent_length_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.radialSector_partition_length_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PolyaFullRigidity
+'PolyaInertia.Sachs.polya_planar_centroidal_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.finite_contact_normals_at_sharp_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaInertia.Sachs.polya_actual_full_of_radial_accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pólya full theorem clean replay verified.

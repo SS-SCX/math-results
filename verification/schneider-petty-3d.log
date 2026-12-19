@@ -1,0 +1,71 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking PettyUnitSection
+'Schneider.unitBall_section_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.isotropic_unit_slab_projection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PettyEigenbody
+'Schneider.projection_volume_of_double_projection_eigenbody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.isotropic_normalized_eigenbody_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PettyScaleNormalization
+'Schneider.compact_supportLevel_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.inertiaIsotropic3_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.exists_unit_slab_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PettyDilationRatio
+'Schneider.euclideanProjection_positive_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.isotropic_eigenbody_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PettyCovariance
+'Schneider.bodyCovariance_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.body_secondMoment_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.exists_inertia_isotropic_linear_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PettyStrictAssembly
+'Schneider.first_minkowski_strict_from_strict_BM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.projectionRatio_descent_eq_homothetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PettySchneiderAssembly
+'Schneider.symmetric_global_minimizer_Petty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.petty3_of_strict_BM_and_symmetric_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.schneider3_of_strict_BM_and_symmetric_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.strict_BM_interface_of_BM_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PettyMinimizer
+'Schneider.symmetric_body_zero_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.symmetric_body_normalize_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.isCompact_pettyFrameFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.isConvexBody_of_pettyFrameFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.exists_projectionRatio_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.PettyMinimizer.0.Schneider.petty_frame_dilate_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Schneider.projectionRatio_limit_pettyFrameFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.continuousOn_projectionRatio_pettyFrameFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.exists_symmetric_projectionRatio_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PettyMinimizerClosure
+'Schneider.petty3_of_strict_BM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.schneider3_of_strict_BM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.schneider3_of_BM_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SchneiderStrictBMScalar
+'Schneider.strictBMSlab_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.SlabDensity.q_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.SlabDensity.integral_eq_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.SlabDensity.density_eq_matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.SlabDensity.q_eq_add_of_density_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SchneiderStrictBMGeometry
+'Schneider.geometricSlabDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.geometricSlabDensity_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SchneiderStrictBMBands
+'Schneider.slabBands_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.slabCDF_eq_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.slabWeightedVolume_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.slabArea_root_mixture_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SchneiderStrictBMMatch
+'Schneider.EqualSlabMixture.matched_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.EqualSlabMixture.matched_section_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.EqualSlabMixture.slabMax_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SchneiderStrictBMCenter
+'Schneider.slabProjectedCentroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.EqualSlabMixture.projected_centroid_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.EqualSlabMixture.translated_bodies' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SchneiderStrictBMFinal
+'Schneider.strict_compact_brunn_minkowski_eq_of_volume_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.strict_compact_brunn_minkowski_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SchneiderTheorem3D
+'Schneider.petty3_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schneider.schneider3_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Freshly rebuilt 16 assembly modules (pinned foundational dependencies supplied).
