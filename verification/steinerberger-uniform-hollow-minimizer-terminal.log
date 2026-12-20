@@ -1,0 +1,34 @@
+Pinned Mathlib revision: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Compiling src/SteinerbergerUniformBallSign.lean against existing dependency objects
+'SteinerbergerVariance.ball_axis_moment_power_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.ball_axis_moment_weight_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.ball_boundary_potential_via_axis_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.all_dim_starting_sign_of_edge_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+src/SteinerbergerUniformBallSign.lean:525:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+src/SteinerbergerUniformBallSign.lean:525:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SteinerbergerVariance.edgeHeight_recurrence_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.ball_boundary_actualEdgeHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.actualShellCrossingFactor_eq_startingSignValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+src/SteinerbergerUniformBallSign.lean:573:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SteinerbergerVariance.edgeHeight_six_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.actualShellCrossingFactor_ball_sign_dge5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.shellVariance_ball_right_derivative_negative_dge5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.exists_shell_strictly_better_than_ball_dge5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.exists_hollow_global_capped_minimizer_dge5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Terminal source verification passed.
