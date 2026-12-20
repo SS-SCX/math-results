@@ -1,0 +1,45 @@
+Pinned Mathlib revision: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Compiling normalized MLR, uniform ball sign, and terminal uniqueness against existing dependency objects
+'SteinerbergerVariance.shellActualScores_normalized_MLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.shellPowerChordSlopeProduct_deriv_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.ball_axis_moment_power_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.ball_axis_moment_weight_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.ball_boundary_potential_via_axis_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.all_dim_starting_sign_of_edge_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+src/SteinerbergerUniformBallSign.lean:525:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+src/SteinerbergerUniformBallSign.lean:525:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SteinerbergerVariance.edgeHeight_recurrence_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.ball_boundary_actualEdgeHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.actualShellCrossingFactor_eq_startingSignValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+src/SteinerbergerUniformBallSign.lean:573:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SteinerbergerVariance.edgeHeight_six_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.actualShellCrossingFactor_ball_sign_dge5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+src/SteinerbergerActualShellUniqueness.lean:11:55: warning: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+src/SteinerbergerActualShellUniqueness.lean:18:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+src/SteinerbergerActualShellUniqueness.lean:46:17: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SteinerbergerVariance.actualShellCrossingFactor_deriv_neg_dge5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.actualShellCrossingFactor_strictAntiOn_dge5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.actual_capped_unique_positive_shell_dge5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.actual_unique_positive_shell_crossing_dge5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Terminal source verification passed.
