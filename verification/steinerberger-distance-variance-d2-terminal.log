@@ -1,0 +1,33 @@
+Lean 4.19.0, Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+New-module kernel checks against previously compiled dependencies
+
+Checking SteinerbergerPlanarGlue.lean
+'SteinerbergerPlanarGlue.planar_variance_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerPlanarMomentScale.lean
+'SteinerbergerVariance.planar_disk_meanDist_eq_four_fifths_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking SteinerbergerPlanarDisk.lean
+'DistanceVariance.planar_disk_potential_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.planar_disk_meanDist_near_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.diskAxisCumulative_ratio_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.planar_disk_axis_max_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerPlanarDiskConstants.lean
+'DistanceVariance.planar_sphere_projected_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.planar_sphere_projected_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.planar_meanDist_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.planar_variance_far_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+src/SteinerbergerPlanarDiskConstants.lean:562:8: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'DistanceVariance.planar_disk_center_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.planar_disk_boundary_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerPlanarFinal.lean
+'SteinerbergerVariance.planar_disk_exact_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.planar_disk_exact_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.planar_capped_variance_minimum_iff_centered_disk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
