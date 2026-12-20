@@ -1,0 +1,33 @@
+Pinned Mathlib revision: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Compiling src/SteinerbergerFourBall.lean against existing dependency objects
+'SteinerbergerVariance.ball_meanDist_eq_boundary_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.ball_secant_meanDist_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.four_bridge_defect_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.four_bridge_tangent_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.four_variance_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.four_shell_moment_gap_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.four_shell_bridge_parameter_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.angularKernel_radial_chord_minorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.isotropic_layer_mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.four_layer_defect_of_component_estimates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistanceVariance.sphere_four_absAxis_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.sphere_four_absAxis_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.four_ball_boundary_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.angularKernel_four_unit_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.ball_four_exact_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.ball_four_exact_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.ball_four_shell_strict_given_bridge_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.ball_four_shell_strict_outside_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.four_capped_minimum_of_bridge_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.meanDist_shellVolume_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.shellVolume_four_defect_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.shellVolume_four_actual_bridge_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.four_capped_variance_minimum_iff_centered_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Terminal source verification passed.
