@@ -1,0 +1,151 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Building pinned upstream Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
+Checking ComassSignMoments
+'OrthogonalComass.choose_48_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.certificate_integer_fraction_gt_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.rademacher_even_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.rademacher_even_moment_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassSignPotential
+'OrthogonalComass.exists_sign_uniform_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.exists_sign_24_grid_lt_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassGrid
+'OrthogonalComass.gridBall_48_24_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.exists_gridSample_sq_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassCauchyBinet
+'OrthogonalComass.cauchy_binet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.sum_minorCoeff_sq_eq_det_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassGram
+'OrthogonalComass.det_gram_le_prod_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.sum_minorCoeff_sq_le_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassShuffles
+'OrthogonalComass.decomposes_into_shuffle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.shuffleSign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassCoordinateFormCore
+'OrthogonalComass.coordinateAlt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.coefficientAlt_coordinateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.fixedGridEuc_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassGridNorm
+'OrthogonalComass.fixed_grid_comass_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassBlockWedge
+'OrthogonalComass.diagonalFrame_orthonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.blockExteriorProduct_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassPairedSigns
+'OrthogonalComass.doubled_grid_potential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.finite_paired_sign_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassCertificate
+'OrthogonalComass.finite_euclidean_orthonormal_comass_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrthogonalComass.paired_sign_diagonal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.finite_euclidean_orthogonal_amplification_gt_28' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ComassNetHelper
+Checking ComassBiShuffles
+'OrthogonalComass.decomposes_into_biShuffle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.biShuffleSign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassBiWedge
+'OrthogonalComass.biDiagonalFrame_orthonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.blockBiExteriorProduct_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassBiDiagonal
+'OrthogonalComass.signed_bidegree_diagonal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassCoarseGrid
+'OrthogonalComass.coarseGrid_form_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.coarseGrid_card_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.finitePotential_at_sqrt_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassBiSigns
+'OrthogonalComass.exists_bidegree_sign_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassBiLower
+'OrthogonalComass.bidegree_tilted_comass_lower_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassBiEntropy
+'OrthogonalComass.binomMass_mode_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.degreeEntropyHalf_eq_binaryEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.tiltedBinomialWeight_entropy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.bidegree_entropy_lower_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassPairFrame
+'OrthogonalComass.frameSynth_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.pairExterior_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassProjectionRotation
+'OrthogonalComass.orthogonalize_pair_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.pair_lengths_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassOrthoFactor
+'OrthogonalComass.pairwise_orthogonal_eval_le_comass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassAngleScalar
+'OrthogonalComass.coordinate_pair_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.diagonal_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassAngleFinite
+'OrthogonalComass.subsetWeightSum_eq_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.subsetWeightSum_pair_average_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassAngleMaximum
+'OrthogonalComass.subsetWeightSum_le_angleQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.subset_products_le_angleQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassAngleAdapter
+'OrthogonalComass.angleQ_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.minor_subtype_products_le_tilted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassPartitionReduction
+'OrthogonalComass.sum_permutationProjectionWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.orthogonal_comass_partition_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassUnweightedUpper
+'OrthogonalComass.pairExterior_frame_abs_le_angleQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.native_orthogonal_comass_universal_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassExtremal
+'OrthogonalComass.orthogonalAmplification_entropy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.orthogonalAmplification_uniform_entropy_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ComassWeightedRows
+'OrthogonalComass.sorted_row_max_at_leader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.rowLeaderPrefixEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.sum_rowLeaders_eq_sum_prefixIndexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassWeightedPrefix
+'OrthogonalComass.prescribed_subset_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.prescribed_subset_weight_le_angleQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.sum_rowLeaders_le_Q_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassWeightedCount
+'OrthogonalComass.weighted_row_double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.weighted_bound_of_row_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.exists_sorted_cross_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassWeightedRecurrence
+'OrthogonalComass.angleQ_row_sq_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassWeightedContraction
+'OrthogonalComass.angleQ_neighbor_le_sqrt_three_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassWeightedGeometricTail
+'OrthogonalComass.angleQ_row_sum_le_geometric_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.angleQ_weighted_row_le_geometric_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassWeightedPartition
+'OrthogonalComass.pairExterior_abs_le_weighted_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassCodimOneRow
+'OrthogonalComass.codim_one_orthogonal_row_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.codim_one_subunit_row_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassFixedInsertRow
+'OrthogonalComass.fixed_insert_subunit_row_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassWeightedRowsNative
+'OrthogonalComass.native_insert_row_abs_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassPairSwap
+'OrthogonalComass.pairExterior_swap_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.pairOrthonormalComass_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassWeightedUpper
+'OrthogonalComass.native_orthogonal_comass_weighted_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassWeightedExtremal
+'OrthogonalComass.extremal_comass_min_degree_weighted_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.extremal_comass_linear_factor_improved_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrthogonalComass.extremal_comass_one_factor_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassSharpSigns
+'OrthogonalComass.signAverage_exp_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.exists_sign_uniform_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassSharpNet
+'OrthogonalComass.separated_ball_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.exists_unit_ball_net_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassSharpHodge
+'OrthogonalComass.determinant_biMinor_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.paired_orthonormal_frame_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.paired_orthonormal_comass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassSharpLower
+'OrthogonalComass.exists_sharp_coefficient_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.exists_sharp_bidegree_sign_comasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.bidegree_sharp_comass_lower_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ComassSharpTerminal
+'OrthogonalComass.orthogonalAmplification_sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrthogonalComass.orthogonalAmplification_manuscript_q_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

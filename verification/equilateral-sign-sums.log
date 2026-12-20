@@ -1,0 +1,67 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib pinned reference: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Checking TriangleSignsCore.lean
+'TriangleSigns.ternary_norm_le_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.same_parity_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.mixed_parity_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.two_averages_keep_equal_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsExchange.lean
+'TriangleSigns.weighted_outward_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.choose_two_steps' depends on axioms: [propext, Quot.sound]
+'TriangleSigns.exchange_ratio_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsWalk.lean
+'TriangleSigns.walkCount_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.walkCount_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.walkCount_even' depends on axioms: [propext, Quot.sound]
+'TriangleSigns.walkCount_tail_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsSums.lean
+'TriangleSigns.W_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.W_total_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.W_expand_same_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsRatio.lean
+'TriangleSigns.W_two_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.W_balanced_ratio_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsBalance.lean
+'TriangleSigns.tripleCollision_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsOptimize.lean
+'TriangleSigns.balance_same_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.balanced_sorted_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.balance_mixed_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsEvent.lean
+'TriangleSigns.eventCount_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.eventCount_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.eventCount_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.eventCount_perm_swap12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.eventCount_perm_swap23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.triangular_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsTerminal.lean
+'TriangleSigns.event_improved_by_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.collision_balanced_unique_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.equilateral_signed_sum_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsSmall.lean
+'_private.TriangleSignsSmall.0.TriangleSigns.tiny_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.equilateral_signed_sum_minimum_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsRadius.lean
+'TriangleSigns.band_implies_q_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.balanced_candidate_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.triangular_radius_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsStrict.lean
+'TriangleSigns.weighted_outward_exchange_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsStrictBalance.lean
+'TriangleSigns.W_center_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.tripleCollision_balance_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsStrictMixed.lean
+'TriangleSigns.W_expand_same_signs_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.strict_mixed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.balance_mixed_parity_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriangleSignsUnique.lean
+'TriangleSigns.unbalanced_improves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.nonoptimal_event_improves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.equilateral_signed_sum_characterization_ge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking TriangleSignsFull.lean
+'TriangleSigns.eventCount_single_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.eventCount_two_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.eventCount_three_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSigns.equilateral_radius_minimizers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
