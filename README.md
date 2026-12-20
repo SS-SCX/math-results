@@ -35,6 +35,15 @@ This repository collects mathematical manuscripts and Lean verification material
 | Aldous–Towsner heat-row realization | [PDF](papers/aldous-towsner.pdf) | [Source](aldous-towsner.zip), [expanded source](verification/aldous-towsner-expanded.zip) | [Log](verification/aldous-towsner.log) | The expanded archive also certifies product-space starting laws and canonicity; not natural-filtration conditional expectation or sample-path regularity. |
 | Steinerberger's distance-variance problem | [PDF](papers/steinerberger-distance.pdf) | [Partial source](verification/steinerberger-distance-core.zip) | [Log](verification/steinerberger-distance.log) | Shell form and existence in dimensions at least three, and first variation. The optimal radius, uniqueness, dimension threshold, and dimensions one and two are not Lean-certified here. |
 
+## Partial results and working notes
+
+These entries prove restricted statements related to open problems. They do not settle the general conjectures.
+
+| Note | Scope |
+| --- | --- |
+| [Third moments of distances in a triangle](notes/triangle-distance-third-moment.md) | Interior versus boundary for all planar triangles; [Lean](verification/triangle-distance-third-moment/TriangleThirdMoment.lean) checks the real-polynomial comparison only ([log](verification/triangle-distance-third-moment/replay.log)). |
+| [Cheeger comparison for threefold-symmetric hexagons](notes/yamanouti-cheeger-threefold-hexagons.md) | All threefold-symmetric convex hexagons with width-to-circumradius ratio $5/3$; not Lean-certified. |
+
 ## Reproduction
 
 Read the README in each archive. Most bundles use Lean 4.19.0 and pin a Mathlib revision; run the bundle’s own verification script with those versions. The archive contains sources rather than compiled Lean caches. The checked declaration is the authority on the formalized scope.

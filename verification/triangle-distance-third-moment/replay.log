@@ -1,0 +1,6 @@
+Checking TriangleThirdMoment.lean (normalized real-polynomial core)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+'TriangleThirdMoment.projected_polynomial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleThirdMoment.projected_polynomial_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean kernel check passed.
