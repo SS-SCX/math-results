@@ -1,0 +1,48 @@
+Pinned Mathlib revision: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+
+Checking SteinerbergerDistanceCore.lean
+'SteinerbergerVariance.tangent_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerCapShell.lean
+'SteinerbergerVariance.cap_shell_meanDist_le_of_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.cap_shell_meanDist_lt_of_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerActualVariance.lean
+'SteinerbergerVariance.second_distance_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.distanceVar_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerRealNegativeType.lean
+'SteinerbergerVariance.real_defect_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.real_defect_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerProjectionIntegral.lean
+'SteinerbergerVariance.absProjIntegral_eq_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.absProjIntegral_pos_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerEuclideanNegativeType.lean
+'SteinerbergerVariance.euclidean_defect_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.euclidean_defect_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerStrictComparison.lean
+'SteinerbergerVariance.cap_ball_min_sqMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.cap_shell_distanceVar_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerTranslation.lean
+'SteinerbergerVariance.distanceVar_translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.barycenter_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DistanceOrderScore.lean
+src/DistanceOrderScore.lean:19:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Try this: ring_nf
+'DistanceVariance.orderScore_secondMoment_le_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistanceVariance.real_mean_distance_le_two_sqrt_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SteinerbergerRealVariance.lean
+'SteinerbergerVariance.uniformVarianceInterval_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.realVariance_minimum_iff_centered_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Clean source replay passed.

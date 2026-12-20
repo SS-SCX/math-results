@@ -1,6 +1,6 @@
 # A Cheeger comparison for threefold-symmetric hexagons
 
-**Scope.** This note proves one fixed-width slice for convex hexagons with threefold rotational symmetry, not the full Yamanouti conjecture. It gives a written proof; no completed Lean certificate for this comparison is claimed here. Generative AI assisted in developing and writing this note.
+**Scope.** This note proves one fixed-width slice for convex hexagons with threefold rotational symmetry, not the full Yamanouti conjecture. The written proof supplies the geometric argument. The [Lean source bundle](../verification/yamanouti-cheeger-hexagon-certificate.zip) and [replay log](../verification/yamanouti-cheeger-hexagon-certificate.log) check the scalar inequalities conditional on the geometric identities and Cheeger estimates. The construction of the sets and the unique geometric maximizer are not formalized there. Generative AI assisted in developing and writing this note.
 
 ## Result
 
