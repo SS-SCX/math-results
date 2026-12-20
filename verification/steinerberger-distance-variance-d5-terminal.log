@@ -1,0 +1,25 @@
+Pinned Mathlib revision: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Compiling src/SteinerbergerFiveBallSign.lean against existing dependency objects
+'DistanceVariance.five_ball_boundary_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.shellVariance_ball_right_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.ball_five_crossing_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.shellVariance_five_negative_right_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.five_exists_hollow_global_capped_minimizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.actualShellCrossingFactor_at_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.shellVariance_derivative_factorized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SteinerbergerVariance.unique_actual_shell_crossing_of_anti_and_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.five_unique_actual_shell_crossing_of_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.actual_capped_unique_positive_shell_of_anti_and_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SteinerbergerVariance.shell_score_ratio_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Terminal source verification passed.
