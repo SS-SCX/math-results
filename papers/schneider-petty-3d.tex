@@ -1,0 +1,268 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathtools}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Shan Chenxi},pdftitle={Higher-order difference bodies in dimension three},pdfsubject={Convex geometry; preprint and Lean verification}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\pos}{\operatorname{pos}}
+\newcommand{\sg}{\operatorname{sgn}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\D}{\mathcal D}
+\title{Higher-order difference bodies in dimension three}
+\author{Shan Chenxi\\ \small City University of Hong Kong}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a balanced finite family of vectors in three dimensions, we compare the determinant mass of the cones covering a generic antipodal pair with the total determinant mass. The excess is a sum of one-dimensional cut energies. Applied to the facet vectors of a polytope, this gives
+$\beta(K,K,K)\geq \tfrac34|\Pi K|$ for Schneider's mixed translative functional, without assuming central symmetry. Combining the comparison with the three-dimensional projection inequality of Chen, Feng, Li, Xi and Xu gives the sharp ellipsoid lower bound for the volume of every higher-order difference body in dimension three. The same comparison gives the three-dimensional random-rotation inequality asked for by Janson and identifies the minimizers of his fixed-body covering constant.
+\end{abstract}
+
+\section{The triple coefficient}
+
+Schneider introduced higher-order difference bodies to describe when several
+translates of a convex body have a common point \cite{Sch70}. Brunn--Minkowski
+settles the lower bound for the ordinary difference body. In the plane,
+central symmetry also characterizes equality at every order. In dimension
+three this criterion no longer suffices: already at order two, the unit ball
+and the cube give different normalized volumes \cite{Put}.
+
+The three-dimensional problem is linked to the nonpolar projection-volume
+inequality of Petty; see \cite[Section~2]{Lang}. We use the sharp
+three-dimensional projection bound of Chen, Feng, Li, Xi and Xu
+\cite[Theorem~1.1]{Chen}. Here the proof isolates how it enters the
+higher-order problem: after separating the one-copy and two-copy
+contributions, the only remaining coefficient counts triples of facet
+normals. For an asymmetric body this count depends on the signs of the
+normals, not just on the projection body. The directional comparison below
+controls this difference before passage to general convex bodies.
+
+Let $K\subset\R^3$ be a compact convex set with nonempty interior. For an integer $m\geq 1$, write
+\[
+ D^m K=\bigl\{(x_1,\ldots,x_m):K\cap(K+x_1)\cap\cdots\cap(K+x_m)\ne\varnothing\bigr\}.
+\]
+This is the image of $K^{m+1}$ under $(y_0,\ldots,y_m)\mapsto(y_0-y_1,\ldots,y_0-y_m)$. Volumes in the appropriate ambient dimension are denoted by $|\cdot|$. Thus $|D^mK|$ uses dimension $3m$. Let $v=|K|$ and $k=m+1$. Here and below an ellipsoid is an invertible affine image of the Euclidean unit ball.
+
+\begin{theorem}\label{main}
+For $m\geq2$,
+\[
+ \frac{|D^mK|}{v^m}\ \geq\ k+6\binom{k}{2}
+          +\frac{9\pi^2}{16}\binom{k}{3}.
+\]
+Equality holds exactly for ellipsoids.
+\end{theorem}
+
+The projection body $\Pi K$ is normalized by $h_{\Pi K}(u)=|K\vert u^\perp|$ for unit $u$, where the right-hand side is the area of the orthogonal projection. We use the lower bound for the volume of $\Pi K$ itself from \cite[Theorem~1.1]{Chen}. Our contribution concerns the passage from this volume to the triple coefficient in the translative formula. For a centrally symmetric body the two are proportional \cite[(31)]{Sch}.
+For a general body the projection function sees only the even part of the area
+measure, while the cone count sees both signs of each normal. The issue is to
+determine the sign of that difference.
+
+Write $\beta(K)=V^{(0)}_{2,2,2}(K,K,K)$ in Schneider's notation \cite[(18), (29)]{Sch}. For clarity it is the coefficient of $\lambda_1^2\lambda_2^2\lambda_3^2$ in
+\[
+  \left|\{(x,y):(\lambda_1 K+x)\cap(\lambda_2 K+y)\cap \lambda_3 K\ne\varnothing\}\right|.
+\]
+The mixed-volume expansion of this linear image of a product shows that $\beta$ is continuous in the Hausdorff metric.
+
+\begin{lemma}\label{expansion}
+For $m\geq2$,
+\begin{equation}\label{exp}
+ \frac{|D^m K|}{v^m}
+ =k+\binom{k}{2}\left(\frac{|K-K|}{v}-2\right)
+  +\binom{k}{3}\frac{\beta(K)}{v^2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+First suppose $K$ is a polytope. In Schneider's face formula \cite[Theorem~2, (25)--(26)]{Sch}, choose a direction $x$ avoiding the spans of every one or two facet normals. This excludes a finite union of proper subspaces. Every face tuple entering the formula has codimensions adding to three. A full-dimensional face contributes the factor $v$ and only the zero vector to the sum of the normal cones. It has no effect on the determinant in the formula. Removing these faces leaves the coefficient for the proper faces; see also
+Fry\v{s} and Kotrbat\'y \cite[Lemma~3.1]{FK} for the factorization of this mixed volume.
+
+If just one face is proper, it is the unique vertex exposed by $x$. The determinant factor is $1$ for that selected copy. For a fixed pair of proper faces the two possible codimension patterns are $(1,2)$ and $(2,1)$. Their combined coefficient is $|K-K|-2v$, by applying the same formula to two copies and removing the two single-vertex terms. Three proper faces must all be facets, and for each selection of three copies their coefficient is $\beta(K)$. This gives the three terms in \eqref{exp} after division by $v^m$. The identity extends by polytope approximation, since the bodies $D^m K$ and $K-K$ are fixed linear images of products.
+\end{proof}
+
+\section{The directional inequality}
+
+For a finite family $u_1,\ldots,u_N\in\R^3$, put $[u,v,w]=\det(u,v,w)$ and
+\[
+ T=\sum_{i,j,\ell}|[u_i,u_j,u_\ell]|,\qquad
+ B_x=\sum_{i,j,\ell}|[u_i,u_j,u_\ell]|\,
+        \mathbf1_{\pos\{u_i,u_j,u_\ell\}}(x),
+\]
+where $\pos$ denotes the cone of nonnegative linear combinations. Indices are ordered, and dependent triples have weight zero. Call $x$ generic if $[x,u_i,u_j]\ne0$ whenever $u_i,u_j$ are linearly independent.
+
+\begin{theorem}\label{direction}
+Suppose $\sum_i u_i=0$. For every generic $x$,
+\[
+                 \frac{B_x+B_{-x}}2\ \geq\ \frac{T}{8}.
+\]
+\end{theorem}
+
+\begin{proof}
+For an independent triple $(u_i,u_j,u_\ell)$, let $\sigma_1,\sigma_2,\sigma_3$ be the signs of the coordinates of $x$ in this basis. None vanishes. Exactly one of $x,-x$ belongs to the cone when all three signs agree, and neither belongs otherwise. The mean of the two indicators is
+\[
+  \frac{1+\sigma_1\sigma_2+\sigma_2\sigma_3+\sigma_3\sigma_1}{8}.
+\]
+Cyclic permutation preserves the ordered sum, so it suffices to check one pair term. We do this after fixing the third vector, rather than comparing positive and negative cones one at a time. Fix $w=u_\ell$ and set $b_i=[x,u_i,w]$. Cramer's rule gives
+\[
+ \sigma_1\sigma_2=-\sg(b_i b_j).
+\]
+The factor $\sg(b_i b_j)$ alone has no fixed sign. Passing to the quotient by the line through $w$ lets us combine that sign with the determinant before summing. The resulting kernel is distance on a line, where balance controls each cut separately. If all $b_i$ vanish, genericity makes every determinant in this slice zero. Otherwise choose $q$ such that $[x,q,w]=1$. Write $u_i=a_i x+b_i q+c_iw$. Set $t_i=a_i/b_i$ for $b_i\ne0$ and $t_i=0$ otherwise. When $b_i=0$, the vector $u_i$ is parallel to $w$, so $a_i=0$. We obtain
+\[
+ [u_i,u_j,w]=b_ib_j(t_i-t_j),\qquad
+ |[u_i,u_j,w]|\sigma_1\sigma_2=-b_ib_j|t_i-t_j|.
+\]
+In the second formula we interpret a term with zero determinant as zero.
+
+Now $\sum_i b_i=0$ by balance. Let $s_1<\cdots<s_r$ be the distinct values of $t_i$. A pair contributes the gap $s_{h+1}-s_h$ to its distance exactly when it straddles the cut at $s_h$. The two sides of that cut have opposite total weights. Hence
+\begin{equation}\label{energy}
+ -\sum_{i,j}b_i b_j|t_i-t_j|
+   =2\sum_{h=1}^{r-1}(s_{h+1}-s_h)
+                \left(\sum_{i:t_i\leq s_h}b_i\right)^2\geq0.
+\end{equation}
+This proves the required sign for each slice and finishes the proof.
+\end{proof}
+
+\begin{corollary}\label{comparison}
+Every three-dimensional convex body satisfies
+\[
+                 \beta(K)\ \geq\ \tfrac34|\Pi K|.
+\]
+Centrally symmetric bodies attain equality.
+\end{corollary}
+\begin{proof}
+For a polytope take $u_i$ to be the outward unit normal of facet $i$ multiplied by its area. The divergence theorem applied to constant vector fields gives $\sum_i u_i=0$. Schneider's formula \cite[(25)--(26), (29)]{Sch} yields $B_x=B_{-x}=\beta(K)$ for generic $x$. Cauchy's projection formula gives
+$\Pi K=\sum_i[-u_i/2,u_i/2]$. The volume of this zonotope is the sum of the absolute determinants over unordered triples, namely $T/6$. Theorem~\ref{direction} gives the assertion. Both sides are continuous under polytope approximation. For a centrally symmetric polytope the facet vectors come in opposite pairs. For each independent triple the eight choices of signs partition space into cones with disjoint interiors; the generic direction lies in exactly one. Thus $B_x=T/8$. Approximation by centrally symmetric polytopes yields the stated equality.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Brunn--Minkowski gives $|K-K|\geq 8v$. By \cite[Theorem~1.1]{Chen},
+\[
+                |\Pi K|\geq \tfrac{3\pi^2}4 v^2,
+\]
+with equality precisely for ellipsoids. Substituting these two bounds and Corollary~\ref{comparison} in \eqref{exp} proves the result. Since $\binom{k}{3}>0$, equality forces equality in the projection inequality. Conversely every ellipsoid attains all three bounds.
+\end{proof}
+
+\section{Consequences for random coverings}
+
+Janson's covering constant \cite[(5.3), (9.4)]{Jan} can be written in
+dimension three as
+\[
+  \alpha(A)=
+  \frac{\mathbb E\,\beta(A_1,A_2,A_3)}{6(\mathbb E|A|)^2},
+\]
+where $A_1,A_2,A_3$ are independent copies of a random convex body $A$.
+As in Section~9 of \cite{Jan}, take $A$ to have nonempty interior almost
+surely and assume the moment condition in that paper, in particular finite
+expected surface area and positive finite expected volume. Here
+$\beta(K_1,K_2,K_3)=V^{(0)}_{2,2,2}(K_1,K_2,K_3)$.
+
+\begin{corollary}\label{random}
+If $Q$ is any random rotation in $\R^3$ independent of $A$, and $\varepsilon$
+is an independent uniform sign, then
+\[
+                    \alpha(\varepsilon A)\leq\alpha(QA).
+\]
+For a fixed body $K$, the infimum of $\alpha(K)$ is $3\pi^2/32$,
+attained exactly by ellipsoids.
+\end{corollary}
+
+\begin{proof}
+Put $\mu=\mathbb E S_2(A,\cdot)$. It is finite and balanced by the
+area-measure balance identity. Since the support of $S_2(A,\cdot)$ spans
+$\R^3$ almost surely, $\mu$ is not carried by a great circle. Minkowski's
+existence theorem makes $\mu$ the area measure of a convex body.
+Independence and the bounded cone kernel in \cite[(30)]{Sch} give
+$\mathbb E\beta(A_1,A_2,A_3)=\mathcal B_3(\mu,\mu,\mu)$, where
+$\mathcal B_3$ denotes the same integral on measures.
+
+Let $Z_\nu$ denote the centrally symmetric zonoid with support function
+$\tfrac12\int|x\cdot u|\dd\nu(u)$. Sign randomization replaces $\mu$ by
+its even part $e$ and leaves $Z_\mu$ unchanged. Hence
+$\mathcal B_3(e,e,e)=3|Z_\mu|/4$. Rotation randomization replaces $\mu$
+by $\nu=\mathbb E Q_*\mu$. Corollary~\ref{comparison}, applied to the body
+with that area measure, gives $\mathcal B_3(\nu,\nu,\nu)\geq 3|Z_\nu|/4$.
+The support function of $Z_\nu$ is the average of those of $QZ_\mu$.
+Brunn--Minkowski, first for finite rotation averages and then by compactness
+and continuity, yields $|Z_\nu|\geq|Z_\mu|$. The expected volume of $A$
+is unchanged by the two randomizations. This proves the dimension-three
+case of Janson's Problem~1.
+
+For a fixed body $\alpha(K)=\beta(K)/(6|K|^2)$. Apply
+Corollary~\ref{comparison} and the projection bound of \cite{Chen}.
+Equality requires equality in that bound; each ellipsoid also attains
+equality in the comparison. This gives the infimum and its equality
+cases in dimension three for Janson's Problem~2.
+\end{proof}
+
+\section*{A planar interpretation of the excess}
+The sign of \eqref{energy} can also be seen without choosing a direction. For a polytope let $\mu$ be its surface area measure and $e=(\mu+\mu^-)/2$, with $\mu^-$ its antipodal image. For $d=2,3$, let $\mathcal B_d$ integrate the absolute determinant times the normalized solid angle of the positive cone against the $d$ input measures. Schneider's formula \cite[(30)]{Sch} identifies $\mathcal B_3(\mu,\mu,\mu)$ with $\beta(K)$. By symmetry, trilinearity and invariance under simultaneous reflection,
+\[
+ \mathcal B_3(\mu,\mu,\mu)
+ =3\mathcal B_3(\mu,\mu,e)-2\mathcal B_3(e,e,e).
+\]
+For a unit vector $w$ let $P$ denote projection onto $w^\perp$. Push $|Pu|\dd\mu(u)$ forward under $u\mapsto Pu/|Pu|$, omitting $Pu=0$. The resulting measure has zero first moment and spans the plane. It is the area measure of a polygon $L_w$: rotate the weighted normals by a right angle and concatenate them in circular order. The balance condition closes the polygon. The corresponding measure obtained from $e$ belongs to $S_w=(L_w-L_w)/2$, by additivity of planar area measures.
+
+For an independent triple the cones generated by $u,v,w$ and by $u,v,-w$ together form the inverse image of $\pos\{Pu,Pv\}$, up to a null overlap. Their normalized solid angles therefore sum to the normalized plane angle, by rotation invariance about $w$. The determinant supplies exactly the two projection weights and the planar determinant. As the two-body version of \cite[(25)--(30)]{Sch} gives $\mathcal B_2(L,L)=|L-L|-2|L|$ in area-measure notation, we get
+\[
+ \mathcal B_3(\mu,\mu,e)=\int(2|S_w|-|L_w|)\dd\mu(w),\qquad
+ \mathcal B_3(e,e,e)=\int|S_w|\dd\mu(w)=\tfrac34|\Pi K|.
+\]
+The last identity also follows by summing over the eight sign choices. Thus the exact excess for polytopes is
+\[
+  \beta(K)-\tfrac34|\Pi K|
+       =3\int (|S_w|-|L_w|)\dd\mu(w).
+\]
+Every integrand is nonnegative by planar Brunn--Minkowski. Janson's planar comparison \cite[Lemma~9.6]{Jan} also gives its sign: the projection above is what allows the planar inequality to control the three-dimensional triple term.
+
+\section*{Author contribution and AI use}
+I guided the research, suggested ways to approach the problem, and reviewed the full proof. I also proposed revisions to clarify the motivation behind the key constructions. Generative AI developed the core argument and assisted with drafting and formalization.
+
+\section*{Lean verification}
+The sharp difference-body inequality and its equality case
+(Theorem~\ref{main}) are verified in Lean 4.19.0. The same package formally verifies the nonpolar projection-volume inequality of \cite{Chen}, with its equality case. The two declarations are
+\begin{quote}
+\small\texttt{Schneider.schneider3\_verified}\\
+\texttt{Schneider.petty3\_verified}.
+\end{quote}
+The archived source-only log records a clean replay of 116 project modules
+with the pinned Mathlib dependencies available. A separate log records
+an independent rebuild of the last 16 assembly modules against their
+pinned foundational dependencies. Both terminal axiom checks list only
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+This manuscript revision did not rerun Lean.
+
+The declarations verify the stated geometric inequalities and equality
+cases. The program is not a line-by-line formal transcription of the
+argument printed here. The random-covering applications and the final
+planar interpretation are paper arguments, not claims of those terminal
+declarations. The \href{https://github.com/SS-SCX/math-results/blob/main/schneider-petty-3d.zip}{source archive and replay instructions}
+and the \href{https://github.com/SS-SCX/math-results/blob/main/verification/schneider-petty-3d-source-only.log}{source-only log}
+are supplied separately.
+
+\begin{thebibliography}{9}
+\bibitem{FK} F. Fry\v{s} and J. Kotrbat\'y,
+\emph{Around higher-order Godbersen conjectures}, arXiv:2609.08612v2, 2026.
+\bibitem{Jan} S. Janson, \emph{Random coverings in several dimensions},
+Acta Math. \textbf{156} (1986), 83--118,
+\href{https://doi.org/10.1007/BF02399201}{doi:10.1007/BF02399201}.
+\bibitem{Lang} D. Langharst,
+\emph{On moment--entropy inequalities in the space of matrices},
+Electron. J. Probab. \textbf{31} (2026), no.~95,
+\href{https://doi.org/10.1214/26-EJP1552}{doi:10.1214/26-EJP1552}.
+\bibitem{Put} E. Putterman, \emph{On Schneider's higher-order difference body},
+Oberwolfach Reports \textbf{21} (2024), 3338--3340,
+\href{https://doi.org/10.4171/OWR/2024/58}{doi:10.4171/OWR/2024/58}.
+
+\bibitem{Chen} S. Chen, Y. Feng, Y. Li, D. Xi and L. Xu,
+\emph{Petty's conjectured projection inequality in dimension three},
+preprint, 2026, \href{https://doi.org/10.5281/zenodo.21828435}{doi:10.5281/zenodo.21828435}.
+\bibitem{Sch} R. Schneider, \emph{Mixed functionals of convex bodies},
+Discrete Comput. Geom. \textbf{24} (2000), 527--538,
+\href{https://doi.org/10.1007/s004540010054}{doi:10.1007/s004540010054}.
+\bibitem{Sch70} R. Schneider, \emph{Eine Verallgemeinerung des Differenzenk\"orpers},
+Monatsh. Math. \textbf{74} (1970), 258--272.
+\end{thebibliography}
+\end{document}

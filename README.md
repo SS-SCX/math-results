@@ -12,8 +12,15 @@ This repository collects mathematical manuscripts and Lean verification material
 | Endpoint bounds for powers of the planar complex Riesz transform | [Zenodo](https://doi.org/10.5281/zenodo.25283196) |
 | Cameron Problem 30(ii): tuple inversion | [Zenodo](https://doi.org/10.5281/zenodo.25290731) |
 | Cameron Problem 70: random Cayley graphs | [Zenodo](https://doi.org/10.5281/zenodo.25291095) |
+| Walsh’s diameter parity for unlabeled trees | [Zenodo](https://doi.org/10.5281/zenodo.25434991) |
+| Jacobi theta quotient counterexamples | [Zenodo](https://doi.org/10.5281/zenodo.25435085) |
+| Pólya’s planar centroidal inertia inequality | [Zenodo](https://doi.org/10.5281/zenodo.25435582) |
+| Steinhaus Problem C15 | [Zenodo](https://doi.org/10.5281/zenodo.25435846) |
+| Byrnes’s differential-poset lattice criterion | [Zenodo](https://doi.org/10.5281/zenodo.25435952) |
+| Sharp depth of iterated Turán inequalities | [Zenodo](https://doi.org/10.5281/zenodo.25436132) |
+| Dembo–Peres Lebesgue L¹ endpoint | [Zenodo](https://doi.org/10.5281/zenodo.25436212) |
 
-## Additional manuscripts and Lean sources
+## Manuscripts and Lean sources
 
 | Result | Manuscript | Lean sources | Replay log | Verification scope |
 | --- | --- | --- | --- | --- |
@@ -23,7 +30,7 @@ This repository collects mathematical manuscripts and Lean verification material
 | Pommerenke Problem 6.55 | [PDF](papers/pommerenke-655.pdf) | [Source](pommerenke-655.zip), [replay package](verification/pommerenke-655-replay.zip) | [Log](verification/pommerenke-655.log) | Exact counterexample to the stated boundary-image assertion, not arbitrary polar-set interpolation. |
 | Walsh’s diameter parity for unlabeled trees | [PDF](papers/walsh-tree-parity.pdf) | [Source](walsh-tree-parity.zip) | [Log](verification/walsh-tree-parity.log) | Ratio of the two diameter parity counts tends to one for unrestricted finite unrooted trees. |
 | Byrnes’s differential-poset lattice criterion | [PDF](papers/byrnes-double-crown.pdf) | [Source](byrnes-double-crown.zip) | [Log](verification/byrnes-double-crown.log) | The criterion uses cover-preserving stacked double crowns. |
-| Schneider’s higher-order difference-body inequality in dimension three | [PDF](papers/schneider-petty-3d.pdf) | [Source](schneider-petty-3d.zip) | [Log](verification/schneider-petty-3d.log) | Three-dimensional Schneider and Petty statements and equality cases. The PDF also discusses applications outside the checked statements. |
+| Schneider’s higher-order difference-body inequality in dimension three | [PDF](papers/schneider-petty-3d.pdf), [LaTeX](papers/schneider-petty-3d.tex) | [Source](schneider-petty-3d.zip) | [116-module source replay](verification/schneider-petty-3d-source-only.log), [independent 16-module replay](verification/schneider-petty-3d.log) | Three-dimensional Schneider and nonpolar Petty inequalities and equality cases. [Verification scope](verification/schneider-petty-3d-verification.md); the random-covering applications are paper arguments. |
 | Wu–Takahashi Question 5.1 | [PDF](papers/wu-takahashi.pdf) | [Source](wu-takahashi.zip) | [Log](verification/wu-takahashi.log) | An actual one-step pure-point unitary extension; no all-powers dilation is asserted. |
 | Dembo–Peres Lebesgue L¹ endpoint | [PDF](papers/dembo-peres.pdf) | [Source](dembo-peres.zip) | [Log](verification/dembo-peres.log) | See the exact probability and approximation statements in the Lean sources. |
 | Maksa’s weighted functional equation | [PDF](papers/maksa-weighted.pdf) | [Source](maksa-weighted.zip) | [Log](verification/maksa-weighted.log) | Closed-interval equivalence with a unique Leibniz derivation; the distinct unweighted problem is not certified here. |
