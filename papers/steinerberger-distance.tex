@@ -1,0 +1,513 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=25mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Balls and annuli minimize the variance of distance},pdfauthor={Shan Chenxi},pdfsubject={Distance variance in Euclidean space}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\sd}{\operatorname{sd}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\calE}{\mathcal{E}}
+\setlength{\emergencystretch}{2em}
+\title{Balls and annuli minimize the variance of distance}
+\author{Shan Chenxi\\City University of Hong Kong}
+\date{21 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $X$ and $Y$ be independent points with a common density on
+$\mathbb R^d$ bounded by the reciprocal volume of the unit ball.
+Among such laws with finite second moment, the uniform law on the unit
+ball minimizes $\operatorname{Var}|X-Y|$ in dimensions one through four.
+In every dimension $d\ge5$, the minimizer is uniform on a strictly hollow
+spherical annulus. Its inner and outer radii are fixed by the volume
+constraint and a scalar equation with a unique root. The minimizer in
+each dimension is unique up to translation. To compare shapes, we match
+their second moments and maximize their mean distance; a monotonicity
+argument then selects the annulus.
+\end{abstract}
+
+\section{The change of shape}
+At fixed volume, a Euclidean ball minimizes the mean distance between
+two independent uniform points by the Riesz rearrangement inequality.
+See Bonnet, Gusakova, Th\"ale and Zaporozhets~\cite{BG} for the history
+and sharp mean-distance bounds with another normalization.
+Steinerberger~\cite{St} asks what happens if one instead minimizes the
+\emph{variance} of the distance, and in particular whether one can take
+the minimizing set to be convex.
+
+Write $\kappa_d$ for the volume of the Euclidean unit ball. If the
+points are uniform on a measurable set of volume $\kappa_d$, their
+density is $\kappa_d^{-1}$ on the set and zero outside it.
+We work in the larger class of all densities with the same
+upper bound, whether or not they are constant on their supports.
+
+\begin{theorem}\label{main}
+Fix an integer $d\ge1$. Let $X,Y$ be independent with common
+probability law $\rho$ on $\R^d$. Assume that $\rho$ has a
+Lebesgue density bounded almost everywhere by $\kappa_d^{-1}$ and that
+$\int_{\R^d}|x|^2\,\dd\rho(x)<\infty$.
+Then $\Var |X-Y|$ attains its minimum in this class, and the
+minimizing law is unique up to translation.
+\begin{enumerate}
+\item If $1\le d\le4$, the minimizing law is uniform on the unit ball.
+\item If $d\ge5$, the minimizing law is uniform on the concentric annulus
+$r<|x|<R$, where $0<r<R$, $R^d-r^d=1$, and $a=r^2/R^2$ is the
+unique solution in $(0,1)$ of $2m(a)L(a)=1$ with $m,L$ defined below.
+\end{enumerate}
+\end{theorem}
+
+Here is a formula for the minimum. Put $n=d/2$, let $U,U'$ be
+independent uniform unit vectors, and define
+\[
+ K(x,y)=\E|\sqrt x\,U-\sqrt y\,U'|,\qquad
+ p_a(z)=\frac{n z^{n-1}}{1-a^n}\,\ind_{[a,1]}(z).
+\]
+The function $p_a$ is the density of the squared radius in the
+annulus with outer radius one and inner radius $\sqrt a$. Write
+\[
+ m(a)=\iint K(x,y)p_a(x)p_a(y)\,\dd x\,\dd y,\qquad
+ L(a)=\int\frac{K(1,y)-K(a,y)}{1-a}p_a(y)\,\dd y .
+\]
+Set $a=0$ for $1\le d\le4$ and take the root from
+Theorem~\ref{main} for $d\ge5$. The sharp bound for the uniform
+law on a set $\Omega$ of finite positive volume is
+$\Var |X-Y|\ge c_d|\Omega|^{2/d}$, where
+\[
+ c_d=\frac{1}{[\kappa_d(1-a^n)]^{2/d}}
+ \left(\frac{2d(1-a^{n+1})}{(d+2)(1-a^n)}-m(a)^2\right).
+\]
+This follows by computing the second moment at outer radius one
+and rescaling. For the normalized density cap $\kappa_d^{-1}$, the
+minima in dimensions $1,2,3,4$, respectively, are
+\[
+ \frac29,\qquad
+ 1-\left(\frac{128}{45\pi}\right)^2,\qquad
+ \frac{174}{1225},\qquad
+ \frac43-\left(\frac{16384}{4725\pi}\right)^2 .
+\]
+The sharp constant is positive, since the distance is nonconstant under
+the minimizing law. At a specified volume, equality determines the set
+up to translation and null sets. The high-dimensional minimizer is not
+equal almost everywhere to a convex set: the closure of any such set
+would contain the full annulus, so its interior would contain the missing
+ball.
+
+Lavault~\cite[Theorems 1 and 2]{Lavault} studies the fixed-volume set
+problem. He proves the interval's optimality in dimension one and shows
+that a small concentric hole lowers the variance in every dimension
+$d\ge5$. These conclusions agree with two parts of
+Theorem~\ref{main}. The theorem here treats the larger density class
+and gives the global equality cases in all dimensions, including the
+unique positive annular parameter in each $d\ge5$.
+Bak\'o--Szab\'o and Fodor~\cite{BF} compute distance distributions on
+prescribed spherical shells; our minimization selects the shell itself.
+
+To see what changes when we replace the mean by the variance, move the
+barycenter to the origin and put $D=|X-Y|$, $M=\E|X|^2$ and
+$A(\rho)=\E D$. Independence gives
+\[
+ \Var D=2M-A(\rho)^2 .
+\]
+Thus, once the second moment is fixed, minimizing variance amounts to
+\emph{maximizing} mean distance. We first match the prescribed second
+moment with a concentric shell. We then compare any competitor to that
+shell without changing the second moment. Finally, we optimize the
+one parameter that determines how much mass is removed from the center.
+The finite-second-moment assumption does not discard any competitor with
+finite distance variance: if $\E[(D-b)^2]<\infty$ for some $b\in\R$,
+Fubini yields $\int|x-y_0|^2\,\dd\rho(x)<\infty$ for some $y_0$.
+
+\section{Matching the second moment}
+For probability laws $\rho,\nu$ of finite second moment set $\eta=\rho-\nu$
+and $P_\nu(x)=\int|x-y|\,\dd\nu(y)$. We use the identity
+\begin{equation}\label{neg}
+ A(\rho)=A(\nu)+2\int P_\nu\,\dd\eta+\calE(\eta),\qquad
+ \calE(\eta)=\iint |x-y|\,\dd\eta(x)\,\dd\eta(y)\le0 .
+\end{equation}
+The inequality is strict for $\eta\ne0$. This is the strong negative
+type of Euclidean distance; see Lyons~\cite{Ly}. Indeed, on the line,
+expanding the squared difference of half-line indicators gives
+$\calE(\eta)=-2\int_{\R}\eta((-\infty,t])^2\,\dd t$.
+Absolute integrability before expansion follows from the first moment of
+the total variation measure. Average the identity over one-dimensional
+projections, since $\E|U\cdot x|=|x|\E|U_1|$. Equality gives identical
+projected distribution functions in almost every direction by right
+continuity. The characteristic functions therefore agree everywhere.
+
+\begin{lemma}\label{kernel}
+For $d\ge3$ the function $K$ is concave in each variable separately.
+For $d\ge5$ its derivative $g=K_x$ on the positive quadrant is positive,
+continuously differentiable, decreasing in each argument with strictly
+negative partial derivatives, and convex in its first argument.
+\end{lemma}
+\begin{proof}
+The angular concavity also follows from the hypergeometric estimates
+of Frank and Matzke~\cite{FM} for attractive--repulsive energies.
+A projection gives the additional properties we will need.
+For $d\ge2$ let $W,W'$ be independent copies of $|U_1|$. Averaging over
+the independent signs of the projected coordinates gives
+\[
+ K(x,y)=\frac{\E\max(\sqrt x\,W,\sqrt y\,W')}{\E W}.
+\]
+Set $\beta=(d-1)/2$. Since $W^2$ has beta law with parameters
+$1/2,\beta$, differentiation followed by integration in $W$ gives
+\begin{align}
+ g(x,y)&=\frac{1}{2\sqrt x}\E(1-y(W')^2/x)_+^\beta \notag\\
+ &=\frac{\int_0^1 t^{-1/2}(1-t)^\beta(1-xt/y)_+^{\beta-1}\,\dd t}
+ {2B(1/2,\beta)\sqrt y} .\label{g}
+\end{align}
+The second line uses $t=y(W')^2/x$; at $\beta=1$ take $u_+^0=\ind_{\{u>0\}}$.
+Ties in the maximum have probability zero. The second line is
+nonincreasing in $x$ for $d\ge3$, which proves the first assertion by
+symmetry and continuity. For $d\ge5$ the last truncated power is convex.
+The two formulas give the signs of the respective derivatives. Even for
+exponent one the cutoff is a null set in the integral, and on positive
+compact rectangles the differentiated integrands admit integrable bounds.
+Thus the derivatives are continuous across $x=y$ as well.
+\end{proof}
+
+The density bound implies $M\ge M_0=d/(d+2)$, with equality only for the
+unit ball: integrate $|x|^2-1$ against the density difference from that
+ball. For $t\ge0$ let $\nu_t$ be uniform on the shell of radii
+$r=t^{1/d}$ and $R=(1+t)^{1/d}$. Its second moment
+$M(t)=\int_t^{t+1}u^{2/d}\,\dd u$ increases continuously from $M_0$ to
+infinity.
+
+\begin{lemma}\label{match}
+If $d\ge3$, the centered law $\rho$ with $M=M(t)$ satisfies
+$A(\rho)\le A(\nu_t)$, with equality only for $\rho=\nu_t$.
+In particular, $A(\rho)\le s_d\sqrt M$, where $s_d=K(1,1)<\sqrt2$.
+\end{lemma}
+\begin{proof}
+The shell potential is a concave function of $z=|x|^2$ by
+Lemma~\ref{kernel}. An affine function of $z$ integrates to zero
+against $\rho-\nu_t$, since the two laws have the same mass and
+second moment. Choose the secant through the potential values at
+$r^2$ and $R^2$. Concavity makes the potential minus this secant
+nonnegative on the shell and nonpositive off it. On the shell
+$\nu_t$ already saturates the density cap, so the density of
+$\rho-\nu_t$ is nonpositive there and nonnegative elsewhere.
+The potential term in~\eqref{neg} is therefore nonpositive, and
+the energy term is strictly negative unless $\rho=\nu_t$.
+For the last bound use Jensen's inequality in
+each squared radius of the matched shell. The nonconstant spherical
+chord has second moment two, giving the strict bound on $s_d$.
+\end{proof}
+
+\section{Choosing the annulus}
+For $d\ge5$ it remains to decide how much mass to remove from the center.
+Let $A(t)=A(\nu_t)$, $V(t)=2M(t)-A(t)^2$ and
+$a=(t/(1+t))^{2/d}$. The radial volume coordinate is uniform on
+$[t,t+1]$, so $A(t)$ is the double integral of $K(u^{2/d},v^{2/d})$
+over the corresponding square. Differentiating at its endpoints gives
+\[
+ A'(t)=2R(1-a)L(a),\qquad M'(t)=R^2(1-a).
+\]
+Since $A(t)=Rm(a)$,
+\begin{equation}\label{variation}
+ V'(t)=2R^2(1-a)\big[1-2m(a)L(a)\big].
+\end{equation}
+The sign of $V'$ depends on the product $mL$, not just on the
+monotonicity of either factor. Increasing $a$ moves the squared radii
+outward, raising the mean chord length $m$ but lowering the averaged
+slope $L$. We compare the relative rates of these changes. An ordering
+property of $g$ will tell us which radii carry more weight in the
+derivatives.
+
+\begin{lemma}\label{order}
+For $d\ge5$, $0<x_1<x_2$ and $0<y_1<y_2$,
+\[
+ g(x_1,y_1)g(x_2,y_2)\ge g(x_1,y_2)g(x_2,y_1).
+\]
+\end{lemma}
+\begin{proof}
+Write $x=e^v$, $y=e^w$ and substitute $t=e^{w-b}$ in~\eqref{g}.
+Up to a constant factor, $g(x,y)$ is
+\[
+ e^{-w/2}\int_{\R} f(w-b)h(v-b)\,\dd b,\qquad
+ f(s)=e^{s/2}(1-e^s)_+^\beta,\quad
+ h(s)=(1-e^s)_+^{\beta-1}.
+\]
+Both $f$ and $h$ are log-concave. Thus the matrix
+$[f(w_i-b_j)]_{i,j=1}^2$ has nonnegative determinant for $w_1<w_2$,
+$b_1<b_2$: the diagonal arguments have the same sum as the other two
+and lie between them. The same holds for $h$.
+Expanding the determinant of the integral kernel and pairing the terms
+with $b_1,b_2$ interchanged gives the integral over $b_1<b_2$ of the
+product of these two determinants. The finite kernel values ensure
+absolute integrability.
+\end{proof}
+
+\begin{lemma}\label{cross}
+For $d\ge5$ the function $m(a)L(a)$ is strictly decreasing on $(0,1)$.
+\end{lemma}
+\begin{proof}
+Fix $0<a<1$ and write $p=p_a$, $u=1/(1-a)$ on $[a,1]$.
+Abbreviate $m=m(a)$, $L=L(a)$ and put
+\[
+ G(z)=\int_a^1 g(z,y)p(y)\,\dd y,\qquad L=\int_a^1 G(z)u\,\dd z .
+\]
+As $a$ increases, both coordinates in $m$ move according to $p$, but
+one coordinate in $L$ moves according to the uniform law. The quantiles
+$(a^n+(1-a^n)v)^{1/n}$ and $a+(1-a)v$, $0<v<1$, have respective
+logarithmic derivatives, evaluated at the quantile value $z$,
+\[
+ e(z)=\frac{a^{n-1}}{1-a^n}(z^{-n}-1),\qquad
+ e_0(z)=\frac{z^{-1}-1}{1-a}.
+\]
+Both decrease, and $e_0(z)>e(z)$ for $a<z<1$: the ratio $e/e_0$ is one
+at $a$ and decreases since $(s^n-1)/(s-1)$ increases with $s=1/z>1$.
+
+To identify the weights with which these rates enter, write
+$g_1,g_2$ for the partial derivatives of $g$. Homogeneity and symmetry
+give
+\[
+ xg(x,y)+yg(y,x)=K(x,y)/2,\qquad
+ -2(xg_1+yg_2)=g,\qquad g_2(x,y)=g_2(y,x).
+\]
+Consequently the following are probability densities on $[a,1]$:
+\[
+ \tau(z)=\frac{4zp(z)G(z)}m,\qquad
+ \sigma(z)=\frac{2zu}{L}
+ \left[-G'(z)+p(z)\{g(z,a)-g(z,1)\}\right].
+\]
+Indeed, integrate the first identity against $p(x)p(y)$ for $\tau$.
+For $\sigma$ integrate the second against $up(y)$ and use
+$\int_a^1g_2(x,z)\,\dd x=g(z,1)-g(z,a)$.
+Differentiating at fixed quantile levels, justified by
+Lemma~\ref{kernel} on compact positive rectangles, now yields
+\begin{align*}
+ \frac{m'}m&=\tfrac12\int_a^1 e(z)\tau(z)\,\dd z,\\
+ -\frac{L'}L&=\frac1L\iint_{[a,1]^2}
+ [-xg_1(x,y)e_0(x)-yg_2(x,y)e(y)]up(y)\,\dd x\,\dd y\\
+ &>\tfrac12\int_a^1e(z)\sigma(z)\,\dd z ,
+\end{align*}
+where the strict inequality uses $g_1<0$.
+
+It remains to see that $\sigma$ gives more weight to smaller radii.
+The ratio $\sigma/\tau$ is proportional to
+\[
+ \frac{-G'(z)}{p(z)G(z)}
+ +\frac{g(z,a)-g(z,1)}{G(z)} .
+\]
+Convexity makes $-G'$ nonincreasing, while $pG$ is increasing since
+$zG'\ge-G/2$ by homogeneity and $p$ is proportional to $z^{n-1}$.
+For the other term, compare $a$ and $1$ with each $y\in[a,1]$ in
+Lemma~\ref{order} and integrate against $p(y)$: $g(z,a)/G(z)$ is
+nonincreasing, $g(z,1)/G(z)$ nondecreasing. Hence $\sigma/\tau$ and $e$
+are both nonincreasing. Their covariance under $\tau$ is nonnegative,
+so $\int e\sigma\ge\int e\tau$. This proves the claim.
+\end{proof}
+
+As $a\uparrow1$, $m(a)\to s_d$ and $L(a)\to g(1,1)=s_d/4$.
+Thus $2mL$ tends to $s_d^2/2<1$. At zero, continuity follows directly
+from the definition using $K$. We next show that the value there
+exceeds one for $d\ge5$.
+
+\section{When does a small hole help?}
+Let $b_d$ be the mean distance in the unit ball and $h_d$ its potential
+at a boundary point. Its potential at the center is $d/(d+1)$. In
+particular,
+\[
+ m(0)=b_d,\qquad L(0)=\ell_d:=h_d-\frac{d}{d+1}.
+\]
+For $d\ge2$ the relevant constants are
+\begin{equation}\label{constants}
+ s_d=\frac{2^{d-1}\Gamma(d/2)^2}{\sqrt\pi\,\Gamma(d-1/2)},\qquad
+ h_d=\frac{2d^2s_d}{(d+1)(2d-1)},\qquad
+ b_d=\frac{2d}{2d+1}h_d .
+\end{equation}
+Indeed $(1-U\cdot U')/2$ has beta law with both parameters $(d-1)/2$,
+which gives $s_d$. In polar coordinates based at a boundary point,
+the length of the inward chord in direction $U$ is $(2U_1)_+$, with
+the first axis pointing inward. Thus
+$h_d=d\,\E(2U_1)_+^{d+1}/(d+1)$, giving the second formula by beta
+integration. Finally, the unnormalized distance integral over two
+copies of the ball of radius $R$ scales as $R^{2d+1}$. Differentiating
+at $R=1$ and counting both boundary contributions yields
+$(2d+1)b_d=2dh_d$.
+
+For $d=5,6$ the values $h_5=80/63$ and
+$h_6=32768/(8085\pi)>1.289$ give $2b_d\ell_d>1$.
+To propagate this sign, put
+\[
+ c=\frac{h_{d+2}}{h_d}
+ =1+\frac{5d+7}{(d+3)(2d+1)(2d+3)}.
+\]
+Expanding $h_{d+2}\ell_{d+2}-h_d\ell_d$ and dividing by
+$(c-1)h_d$ shows that the difference is positive exactly when
+\[
+ (c+1)h_d-\frac{d+2}{d+3}>
+ \frac{2(2d+1)(2d+3)}{(d+1)(5d+7)}.
+\]
+The right side is below $1.6$. The left exceeds $1.6$ for $d=5,6$ by
+substitution, and thereafter because $h_7,h_8>1.3$ and $c>1$.
+As $2d/(2d+1)$ increases too, $2b_d\ell_d>1$ for all $d\ge5$.
+Together with Lemma~\ref{cross} and~\eqref{variation}, this proves
+that the variance decreases to a unique minimum and then increases.
+Lemma~\ref{match} proves Theorem~\ref{main} in these dimensions.
+
+\section{Why the ball survives in low dimensions}
+A one-dimensional estimate will also be useful in the plane. For a real
+random variable $Z$ with quantile $Q$ and an independent copy $Z'$,
+integration over the two quantile levels gives
+\[
+ \E|Z-Z'|=2\int_0^1(2v-1)(Q(v)-\E Z)\,\dd v
+ \le \frac{2}{\sqrt3}\sd(Z).
+\]
+Hence for $d=1$, $\Var D\ge 2M/3\ge2/9$, attained by the uniform
+interval $(-1,1)$ and uniquely so after centering. In the plane average
+the estimate over projections. The average projected variance is $M/2$
+and $\E|U_1|=2/\pi$, giving $A(\rho)\le(\pi/\sqrt6)\sqrt M$ by
+Cauchy--Schwarz. In particular, with $k_2=\pi/\sqrt6$ and
+$k_d=s_d$ for $d=3,4$, Lemma~\ref{match} and the planar bound give
+\begin{equation}\label{far}
+ \Var D\ge (2-k_d^2)(M_0+\delta),\qquad \delta=M-M_0.
+\end{equation}
+
+Near the ball a sharper bound comes from the slope of its potential.
+As a function of squared radius $z$, the ball potential $P(z)$ is
+concave by Lemma~\ref{kernel} in dimensions three and four. In the plane,
+let $Z$ have the law of the first coordinate in the unit disk and let
+$W=|U_1|$ independently. Projection and sign averaging give
+\[
+ P(z)=\frac{\E\max(\sqrt z\, W,|Z|)}{\E W},\qquad
+ P'(z)=\frac{\E[W F(\sqrt z\,W)]}{2\sqrt z\,\E W},
+ \quad F(s)=\Pr(|Z|\le s).
+\]
+The density of $|Z|$ decreases on its support, so $F(s)/s$ is
+nonincreasing for $s>0$ and $P$ is concave here as well.
+
+Subtract from $P$ the line joining its values at $0$ and $1$.
+The sign comparison of Lemma~\ref{match} still works, but the line now
+contributes $\ell_d\delta$ in the potential integral. Thus~\eqref{neg}
+gives $A(\rho)\le b_d+2\ell_d\delta$. Writing $V_0=2M_0-b_d^2$,
+we obtain
+\begin{equation}\label{near}
+ \Var D-V_0\ge \delta H_d(\delta),\qquad
+ H_d(\delta)=2-4b_d\ell_d-4\ell_d^2\delta .
+\end{equation}
+The bound in~\eqref{far} is useful for large $\delta$, while
+\eqref{near} retains the first-order behavior at the ball.
+We check them on two overlapping ranges in dimensions two and three.
+In dimension four they leave a short gap, which we treat below.
+The last two columns are strict
+lower bounds obtained from~\eqref{constants} using
+$3.1415926<\pi<3.1415927$; all finite decimals denote exact rationals.
+\[
+\begin{array}{c|cc|cc}
+ d & u & v & H_d(u) & (2-k_d^2)(M_0+v)-V_0\\ \hline
+ 2 & .01 & .01 & >.30 & >.0008\\
+ 3 & .05 & .05 & >.10 & >.002\\
+ 4 & .06 & .074 & >.003 & >.00009
+\end{array}
+\]
+This proves strict inequality for $0<\delta\le u$ and for $\delta\ge v$.
+Equality at $\delta=0$ already forces the ball.
+
+Only $.06\le\delta\le.074$ in dimension four remains. Here the quadratic
+term in~\eqref{neg}, discarded in~\eqref{near}, bridges the gap. By
+Lemma~\ref{match} it suffices to consider the matched shell. Its
+parameter $t=r^4$ satisfies
+\[
+ \delta(t)=\int_0^t(\sqrt{1+v}-\sqrt v)\,\dd v\le t,\qquad
+ \delta(.12)\ge .12(1-\sqrt{.12})>.074.
+\]
+Hence $.06\le t\le.12$, $r<.59$ and $R<1.03$. Write
+$\nu_t-\nu_0=t(\nu-\xi)$, where $\nu$ is uniform on the added outer
+layer and $\xi$ on the removed ball. Their self-means are at most
+$s_4R$ and $b_4r$ respectively, by Jensen and scaling.
+For $1\le w\le R$ and $0\le v\le r$, concavity in the second argument
+between $0$ and $w^2$ yields
+\[
+ K(w^2,v^2)\ge w+(s_4-1)v^2/w.
+\]
+The mean squared radius of $\xi$ is $2r^2/3$, whence
+\begin{align*}
+ -\calE(\nu-\xi)
+ &\ge 2-s_4R-b_4r+\frac{4(s_4-1)}{3R}r^2\\
+ &\ge 2-1.36(1.03)-1.104r+\frac{4(.35)}{3(1.03)}r^2>.1.
+\end{align*}
+The last quadratic decreases up to $.59$, where its value exceeds
+$.105$. Since $\ell_4<.442$ and $t^2\ge.06\delta$,
+\[
+ A(\nu_t)\le b_4+2\ell_4\delta-.1t^2
+ \le b_4+2(.439)\delta .
+\]
+With $.439$ in place of $\ell_4$, the factor $H_4(\delta)$
+in~\eqref{near} exceeds $.004$ throughout the remaining interval.
+This completes the proof of Theorem~\ref{main}.
+
+\section*{Lean verification}
+The source bundles and run logs in the
+\href{https://github.com/SS-SCX/math-results}{companion repository}
+check the main classification in Theorem~\ref{main}.
+The declarations use probability measures bounded by the normalized
+volume measure and require an integrable squared norm. In dimensions
+one through four they give the minimum and the equality case after
+centering. In dimensions at least five, the terminal declarations
+\texttt{actual\_capped\_unique\_positive\_shell\_dge5} and
+\texttt{actual\_unique\_positive\_shell\_crossing\_dge5}
+give an actual minimizing shell of positive inner radius, characterize
+equality after centering, and prove uniqueness of the positive crossing.
+The formal crossing is parametrized by $t=r^d$, with
+$a=(t/(1+t))^{2/d}$.
+
+The archived dimension-one log records a clean source replay.
+The dimension-two, three, four and $d\ge5$ logs record terminal-source
+checks against existing compiled dependencies. They report only
+the standard Lean axioms \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound}
+for the listed declarations. No Lean replay was made for this
+manuscript revision.
+
+\section*{Author contribution and AI use}
+\noindent\textbf{Shan Chenxi.}
+I guided the research, suggested ways to approach the problem, and reviewed the full proof.
+I also proposed revisions to clarify the motivation behind the key constructions.
+Generative AI developed the core argument and assisted with drafting and formalization.
+
+\begin{thebibliography}{9}
+\bibitem{BF}
+A.~Bak\'o--Szab\'o and F.~Fodor,
+On the distribution of the distance of pairs of random points from a spherical shell,
+\emph{ALEA Lat. Am. J. Probab. Math. Stat.} \textbf{23} (2026), 567--582.
+\href{https://doi.org/10.30757/ALEA.v23-21}{doi:10.30757/ALEA.v23-21}.
+
+\bibitem{BG}
+G.~Bonnet, A.~Gusakova, C.~Th\"ale and D.~Zaporozhets,
+Sharp inequalities for the mean distance of random points in convex bodies,
+\emph{Adv. Math.} \textbf{386} (2021), 107813.
+\href{https://doi.org/10.1016/j.aim.2021.107813}{doi:10.1016/j.aim.2021.107813}.
+
+\bibitem{FM}
+R.~L.~Frank and R.~W.~Matzke,
+Minimizers for an aggregation model with attractive--repulsive interaction,
+\emph{Arch. Ration. Mech. Anal.} \textbf{249} (2025), article 15.
+\href{https://doi.org/10.1007/s00205-025-02084-1}{doi:10.1007/s00205-025-02084-1}.
+
+\bibitem{Lavault}
+A.~Lavault,
+\emph{The Ball Fails to Minimize the Variance of Euclidean Distances in
+Dimensions Five and Higher},
+Hexagon preprint 2612.04687v1, 20 December 2026.
+\url{https://hexagonmath.org/2612.04687v1}.
+
+\bibitem{Ly}
+R.~Lyons,
+Distance covariance in metric spaces,
+\emph{Ann. Probab.} \textbf{41} (2013), 3284--3305.
+\href{https://doi.org/10.1214/12-AOP803}{doi:10.1214/12-AOP803}.
+
+\bibitem{St}
+S.~Steinerberger,
+\emph{Some Open Problems}, 31 March 2026 version, Section~28, p.~30.
+The question also appears in Section~29 of the 10 June 2024 version.
+\url{https://faculty.washington.edu/steinerb/openproblems.pdf}.
+\end{thebibliography}
+\end{document}

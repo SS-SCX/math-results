@@ -1,0 +1,245 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+GrunbaumQuadScalar.lean: OK
+Lean source: GrunbaumQuadScalar
+'GrunbaumQuad.slice_bias_nonneg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.monotone_slice_upper_tail_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.slice_bias_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.convex_midpoint_bias_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.convex_slice_tail_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.cumulative_integral_nonneg_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.perpendicular_diagonal_covectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.midSlope_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.uSlice_midpoint_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.vSlice_endpoint_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.cumulative_bias_nonneg_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+GrunbaumQuadSections.lean: OK
+Lean source: GrunbaumQuadSections
+'GrunbaumQuad.quadHull_u_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.uSlice_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.uSlice_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.uSlice_left_of_d_lt_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.quadHull_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.vSlice_eq_uSlice_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.hull_slice_eq_Icc_of_supporting_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.uSlice_left_of_a_lt_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+GrunbaumQuadArea.lean: OK
+Lean source: GrunbaumQuadArea
+'GrunbaumQuad.actual_vertical_area_convex_tail_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.actual_vertical_area_monotone_upper_tail_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.real_area_strip_upper_bias_of_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.real_plane_volume_stripOn_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.verticalUpperStripBias_eq_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.actual_area_convex_tail_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.actual_area_monotone_upper_tail_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.measurableSet_quadHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.quadHull_u_left_actual_area_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.quadHull_v_left_actual_area_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.volume_stripOn_of_Icc_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.real_area_strip_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.real_area_strip_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.real_area_strip_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.real_area_strip_upper_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+GrunbaumQuadProfiles.lean: OK
+Lean source: GrunbaumQuadProfiles
+'GrunbaumQuad.uProfiles_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.uProfiles_strict_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.convex_lower_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.convex_uMidpoint_of_d_lt_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.monotone_uMidpoint_of_a_lt_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.vSlice_eq_global_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.continuous_vProfiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.vProfiles_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.vProfiles_strict_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.convex_vMidpoint_of_d_lt_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.monotone_vMidpoint_of_c_lt_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.uSlice_eq_global_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.continuous_uLowerProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.continuous_uUpperProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.continuous_uMidpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+GrunbaumQuadCaps.lean: OK
+Lean source: GrunbaumQuadCaps
+'GrunbaumQuad.actual_stripArea_primitive_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.actual_stripArea_select_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.quadHull_U_select_both_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.verticalStripRealArea_eq_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.quadHull_V_select_both_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.actual_area_tail_rules_on_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.quadHull_U_convex_tail_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.quadHull_U_monotone_upper_tail_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.quadHull_V_convex_tail_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.quadHull_V_monotone_upper_tail_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+GrunbaumQuadWitness.lean: OK
+Lean source: GrunbaumQuadWitness
+'GrunbaumQuad.quadHull_fixed_opposing_area_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.actual_lowerStripBias_eq_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.verticalLowerStripBias_eq_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.actual_upperStripBias_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.capTripletOfProperties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.rectangular_support_full_bias_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.rectangular_support_common_median_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+GrunbaumQuadRotation.lean: OK
+Lean source: GrunbaumQuadRotation
+'GrunbaumQuad.tendsto_moving_two_cut_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.tendsto_selected_rotating_pair_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.exists_rotating_pair_between_signed_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.tendsto_moving_cap_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.tendsto_selected_offset_of_strict_brackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.antitone_capRealArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.tendsto_selected_cap_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.rotatingCap_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.rotatingTransverse_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.tendsto_rotating_pair_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planar_line_volume_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+GrunbaumQuadQuantile.lean: OK
+Lean source: GrunbaumQuadQuantile
+'GrunbaumQuad.continuous_planarFunctional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planarFunctional_combo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.measurableSet_capOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.continuous_capRealArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planar_image_nontrivial_on_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.exists_planar_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.exists_interior_at_planar_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.capRealArea_support_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.strictAntiOn_capRealArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.exists_cap_quantile_with_brackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planar_body_area_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.exists_continuous_directional_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.rotating_unit_orthogonal_normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.exists_actual_rotating_pair_between_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadQuantile.0.GrunbaumQuad.real_area_inter_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumQuad.four_area_identities_of_cap_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.four_area_partition_of_cap_median_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.exists_actual_four_area_partition_between_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GrunbaumQuadPlacement.lean: OK
+Lean source: GrunbaumQuadPlacement
+'GrunbaumQuad.fromUV_toUV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.toUV_fromUV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.placeUV_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.placeUV_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.placeUV_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.continuous_placeUV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadPlacement.0.GrunbaumQuad.translate_image_eq_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumQuad.volume_placeUV_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.real_area_placeUV_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.placement_area_scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.fromUV_axis_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.placeUV_quadHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.dual_axes_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDot_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDot_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.placed_dual_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.signedHalf_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.signedHalf_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.signedHalf_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.placed_dual_cut_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.placeUV_image_signed_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.real_area_placed_dual_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.originCut_zero_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.real_area_placed_dual_U_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.real_area_placed_dual_V_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadPlacement.0.GrunbaumQuad.stripOn_support_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.GrunbaumQuadPlacement.0.GrunbaumQuad.stripOn_U_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.GrunbaumQuadPlacement.0.GrunbaumQuad.stripOn_U_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadPlacement.0.GrunbaumQuad.stripOn_V_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.GrunbaumQuadPlacement.0.GrunbaumQuad.stripOn_V_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.physicalQuad_has_opposing_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDot_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDot_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDot_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDot_self_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.orthogonal_combo_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.vector_nonzero_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.orthogonal_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.paths_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.continuous_normalPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.continuous_transversePath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.normalPath_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.normalPath_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.transversePath_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.transversePath_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.vectorCut_scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.partition_from_opposing_physical_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.isCompact_physicalQuad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.convex_physicalQuad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.nonempty_interior_physicalQuad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.zero_area_partition_of_planar_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.strict_physicalQuad_prescribed_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.strict_physicalQuad_grunbaum_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.det_fromUV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.exact_area_factor_placeUV' depends on axioms: [propext, Classical.choice, Quot.sound]
+GrunbaumQuadRelabel.lean: OK
+Lean source: GrunbaumQuadRelabel
+'GrunbaumQuad.physicalQuad_flip_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.physicalQuad_flip_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.physicalQuad_swap_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDet_neg_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDet_neg_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDet_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDot_self_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.physicalQuad_fraction_of_b_above_a_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.distinct_physicalQuad_grunbaum_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean source: GrunbaumQuadTies
+'GrunbaumQuad.physicalQuad_center_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadTies.0.GrunbaumQuad.radial_vertex_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.physicalQuad_radial_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.physicalQuad_scaled_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDet_scale_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.physicalQuad_area_scaled_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.nested_body_window_area_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.physicalQuad_homothetic_area_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.normalizeCut_scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.normalizeCut_halfPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.normalizeCut_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.normalizeCut_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadTies.0.GrunbaumQuad.real_cap_add_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumQuad.cap_masses_of_four_area_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.unit_cap_pair_of_orthogonal_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadTies.0.GrunbaumQuad.abs_coordinate_of_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumQuad.unit_cut_coordinate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.unit_cut_eval_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.unit_cut_offset_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.cut_normal_nonzero_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadTies.0.GrunbaumQuad.unitCapPair_closed_planeC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.GrunbaumQuadTies.0.GrunbaumQuad.tendsto_moving_window_nested_body' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumQuad.orthogonal_partition_closed_under_nested_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumQuad.radialDelta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.radialDelta_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.radialDelta_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.eventually_perturbed_radii_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadTies.0.GrunbaumQuad.perturb_le_homothetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumQuad.physicalQuad_grunbaum_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.planeDet_smul_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadTies.0.GrunbaumQuad.unit_diagonal_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.GrunbaumQuadTies.0.GrunbaumQuad.diagonal_to_negative_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.GrunbaumQuadTies.0.GrunbaumQuad.diagonal_to_positive_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumQuad.convexQuadrilateral_grunbaum_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumQuad.convexQuadrilateral_grunbaum_quadrants' depends on axioms: [propext, Classical.choice, Quot.sound]
+Standard-only axiom checks: 194 of 194 (159 inherited + 35 ties)

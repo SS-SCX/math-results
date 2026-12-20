@@ -1,0 +1,332 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=1.08in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Unequal orthogonal area partitions of convex quadrilaterals},pdfauthor={Shan Chenxi}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\area}{\operatorname{area}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\half}{\tfrac12}
+
+\title[Orthogonal area partitions of convex quadrilaterals]
+{Unequal orthogonal area partitions of convex quadrilaterals}
+\author{Shan Chenxi}
+\address{City University of Hong Kong}
+\subjclass[2020]{52A10, 52A38, 52B05}
+\keywords{convex quadrilateral, orthogonal partition, Gr\"unbaum problem, Lean}
+\date{December 2026}
+
+\begin{document}
+\begin{abstract}
+For every nondegenerate convex quadrilateral and every
+\(t\in[0,1/4]\), two perpendicular lines divide its area into cyclic
+fractions \(t,t,\half-t,\half-t\). This answers Problem~8.1 of
+Mart\'inez-Sandoval. We use the directions of the diagonal angle
+bisectors to compare truncated integrals of section-midpoint
+biases. Those integrals supply opposite signs for a continuously
+rotating partition. The exact area statement for the filled
+quadrilateral is also verified in Lean.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Two perpendicular lines can divide a continuous planar mass into
+four equal parts \cite{grunbaum}. The unequal version asks for two
+adjacent pieces of a given area fraction \(t\) and two adjacent
+pieces of fraction \(\half-t\). For uniform area on a convex body,
+the question is attributed to Gr\"unbaum in B\'ar\'any's
+\emph{Quadrupartitions} problem \cite{openproblems,ms}. Arocha,
+Jer\'onimo-Castro, Montejano and Rold\'an-Pensado proved the assertion
+when the diameter is at least \(\sqrt{37}\) times the minimum width
+\cite{aroc}. Mart\'inez-Sandoval proved it for planar convex bodies
+with an orientation-reversing affine symmetry, including triangles
+and trapezoids, and posed the case of arbitrary convex quadrilaterals
+as Problem~8.1 \cite{ms}. The same paper found counterexamples for
+smooth positive densities in B\'ar\'any's separate problem on
+general measures. Those do not settle the uniform convex-body
+problem.
+
+\begin{theorem}\label{thm:main}
+Let \(K\subset\R^2\) be a convex quadrilateral with four distinct
+vertices in cyclic order and with its two diagonals crossing
+transversely in their interiors. For every \(0\leq t\leq 1/4\),
+there are two perpendicular lines for which the areas of the four
+pieces, in cyclic order, are
+\[
+   t\area(K),\quad t\area(K),\quad
+   \bigl(\half-t\bigr)\area(K),\quad
+   \bigl(\half-t\bigr)\area(K).
+\]
+Here a piece of area zero is allowed at \(t=0\).
+\end{theorem}
+
+Why look at the diagonals? Their angle bisectors supply two
+perpendicular directions without requiring the quadrilateral
+itself to have a symmetry. In adapted coordinates, the midpoints
+of parallel sections in these directions are convex or monotone.
+This is enough to control how much of a small cap lies on each
+side of the perpendicular area median.
+
+\section{Signed area in a cap}
+
+Write \(\mu\) for the probability measure obtained by normalizing
+area on a compact convex planar body \(K\) of positive area.
+For a unit vector \(u\) and \(p\in(0,1)\), let \(C_u(p)\) be the
+upper half-plane perpendicular to \(u\) whose intersection with
+\(K\) has mass \(p\). Let \(J\) be rotation by a right angle and set
+\[
+    G_p(u)=\mu\bigl(C_u(p)\cap C_{Ju}(\half)\bigr)-\frac p2.
+\]
+A zero of \(G_p\) gives the desired partition with \(p=2t\):
+the median divides both the cap and its complement in half.
+
+The cut offsets defining \(C_u(p)\) are unique. Indeed, every open
+strip between two levels strictly inside the projected support of
+\(K\) meets its interior, so it has positive area. The offsets
+are continuous in \(u\): for a converging sequence of directions,
+all offsets lie in a common bounded interval. Every subsequential
+limit gives mass \(p\), since the moving half-plane indicators
+converge off the limiting line. Uniqueness gives convergence of the
+offsets along the whole sequence. The same indicator argument
+then proves continuity of \(G_p\).
+
+For the sign comparison, use two coordinates \(X,Y\) whose level
+lines are physically perpendicular. Rescaling either coordinate
+by a positive factor does not affect the cut.
+Let \(m_Y\) be the median level of \(Y\), and define
+\[
+    H_X(p)=
+    \mu\bigl(\{X\geq q_X(p)\}\cap\{Y\geq m_Y\}\bigr)-\frac p2 ,
+\]
+where \(q_X(p)\) is the upper \(p\)-cap level in \(X\). Define
+\(H_Y\) by interchanging \(X,Y\). These functions extend continuously
+to \(p=0,1\) with value zero. The two median caps give a common
+defect
+\begin{equation}\label{eq:D}
+ H_X(\half)=H_Y(\half)
+ =\mu\bigl(\{X\geq m_X,\ Y\geq m_Y\}\bigr)-\tfrac14=:D.
+\end{equation}
+
+\begin{lemma}\label{lem:tails}
+Let \(M(x)\) be the midpoint of the \(Y\)-section at \(X=x\), with
+\(x\) in the interior of the projected support.
+\begin{enumerate}
+\item If \(M\) is convex, then \(D\geq0\) implies \(H_X(p)\geq0\)
+for \(0<p\leq\half\). Also \(D\leq0\) implies
+\(H_X(1-p)\leq0\) for \(0<p\leq\half\).
+\item If \(M\) is nondecreasing, then \(H_X(p)\geq0\)
+for all \(0\leq p\leq1\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+At a fixed section, the length above \(m_Y\) minus half the
+section length has the sign of \(M(x)-m_Y\). This also holds when
+the median is outside the section: the difference then saturates
+at plus or minus half the section length. By Fubini's theorem,
+\(H_X(p)\) integrates this signed length, multiplied by the
+constant area normalization, over the upper tail \(x\geq q_X(p)\).
+Its integral over the whole support is zero because the line
+\(Y=m_Y\) bisects \(K\).
+
+If \(M\) is convex, the positive parts of the signed length, when
+present, are intervals adjacent to the ends of the support; the
+intervening signed length is nonpositive. As \(p\) increases from
+\(0\) to \(1\), \(H_X\) thus first increases, then decreases, then
+increases, with some of these stages possibly absent. On a
+nonempty final increasing stage it is strictly below \(H_X(1)=0\)
+until \(p=1\). On a nonempty initial increasing stage it is
+strictly above \(H_X(0)=0\) after \(p=0\). It follows that a strictly
+negative value at an interior argument stays strictly negative
+at all later interior arguments, and a strictly positive value
+stays strictly positive at all earlier interior arguments.
+Evaluating at \(\half\) proves part~1, including \(D=0\).
+If \(M\) is nondecreasing, the signed length is nonpositive before
+its nonnegative part as \(x\) increases. Integrating from the
+right first accumulates nonnegative contributions before returning
+to zero. This proves part~2.
+\end{proof}
+
+Let \(n_X,n_Y\) be the physical unit normals pointing toward
+increasing \(X,Y\). Choose the sense of the right-angle rotation
+\(J\) so that \(Jn_X=n_Y\). For \(p\in(0,\half]\), the four test
+directions give
+\begin{equation}\label{eq:four-signs}
+\begin{aligned}
+ G_p(n_X)&=H_X(p), &\qquad G_p(n_Y)&=-H_Y(p),\\
+ G_p(-n_X)&=H_X(1-p), & G_p(-n_Y)&=-H_Y(1-p).
+\end{aligned}
+\end{equation}
+For example, the lower \(p\)-cap in \(X\) is the complement of the
+upper \((1-p)\)-cap up to a null line. Its overlap with the
+\emph{lower} \(Y\)-median half-plane is \(p/2+H_X(1-p)\), which
+explains the third sign.
+
+\section{The diagonal directions}
+
+Translate the intersection of the diagonals to the origin.
+Let \(e_1,e_2\) be unit vectors along the two diagonals. Write a
+physical point as \(x e_1+y e_2\), and put
+\[
+                 X=x+y,\qquad Y=y-x.
+\]
+The signs of the diagonal vectors and the choice of which diagonal
+is first may be chosen so that the four vertices in \((X,Y)\)
+coordinates are
+\begin{equation}\label{eq:verts}
+ A=(-a,a),\qquad B=(b,b),\qquad C=(c,-c),\qquad D_0=(-d,-d),
+\end{equation}
+where \(a,b,c,d>0\), \(b\) is a largest radius, and \(a\leq c\).
+Point \(e_2\) toward a longest half-diagonal and point \(e_1\)
+toward the longer half of the other diagonal.
+
+The gradients of \(X\) and \(Y\) in the physical plane are
+perpendicular. In fact, the Gram matrix of \(e_1,e_2\) is
+\(
+\left(\begin{smallmatrix}1&\rho\\ \rho&1\end{smallmatrix}\right)
+\)
+with \(\rho=e_1\cdot e_2\) and \(|\rho|<1\). Its inverse gives
+the inner product on the coordinate covectors. The covectors
+\((1,1)\) and \((-1,1)\) are orthogonal for that inner product,
+since the inverse Gram matrix is symmetric with equal diagonal
+entries. The coordinate change has constant Jacobian, so it
+preserves area fractions.
+
+First assume that the four radii are pairwise distinct. Let \(M_X\)
+be the midpoint of the vertical section at coordinate \(X\) and
+\(M_Y\) the midpoint of the horizontal section at coordinate \(Y\).
+For a convex polygon the lower endpoint of either section is a
+convex function and the upper endpoint is concave. In particular,
+when one edge spans the whole projection and supplies the upper
+endpoints, the midpoint function is convex.
+
+\paragraph{Case \(d<a\).}
+The \(X\)-extrema are \(A,B\), and the upper \(Y\)-endpoint lies
+on the single edge \(AB\). The \(Y\)-extrema are \(C,B\), and the
+upper \(X\)-endpoint lies on \(CB\). Thus both midpoint profiles
+are convex. If \(D\geq0\), Lemma~\ref{lem:tails} gives
+\(H_X(p),H_Y(p)\geq0\). If \(D\leq0\), it gives
+\(H_X(1-p),H_Y(1-p)\leq0\). By \eqref{eq:four-signs}, in either
+case some value of \(G_p\) is nonnegative and some value is
+nonpositive.
+
+\paragraph{Case \(a<d\).}
+The \(X\)-projection runs from \(-d\) to \(b\). Its upper chain
+is \(D_0AB\), and its lower chain is \(D_0CB\). We show that
+\(M_X\) is nondecreasing by adding the two endpoint slopes:
+\[
+\begin{array}{c|c|c}
+\text{interval in }X &\text{upper slope}&\text{lower slope}\\ \hline
+(-d,-a)&(a+d)/(d-a)&(d-c)/(d+c)\\
+(-a,c)&(b-a)/(b+a)&(d-c)/(d+c)\\
+(c,b)&(b-a)/(b+a)&(b+c)/(b-c)
+\end{array}
+\]
+The first sum is positive, since its upper slope exceeds \(1\)
+and its lower slope exceeds \(-1\). The last sum is positive.
+The middle sum is
+\[
+              \frac{2(bd-ac)}{(b+a)(d+c)}\geq 0,
+\]
+as \(b\geq c\) and \(d\geq a\).
+Therefore \(H_X(p)\geq0\) for every \(p\), and \(D\geq0\).
+
+If \(c>d\), the edge \(CB\) spans the \(Y\)-projection
+and supplies the upper \(X\)-endpoint. Thus \(M_Y\) is convex
+and \(H_Y(p)\geq0\) for \(0<p\leq\half\). If \(c<d\), the
+\(Y\)-projection has extrema \(D_0,B\). Both chains \(D_0CB\)
+and \(D_0AB\) are increasing in \(X\) as \(Y\) increases,
+by \eqref{eq:verts} and \(a<d,\ c<d\). Hence \(M_Y\) is
+nondecreasing, again giving \(H_Y(p)\geq0\). The first row of
+\eqref{eq:four-signs} provides the two required signs.
+
+The circle of physical directions is connected. The sign
+comparison and continuity of \(G_p\) yield a zero, proving the
+assertion for distinct radii and all \(0<p\leq\half\).
+
+\section{Ties and the zero-area endpoint}
+
+For tied radii, choose pairwise distinct positive perturbations of
+the radii on the same four rays, tending to the original radii
+from above. Write \(K_n\) for the resulting quadrilaterals.
+There are numbers \(\varepsilon_n\downarrow0\) such that
+\[
+                  K\subset K_n\subset(1+\varepsilon_n)K,
+\]
+where the dilations are about the diagonal intersection. In
+particular \(\area(K_n\setminus K)\to0\). For fixed
+\(0<p\leq\half\), take the two cuts on each \(K_n\), with unit
+normals. Their offsets stay bounded because each cut has mass on
+both sides and the bodies stay bounded. Extract a subsequence
+along which both normals and both offsets converge. The limiting
+normals are unit and perpendicular. Away from the two limiting
+lines, the indicators of each of the four regions converge. The
+area error from replacing \(K_n\) with \(K\) is at most
+\(\area(K_n\setminus K)\). All four area identities therefore
+hold in the limit.
+
+At \(p=0\), choose a supporting line so that one of its closed
+half-planes meets \(K\) only in a null set. Use the perpendicular
+area median as the second cut. The small pieces have area zero
+and each other piece has half the total area. This proves
+Theorem~\ref{thm:main}.
+
+\section*{Formal verification and scope}
+
+The Lean declaration
+\texttt{GrunbaumQuad.convexQuadrilateral\_grunbaum\_quadrants}
+states existence of two nonzero perpendicular cut normals and
+the four exact Lebesgue areas for the filled convex hull of the
+four vertices. Its hypotheses are the open-diagonal crossing,
+nonzero diagonal determinant, and \(0\leq t\leq1/4\).
+Distinct lengths and geometric symmetry are not required.
+Boundaries of the cutting lines are Lebesgue null.
+
+The accompanying verification record rebuilds the eleven project
+modules from source with Lean~4.19.0 and Mathlib pinned to revision
+\texttt{c44e0c8ee63ca166450922a373c7409c5d26b00b}, using already
+built upstream dependencies. All 194 listed axiom checks report
+only \texttt{propext}, \texttt{Classical.choice}, and
+\texttt{Quot.sound}. This record covers the quadrilateral theorem;
+it does not assert a result for arbitrary planar convex bodies
+or nonuniform masses.
+
+\section*{Author contribution and use of generative AI}
+
+Shan Chenxi requested the preparation of the quadrilateral result
+for publication, with an explicit comparison to prior work and
+a reproducible Lean record. Generative AI developed the proof and
+Lean formalization and assisted with writing the manuscript.
+The Lean kernel checks the formal statement described above.
+
+\begin{thebibliography}{9}
+\bibitem{openproblems}
+N.~Alon, Open problems, in \emph{Fete of Combinatorics and
+Computer Science}, Bolyai Society Mathematical Studies, vol.~20,
+Springer, 2010, pp.~355--365 (includes I.~B\'ar\'any's
+\emph{Quadrupartitions}).
+
+\bibitem{aroc}
+J.~L.~Arocha, J.~Jer\'onimo-Castro, L.~Montejano, and
+E.~Rold\'an-Pensado, On a conjecture of Gr\"unbaum concerning
+partitions of convex sets, \emph{Period. Math. Hungar.} \textbf{60}
+(2010), 41--47. \href{https://doi.org/10.1007/s10998-010-1041-7}
+{doi:10.1007/s10998-010-1041-7}.
+
+\bibitem{grunbaum}
+B.~Gr\"unbaum, Partitions of mass-distributions and of convex
+bodies by hyperplanes, \emph{Pacific J. Math.} \textbf{10}
+(1960), 1257--1261.
+
+\bibitem{ms}
+L.~Mart\'inez-Sandoval, Counterexamples and symmetry for uneven
+orthogonal mass partitions in the plane,
+\href{https://arxiv.org/abs/2609.16757v2}{arXiv:2609.16757v2},
+2026. See Problem~8.1.
+\end{thebibliography}
+\end{document}
+
