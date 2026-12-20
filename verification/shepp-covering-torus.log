@@ -1,0 +1,45 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Fresh project output directory (existing dependency archives; rebuilding all novel/source-interface modules).
+
+Checking SheppInteriorGeometry
+'SheppStratified.unrestricted_lens_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.coversEveryTail_eq_zero_of_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SheppMetricSufficiency
+'SheppStratified.TorusPort.sparse_cover_every_tail_of_local_ball_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.TorusPort.coversEveryTail_eq_one_of_local_ball_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking SheppMetricSchedule
+'SheppStratified.TorusPort.exists_scale_aligned_schedule_of_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking SheppTorusGeometry
+'SheppStratified.TorusPort.measurePreserving_quo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.TorusPort.torusHaar_ball_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.TorusPort.torusHaar_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.TorusPort.dist_cubeLift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SheppTorusLens
+'SheppStratified.TorusPort.torusHaar_lens_zero_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.TorusPort.torusHaar_lens_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SheppTorusSchedule
+Try this: ring_nf
+'SheppStratified.TorusPort.exists_torus_cell_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SheppFixedTorus
+'SheppStratified.TorusPort.torus_hit_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.TorusPort.torus_local_lens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheppStratified.TorusPort.coversEveryTail_fixedFlatTorus_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SheppStratified.TorusPort.coversEveryTail_fixedFlatTorus_harmonic_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Seven source modules passed.
