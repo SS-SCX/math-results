@@ -1,0 +1,181 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Solutions of Maksa's weighted functional equation},
+            pdfauthor={Shan Chenxi}}
+
+\newtheorem{theorem}{Theorem}
+\newcommand{\R}{\mathbb R}
+
+\title{Solutions of Maksa's weighted functional equation}
+\author{Shan Chenxi\\ \small City University of Hong Kong}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We classify the real-valued solutions on the closed unit interval of Maksa's weighted functional equation
+\((1-x-y)f(xy)=x f((1-x)y)+y f(x(1-y))\).
+They are exactly the restrictions of real derivations, and the extension is unique. The proof needs no regularity assumption. A few substitutions give a doubling identity near zero. That identity lets us subdivide an increment into finitely many equal pieces and prove additivity without taking a limit.
+\end{abstract}
+
+\section{Introduction and main theorem}
+
+Gyula Maksa posed the following weighted equation on the closed unit interval at the 1992 Oberwolfach symposium on functional equations~\cite[Problem~30, p.~300]{MaksaOriginal}. The same formulation is recorded by Sahoo~\cite[Eq.~(2)]{Sahoo} and by Sahoo and Kannappan~\cite[Eq.~(1.14)]{SK}. Sahoo showed that its solutions satisfy an unweighted four-term equation. He used Dar\'oczy and J\'arai's measurable classification for that equation~\cite{DJ} to conclude that the only measurable solution of Maksa's equation is zero. The question here is what happens without measurability. The weights, which are absent from the four-term equation, determine a unique extension with the Leibniz rule.
+
+A real derivation is an additive map \(D:\R\to\R\) that satisfies
+\[
+ D(XY)=X D(Y)+Y D(X) \qquad (X,Y\in\R).
+\]
+
+\begin{theorem}\label{thm:main}
+Let \(f:[0,1]\to\R\). The identity
+\begin{equation}\label{eq:M}
+ (1-x-y)f(xy)=x f((1-x)y)+y f(x(1-y))
+ \qquad(x,y\in[0,1])
+\end{equation}
+holds if and only if \(f\) is the restriction of a real derivation. That derivation is unique.
+\end{theorem}
+
+\section{Reflections and dyadic homogeneity}
+
+Assume \eqref{eq:M}. Substituting \((x,y)=(0,0)\) gives \(f(0)=0\). Setting \(x=1\) gives \(f(1-s)=-f(s)\) for \(s>0\), so \(f(1)=0\) and the identity also holds at \(s=0\). In particular, \(f(1/2)=0\). Setting \(y=1/2\) and \(x>0\) gives \(-x f(x/2)=x f((1-x)/2)\). With the already known endpoint values, the two reflections are therefore
+\begin{equation}\label{eq:reflections}
+ f(1-s)=-f(s) \quad(0\le s\le1),\qquad
+ f(1/2-s)=-f(s) \quad(0\le s\le1/2).
+\end{equation}
+Adding \eqref{eq:M} at \((x,y)\) and \((1-x,y)\), then collecting terms, gives \(y\) times the following sum as zero:
+\begin{equation}\label{eq:R}
+ f(xy)+f(x(1-y))+f((1-x)y)+f((1-x)(1-y))=0 .
+\end{equation}
+It holds when \(y>0\); for \(y=0\) it follows from \(f(0)=0\) and \eqref{eq:reflections}.
+
+The reflections alone do not force additivity. To extract a scaling law, we use both the weighted and unweighted identities at \(y=1/3\). Fix \(0<t\le1/12\) and put \(q=9t\). To track the four substitutions, write
+\[
+\begin{array}{c|cccccccc}
+ \text{symbol}&a&b&c&d&e&g&h&i\\
+ \text{argument of }f
+ &t&t+1/6&t+1/3&2t&2t+1/6&4t&2t+1/3&4t+1/3 .
+\end{array}
+\]
+The arguments are in \([0,2/3]\). The corresponding entries are
+\[
+\begin{array}{c|rrrr}
+ x & f(x/3)&f(2x/3)&f((1-x)/3)&f(2(1-x)/3)\\ \hline
+ 3t      &a&d&-b&-h\\
+ 1/2+3t  &b&h&-c&-e\\
+ 6t      &d&g&-e&-i\\
+ 1/2+6t  &e&i&-h&\text{not used}
+\end{array}
+\]
+Every \(x\) here belongs to \([0,1]\). Each negative entry follows by pairing its argument with the abbreviated one under one of the reflections \eqref{eq:reflections}. The pairs for \(f((1-x)/3)\) sum to \(1/2\). For \(f(2(1-x)/3)\), the first and third pairs sum to \(1\), and the second sums to \(1/2\).
+
+At \(y=1/3\), the weighted equation reads
+\[
+ f(2x/3)=(2-3x)f(x/3)-3x f((1-x)/3).
+\]
+Its four evaluations give
+\begin{align*}
+ d&=(2-q)a+qb, & h&=(1/2-q)b+(3/2+q)c,\\
+ g&=(2-2q)d+2qe, & i&=(1/2-2q)e+(3/2+2q)h .
+\end{align*}
+The first three rows of \eqref{eq:R} give \(a+d=b+h=c+e\) and \(d+g=e+i\). Set \(B=b-a\) and \(C=c-a\). In \(a+d=b+h\), replace \(d,h\) by their weighted expressions to get
+\[
+ (3/2-2q)B+(3/2+q)C=0.
+\]
+In \(d+g=e+i\), replace \(g,i\) by theirs. This gives
+\((3-2q)d+(4q-3/2)e-(3/2+2q)h=0\).
+Now substitute \(e=a+d-c\) and \(h=a+d-b\). The terms involving \(d\) cancel, and the result is
+\[
+ (3/2+2q)B+(3/2-4q)C=0.
+\]
+The determinant of the two equations is \((3/2)q(4q-9)\), which is nonzero for \(0<q\le3/4\). Thus \(b=c=a\) and \(d=2a\). Since \(f(0)=0\), we have proved
+\begin{equation}\label{eq:dyadic}
+ f(2t)=2f(t) \qquad (0\le t\le1/12).
+\end{equation}
+
+\section{From increments to a derivation}
+
+The scaling law makes it possible to compare the weighted equation at two nearby arguments without taking a derivative.
+
+For \(0<x\le1/6\) and \(0\le y\le1\), apply \eqref{eq:M} at \((x/2,y)\), multiply by two, and use \eqref{eq:dyadic} at \(xy/2\) and \(x(1-y)/2\). Both arguments are at most \(1/12\). The resulting equation is
+\[
+ (1-x/2-y)f(xy)=x f(y-xy/2)+y f(x(1-y)).
+\]
+Subtracting \eqref{eq:M} at \((x,y)\) and dividing by \(x\) gives an exact increment:
+\begin{equation}\label{eq:inc}
+ f(y-xy/2)-f(y-xy)=f(xy/2).
+\end{equation}
+
+Put \(\delta=1/12\). We show that \(f(u+v)=f(u)+f(v)\) when \(u,v\ge0\) and \(u+v\le\delta\). The zero cases follow from \(f(0)=0\), so take \(u,v>0\). Choose \(N\) so large that \(\lambda=v/2^N\le u/10\). For \(w=u+j\lambda\), \(0\le j<2^N\), use
+\[
+ y=w+2\lambda,\qquad x=\frac{2\lambda}{w+2\lambda}.
+\]
+Here \(0<y\le u+v+\lambda\le1/6\), and \(w\ge10\lambda\) gives \(0<x\le1/6\). Equation \eqref{eq:inc} gives \(f(w+\lambda)-f(w)=f(\lambda)\). Telescoping the \(2^N\) increments and applying \eqref{eq:dyadic} repeatedly yields
+\begin{equation}\label{eq:add}
+ f(u+v)-f(u)=2^N f(\lambda)=f(v).
+\end{equation}
+The subdivision uses finitely many exact identities; it requires no limiting information about \(f\).
+
+For \(X\ge0\), define \(D(X)=2^n f(X/2^n)\) with \(n\) large enough that \(X/2^n\le\delta\). Equation \eqref{eq:dyadic} shows that increasing \(n\) leaves the expression unchanged. With a common \(n\) chosen for \(X,Y,X+Y\), equation \eqref{eq:add} gives additivity on the nonnegative reals. Extend \(D\) oddly to \(\R\). Additivity for a sum of opposite signs follows by subtracting the smaller magnitude from the larger in the nonnegative additive identity. This is an additive extension of \(f\) from \([0,\delta]\). Uniqueness follows because any additive extension must satisfy \(D(X)=2^n D(X/2^n)\).
+
+For \(x,y\in[0,\delta]\), apply \eqref{eq:add} to \(y=(1-x)y+xy\) and \(x=x(1-y)+xy\). Substituting the resulting differences into \eqref{eq:M} leaves
+\[
+ D(xy)=xD(y)+yD(x).
+\]
+For arbitrary \(X,Y\ge0\), choose a common dyadic scale \(m=2^n\) such that \(X/m,Y/m\in[0,\delta]\), apply this identity to \(X/m,Y/m\), and multiply by \(m^2\). Additivity gives \(mD(X/m)=D(X)\), \(mD(Y/m)=D(Y)\), and \(m^2D(XY/m^2)=D(XY)\), establishing the product rule. Oddness extends it to all real pairs.
+
+Conversely, for any real derivation, additivity gives
+\(D((1-x)y)=D(y)-D(xy)\) and \(D(x(1-y))=D(x)-D(xy)\).
+The product rule then proves \eqref{eq:M}. To recover \(f\) on its whole interval, fix \(s\in(0,1)\) and choose \(0<y<\min\{\delta,1-s\}\). Set \(x=s/(1-y)\in(0,1)\). The arguments \(xy\) and \((1-x)y\) lie in \([0,\delta]\), where \(f=D\), and \(x(1-y)=s\). Subtracting \eqref{eq:M} for \(D\) from that for \(f\) leaves \(y(f(s)-D(s))=0\). The endpoints agree since \(f(0)=f(1)=0\) and a derivation vanishes at \(0,1\). This proves Theorem~\ref{thm:main}.
+
+\section{Scope of the classification}
+
+Nonzero solutions exist: assign any nonzero value to a member of a transcendence basis of \(\R\) over \(\mathbb Q\), extend the assignment by rational differentiation, and then extend the derivation through the separable algebraic extension. The restriction of a nonzero additive map cannot vanish on all of \([0,1]\), since integer scaling determines it everywhere.
+
+The unweighted equation \eqref{eq:R} is weaker, even with the endpoint values and both reflections imposed. For example, fix a transcendental \(\alpha\in(0,1)\) and take a \(\mathbb Q\)-linear map \(A:\R\to\R\) with \(A(1)=A(\alpha^2)=0\) and \(A(\alpha)=1\), using a Hamel basis containing \(1,\alpha,\alpha^2\). Its restriction satisfies \eqref{eq:R}, since the four product arguments sum to \(1\). It also satisfies \eqref{eq:reflections}. At \(x=y=\alpha\), however, the right side of \eqref{eq:M} is \(2\alpha\) while the left side is zero. The theorem concerns Maksa's weighted equation and does not classify the unweighted solutions.
+
+\paragraph{Lean verification.}
+The \href{https://github.com/SS-SCX/math-results/blob/main/maksa-weighted.zip}{Lean archive}
+checks the equivalence and uniqueness in Theorem~\ref{thm:main}.
+The main declaration in \texttt{WeightedDerivations.lean} uses a function
+defined only on the closed interval, with both endpoints included.
+The \href{https://github.com/SS-SCX/math-results/blob/main/verification/maksa-weighted.log}{archived replay log}
+records the theorem and its axiom dependencies in Lean 4.19.0.
+We consulted this log without running Lean again. The construction of
+a nonzero derivation and the example for the unweighted identity are
+outside the formalization.
+
+\paragraph{Author contribution and use of generative AI.}
+I guided the research, suggested ways to approach the problem, and reviewed the full proof. I also proposed revisions to clarify the motivation behind the key constructions. Generative AI developed the core argument and assisted with drafting and formalization.
+
+\begin{thebibliography}{9}
+
+\bibitem{DJ}
+Z.~Dar\'oczy and A.~J\'arai,
+\emph{On the measurable solution of a functional equation arising in information theory},
+Acta Math. Acad. Sci. Hungar. \textbf{34} (1979), 105--116.
+\href{https://doi.org/10.1007/BF01902599}{doi:10.1007/BF01902599}.
+
+\bibitem{MaksaOriginal}
+Gy.~Maksa, Problem~30, in \emph{Report of Meeting: The Thirtieth
+International Symposium on Functional Equations, September 20--26,
+1992, Oberwolfach, Germany}, Aequationes Math.~46 (1993), p.~300.
+
+\bibitem{Sahoo}
+P.~K.~Sahoo,
+\emph{Three open problems in functional equations},
+Amer. Math. Monthly \textbf{102} (1995), 741--742.
+\href{https://doi.org/10.1080/00029890.1995.12004652}{doi:10.1080/00029890.1995.12004652}.
+
+\bibitem{SK}
+P.~K.~Sahoo and P.~Kannappan,
+\emph{Introduction to Functional Equations},
+Chapman \& Hall/CRC, 2011, Section~1.7.
+\href{https://doi.org/10.1201/b10722}{doi:10.1201/b10722}.
+
+\end{thebibliography}
+\end{document}
+

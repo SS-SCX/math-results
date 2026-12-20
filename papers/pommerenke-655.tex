@@ -1,0 +1,207 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,hmargin=24mm,vmargin=21mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Shan Chenxi},pdftitle={Starlike boundary images of logarithmically polar sets}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\D}{\mathbb D}
+\newcommand{\T}{\mathbb T}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Hh}{\mathcal H}
+\newcommand{\Log}{\operatorname{Log}}
+\DeclareMathOperator{\Rea}{Re}
+\DeclareMathOperator{\Ima}{Im}
+\title{Starlike boundary images of logarithmically polar sets}
+\author{Shan Chenxi\\ \small City University of Hong Kong}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A compact set on the unit circle can have zero logarithmic capacity and
+zero measure for every inverse-power logarithmic Hausdorff gauge, yet its
+image under a bounded normalized starlike map can have infinite linear
+measure. This answers both alternatives in Pommerenke's Problem~6.55.
+The construction puts prescribed intervals of moduli on disjoint Cantor
+cylinders; their lengths have a divergent sum. Positive logarithmic
+blocks realize these moduli while preserving starlikeness. We also give
+a modulus interpolation theorem for general compact polar sets and
+explain the connection to earlier potential interpolation results.
+\end{abstract}
+
+\section{The question and the interpolation theorem}
+
+In Problem 6.55 of Hayman and Lingham~\cite{HL}, Pommerenke asks whether the radial-value image of a subset of the circle of zero logarithmic capacity or zero logarithmic Hausdorff measure must have zero linear measure under a bounded normalized starlike function. The editors' source concordance traces the problem to the 1977 collection of Anderson, Barth and Brannan~\cite{ABB}. The known null-set statement concerns the \emph{arguments} of the radial
+values, not their linear measure as points of the plane. This distinction
+suggests prescribing the modulus. The modulus is a $1$-Lipschitz map on
+the plane, so disjoint modulus intervals with divergent total length
+already force infinite linear measure in the boundary image. We retain
+control of the argument to keep the map starlike.
+
+Write \(A(\D)\) for the functions holomorphic in \(\D\) and continuous on \(\overline{\D}\). We use the equivalent energy definition of polarity: a compact \(K\subset\T\) is polar if every probability on \(K\) has infinite energy for the nonnegative kernel \(\log(3/|x-y|)\), valued at \(+\infty\) on the diagonal. For \(s>0\), write \(h_s(t)=(\log(1/t))^{-s}\) for small positive \(t\), with \(h_s(0)=0\); any nondecreasing extension away from zero gives the same Hausdorff null sets.
+
+\begin{theorem}\label{t:main}
+Let \(K\subset\T\) be nonempty, compact and polar, and let \(u:K\to(0,\infty)\) be continuous. For each \(0<\varepsilon<1\) there is an \(f\in A(\D)\) with \(f(0)=0\) and \(f'(0)=1\), injective on \(\overline{\D}\), such that \(f(\D)\) is starlike about zero and
+\[
+ \log|f(\xi)|=u(\xi)\quad(\xi\in K),\qquad
+ \Rea\frac{zf'(z)}{f(z)}>1-\varepsilon\quad(0<|z|<1).
+\]
+The boundary argument has an absolutely continuous lift \(\Theta\), with \(\Theta(t+2\pi)=\Theta(t)+2\pi\) and \(\Theta'\ge 1-\varepsilon\) almost everywhere.
+\end{theorem}
+
+\begin{corollary}\label{c:example}
+There exist a compact \(E\subset\T\) and a bounded normalized starlike map \(f\) such that \(E\) has logarithmic capacity zero, \(\Hh^{h_s}(E)=0\) for every \(s>0\), and \(\Hh^1(f(E))=\infty\). Here \(f(E)\) is the image under radial boundary values.
+\end{corollary}
+
+\section{Small coefficients and bounded approximation}
+
+For \(0<r<1\) and \(\eta\in\T\) set \(L_{r,\eta}(z)=-\Log(1-rz\overline\eta)\), using the principal logarithm. For a probability \(\sigma\) on \(\T\), set \(G_{r,\sigma}=\int L_{r,\eta}\,d\sigma(\eta)\). The logarithms and their averages are holomorphic on \(|z|<1/r\), by their locally uniformly convergent power series. On \(\overline{\D}\),
+\[
+ G_{r,\sigma}(0)=0,\qquad \Rea G_{r,\sigma}\ge-\log2,\qquad |\Ima G_{r,\sigma}|\le\pi/2 .
+\]
+A \emph{block} is a finite sum \(Q=\sum_i c_iG_{r_i,\sigma_i}\) with \(c_i\ge0\), of mass \(m=\sum_i c_i\). We need a block whose mass can be made arbitrarily small without giving up either the accuracy on \(K\) or the uniform bound away from \(K\).
+
+\begin{lemma}\label{l:block}
+If \(h:K\to(0,\infty)\) is continuous and \(\delta>0\), there is a block of mass \(m\le\delta\) for which \(h/4\le\Rea Q\le3h/4\) on \(K\) and \(\|Q\|_{\overline{\D}}\le2\|h\|_K\).
+\end{lemma}
+
+\begin{proof}
+First take a nonempty compact \(A\subset K\). For \(0<s\le1\) minimize the energy of
+\[
+ k_s(x,y)=\log\frac{3}{\sqrt{s^2+|x-y|^2}}
+\]
+over the probabilities on \(A\). Write \(V_s\) for its minimum and
+\(\sigma_s\) for a minimizer. Its potential is
+\[
+ U_s(x)=\int k_s(x,y)\,d\sigma_s(y).
+\]
+A minimizer exists by weak compactness: the kernel is continuous, and the energy is weakly continuous by uniform approximation on \(A\times A\) by sums of products of continuous functions. The minima tend to infinity as \(s\downarrow0\). Otherwise a weak limit of minimizers along a sequence \(s_j\downarrow0\) of bounded energy would have bounded energy for each fixed \(k_t\), because \(k_t\le k_{s_j}\) eventually. Monotone convergence would give finite logarithmic energy on \(A\), a contradiction.
+
+Varying \(\sigma_s\) toward a point mass at \(x\in A\) gives \(U_s(x)\ge V_s\). Since \(\int U_s\,d\sigma_s=V_s\) and \(U_s\) is continuous, equality holds on the support. In addition \(U_s(x)\le V_s+\log2\) for every \(x\in\T\). Indeed, if \(x_0\) is a nearest support point to \(x\), then \(|x_0-y|\le2|x-y|\) for every support point \(y\), so \(k_s(x,y)\le k_s(x_0,y)+\log2\). This upper bound away from \(A\) is why the positive spikes can be summed without losing control of the map.
+
+Put \(s=(1-r)/\sqrt r\). The identity \(|1-rx\overline y|^2=(1-r)^2+r|x-y|^2\) on \(\T\) gives
+\[
+ \Rea G_{r,\sigma_s}(x)=U_s(x)-\log(3\sqrt r).
+\]
+For \(r\ge1/2\) this is \(V_s+O(1)\) on \(A\), and at most \(V_s+C\) on \(\T\), with absolute constants. At distance at least \(\gamma>0\) from \(A\) its absolute value is bounded by a constant \(C_\gamma\) independent of \(s\): the denominator \(|1-rx\overline y|\) is at least \(\gamma/\sqrt2\) and at most \(2\).
+
+Put \(a=\min_K h>0\), \(B=\max_K h\). A polar set contains no arc, since a normalized arc length on an arc has finite logarithmic energy. Thus finitely many cut points off \(K\) give a partition into nonempty compact subsets \(A_i\) that are open relative to \(K\), separated from one another and each with oscillation of \(h\) below \(a/8\). Choose \(x_i\in A_i\), use the preceding construction on each \(A_i\) with a common \(s\), and set \(c_i=h(x_i)/(2V_s(A_i))\). The mass \(m\) tends to zero. Choose \(\gamma>0\) less than a third of the separation when there is more than one piece. At \(x\in A_i\), the contribution from the \(i\)-th term differs from \(h(x)/2\) by at most \(Cc_i+a/16\); the other terms contribute in absolute value at most \(C_\gamma m\). Thus the error from \(h(x)/2\) is below \(a/4\) for small \(s\).
+
+At a point of \(\T\) there is at most one piece within distance \(\gamma\). Its contribution is at most \(B/2+Cm\); the remaining terms contribute at most \(C_\gamma m\). Also \(\Rea Q\ge-m\log2\) and \(|\Ima Q|\le\pi m/2\). Taking \(s\) still smaller gives \(|Q|\le2B\) on \(\T\) and \(m\le\delta\). The maximum modulus principle gives the same norm bound on \(\overline{\D}\).
+\end{proof}
+
+\section{Exact interpolation and radial geometry}
+
+Apply Lemma~\ref{l:block} repeatedly, starting with \(h_0=u/2\), using \(\delta_j=\varepsilon 2^{-j-2}\) at step \(j\), and setting \(h_{j+1}=h_j-\Rea Q_j\) on \(K\). Then \(h_j/4\le h_{j+1}\le3h_j/4\), so \(H=\sum_{j\ge0}Q_j\) converges uniformly on \(\overline{\D}\) and satisfies \(H(0)=0\), \(\Rea H|_K=u/2\). The total mass \(M=\sum_j m_j\) is at most \(\varepsilon/2\). Differentiation of the locally uniform series and the identity
+\[
+ \Rea(1+2zL_{r,\eta}'(z))=\frac{1-r^2|z|^2}{|1-rz\overline\eta|^2}>0
+\]
+give \(\Rea(1+2zH'(z))\ge 1-M\) for \(|z|<1\). Consequently \(f(z)=z\exp(2H(z))\) has the asserted boundary modulus, normalization and order bound.
+
+We give the geometric argument separately because injectivity at the boundary will be used in the length computation. If \(H\in A(\D)\) satisfies \(\Rea(1+2zH'(z))\ge c>0\), put \(W(w)=w+2H(e^w)\) on the closed left half-plane. Integrating \(W'\) along a segment in the open half-plane, then translating boundary segments slightly to the left and passing to the limit, gives
+\begin{equation}\label{e:segment}
+ \Rea \frac{W(w_2)-W(w_1)}{w_2-w_1}\ge c
+\end{equation}
+for distinct \(w_1,w_2\) in the closed half-plane. In particular \(W\) is injective there. Since \(W(w+2\pi i k)=W(w)+2\pi i k\) for integers \(k\), equal nonzero values of \(f\) force equal points of \(\overline{\D}\) by lifting through the complex exponential. Also \(f\) vanishes only at zero.
+
+Fix a real \(\theta\). For each \(s\le0\), equation~\eqref{e:segment} implies that \(t\mapsto\Ima W(s+it)\) increases with lower slope \(c\), and its value is \(t+O(1)\). Write \(t(s)\) for the unique solution of \(\Ima W(s+it)=\theta\). The lower slope gives
+\[
+ c|t(s)-t(s_0)|\le|\Ima W(s+i t(s_0))-\theta|,
+\]
+which proves continuity of \(t(s)\). Put \(R(s)=\Rea W(s+i t(s))\). For \(s_2>s_1\), the numerator in~\eqref{e:segment} at these chosen points is real and the real part of the reciprocal of the denominator is positive, so \(R(s_2)>R(s_1)\). Moreover \(R(s)=s+O(1)\), hence \(R(s)\to-\infty\) as \(s\to-\infty\). The values of \(f(\D)\) on the ray of argument \(\theta\) are exactly the radii \(0\le r<\exp R(0)\). Indeed, all lifts giving argument \(\theta\) modulo \(2\pi\) differ from \(t(s)\) by integral multiples of \(2\pi\), and the corresponding real part is unchanged. This proves starlikeness.
+
+Finally, \(\Theta(t)=t+2\Ima H(e^{it})\) is the boundary argument lift. For one logarithm the derivative of \(2\Ima L_{r,\eta}(e^{it})\) is \(P_{r,\eta}(t)-1\), where \(P_{r,\eta}(t)=(1-r^2)/|1-r e^{it}\overline\eta|^2\) is the Poisson kernel and has integral \(2\pi\) on a period. Thus the derivative of \(2\Ima Q_j(e^{it})\) has \(L^1\) norm at most \(4\pi m_j\) and is at least \(-m_j\). The derivative series converges in \(L^1\), and the functions converge uniformly, so the fundamental theorem of calculus proves absolute continuity and \(\Theta'\ge1-M\) almost everywhere. This completes the proof of Theorem~\ref{t:main}. Since a polar set has zero arc length (positive arc length, normalized, would have finite logarithmic energy), its set of arguments still has zero length.
+
+\section{An explicit Cantor set and an atomic construction}
+
+Let \(T_n=2^{n^2+10}\) and \(\ell_n=e^{-T_n}\) for integers \(n\ge0\). Start with an arc of angular length \(\ell_0\). At level \(n\ge1\), retain the two closed endpoint subarcs of angular length \(\ell_n\) in each parent. Their intersection over all levels is a compact set \(E\) homeomorphic to \(\{0,1\}^{\mathbb N}\) via the successive choices. At level \(n\), the \(2^n\) pieces have chordal diameter at most \(\ell_n\), and distinct pieces are separated by at least \(b\ell_{n-1}\) for an absolute \(b>0\). Indeed the angular gap formed at a split is at least half the length of its parent, and chords and angular differences are comparable on the initial arc. The cover cost \(2^n/T_n^s\) tends to zero for every fixed \(s>0\). For any probability \(\sigma\) on \(E\), pairs in the same level-\(n\) piece contribute logarithmic energy at least
+\[
+ T_n\sum_{I}\sigma(E\cap I)^2\ \ge\ T_n2^{-n}.
+\]
+As the kernel is nonnegative and the bound diverges, \(E\) is polar.
+
+For this \(E\) one can replace the minimization in Lemma~\ref{l:block} entirely by point masses. Select \(\eta_I\in E\cap I\) in each level-\(n\) arc and put \(r_n=1-\ell_n\). For \(x\in I\), \(\ell_n^2\le |1-r_n x\overline{\eta_I}|^2\le2\ell_n^2\); consequently \(\Rea L_{r_n,\eta_I}(x)=T_n+O(1)\). At distance at least \(b\ell_{n-1}/3\) from a center, the absolute real part is at most \(T_{n-1}+C\). Everywhere it is at most \(T_n\), and at most one center can be nearer than \(b\ell_{n-1}/3\). Choose weights \(c_I=h(\eta_I)/(2T_n)\). Their mass is at most \(2^n\|h\|/(2T_n)\) and tends to zero. The cross terms are bounded by this mass times \(T_{n-1}+C\), tending to zero since \(2^nT_{n-1}/T_n=2^{1-n}\). Uniform continuity controls the oscillation on each arc. The same global norm bound follows from the one near term, the vanishing distant bound, and \(|\Ima Q|\le\pi m/2\), \(\Rea Q\ge-m\log2\). The rapid decrease of the arc lengths is doing two jobs: it makes the covering cost small, and it keeps logarithms from neighbouring arcs from interfering. The resulting approximation, fed into the preceding iteration, gives the desired map using only these atomic blocks.
+
+Let \(E_j\) denote the compact cylinder whose first \(1\) occurs at position \(j\ge1\), and define \(g\) on \(E\) by
+\[
+ g(\epsilon)=1+\frac1j\sum_{k\ge1}\frac{\epsilon_{j+k}}{2^k}\quad (\epsilon\in E_j),
+ \qquad g(0,0,\ldots)=1 .
+\]
+It is continuous on each cylinder and at the all-zero sequence, since the increments are bounded by \(1/j\). The binary expansion maps \(E_j\) onto \([1,1+1/j]\) in this formula. Apply Theorem~\ref{t:main} with \(u=2g\). Since the modulus is \(1\)-Lipschitz,
+\[
+ \Hh^1(f(E_j))\ \ge\ \Hh^1(\{|f(\xi)|:\xi\in E_j\})
+ =e^2(e^{2/j}-1)\ \ge\ \frac{2e^2}{j}.
+\]
+The sets \(f(E_j)\) are compact and pairwise disjoint by injectivity. Countable additivity of \(\Hh^1\) on Borel sets now gives \(\Hh^1(f(E))=\infty\), proving Corollary~\ref{c:example}.
+
+\section{Routes from earlier potential theory}
+
+The proof above avoids any interpolation theorem for polar sets. The negative answer also follows from Jesuraj's continuous positive-potential interpolation~\cite[Theorem 2]{Jesuraj}, and the general approximation can be recovered from Evans--Selberg singular potentials. We give the deductions to distinguish the elementary construction from a claim of historical priority.
+
+Apply Jesuraj's theorem to \(g\) on \(E\) in the Green disk \(\Omega=B(0,3)\), with interpolation potential \(q\) harmonic outside \(1/2<|z|<2\). Replace \(q\) in \(\D\) by the harmonic extension of its boundary values, keeping \(q\) elsewhere, and call the result \(p\). This function is continuous and \(0\le p\le q\) by comparison. It is superharmonic: at a center outside \(\D\) its value equals that of \(q\) and its local means are no larger than those of \(q\); at interior centers use harmonicity. It has no positive harmonic minorant, since \(q\) has none. By the Green--Riesz representation, \(p\) is the Green potential of a finite positive measure \(\mu\) supported in \(1\le|a|\le2\). There are no atoms, since an atom would make \(p\) infinite at its location.
+
+In \(\D\), \(p(z)-p(0)=\Rea W_0(z)\), where the explicit disk Green function gives
+\[
+ W_0(z)=\int \big[-\Log(1-z/a)+\Log(1-\overline a z/9)\big]\,d\mu(a).
+\]
+The imaginary parts of the integrands are bounded uniformly, and extend to each boundary point \(\xi\) except possibly for the first term at \(a=\xi\), a set of measure zero. Dominated convergence gives a continuous imaginary part on the closed disk; the real part is continuous since \(p\) is. The first differentiated term after multiplication by \(z\) has real part at least \(-1/2\), by the Poisson kernel identity, and the absolute value of the second is at most \(2/7\). Thus \(\Rea(zW_0')\ge-(11/14)\mu(\Omega)\). For \(\tau>0\) small, the logarithmic-lift argument applied to \(H=\tau W_0\) gives a normalized bounded starlike map whose logarithmic modulus on \(E\) is \(2\tau(g-p(0))\). This affine change of \(g\) still makes the contribution of each \(E_j\) to the image measure at least \(C_\tau/j\). It therefore gives the same negative answer.
+
+For the general interpolation, let \(q_A\) be the Green potential of an Evans--Selberg probability on a compact polar piece \(A\) of \(K\), infinite at each point of \(A\) and harmonic off it~\cite{Evans,Bishop}. Cap it at a large height \(V\). The capped potential is continuous (it is constant near \(A\) by lower semicontinuity), positive and superharmonic, and agrees with \(q_A\) on \(2\le |z|<3\) for large \(V\). Harmonic replacement in the unit disk gives \(p_A\) as above. Its charges have mass one: for \(2<r<3\) the circular mean of the Green function at radius \(r\) with a pole in \(|a|\le2\) equals \(\log(3/r)\), by the logarithmic mean identities. These means agree for \(p_A\) and \(q_A\). Also \(0\le p_A(0)\le q_A(0)=\log3\). The corresponding analytic \(W_A\) therefore has real part \(V+O(1)\) on \(A\), uniformly bounded real part on separated circle sets, real part at most \(V\) everywhere on the circle, uniformly bounded imaginary part, and \(\Rea(zW_A')\ge-11/14\). Positively weighting these functions by \(h(x_i)/(2V)\) for the separated pieces in Lemma~\ref{l:block} gives the same approximation and mass bounds. If needed, first dilate each fixed \(W_A\) to \(W_A(\rho z)\) with \(\rho<1\) so close to one that the uniform distortion is arbitrarily small. The derivative lower bound persists, and the two logarithms each have an angular derivative with a uniformly bounded \(L^1\) norm by the Poisson kernel calculation. The geometric residual iteration then proves the general interpolation, including the absolutely continuous argument.
+
+Bishop~\cite{Bishop} proved a different, more flexible boundary interpolation theorem for unrestricted conformal maps. It includes prescribing a homeomorphism from a compact polar set onto a planar Cantor set, but does not require a starlike image. Here the starlike constraint is retained by prescribing only the modulus and controlling the argument through positive logarithmic blocks. The earlier potential-theory deductions above do supply starlike maps after that extra step.
+
+\section*{Author contribution and AI use}
+I guided the research, suggested ways to approach the problem, and reviewed the full proof. I also proposed revisions to clarify the motivation behind the key constructions. Generative AI developed the core argument and assisted with drafting and formalization.
+
+\section*{Lean verification}
+Lean 4.19.0 verifies the counterexample in Corollary~\ref{c:example}:
+the set is nonempty, compact, of logarithmic capacity zero and null for
+each stated logarithmic gauge; the map is normalized, bounded, starlike
+and injective on the closed disk, and the radial-limit image has infinite
+linear measure. The checked declaration is:
+\begin{quote}\small\texttt{Pommerenke.pommerenke\_problem\_6\_55\_counterexample}\end{quote}
+The general polar-set interpolation theorem and the absolute continuity
+assertion in Theorem~\ref{t:main} are proved in the text, not in this
+formalization. The \href{https://github.com/SS-SCX/math-results/blob/main/verification/pommerenke-655-replay.zip}{complete replay package}
+and the \href{https://github.com/SS-SCX/math-results/blob/main/verification/pommerenke-655.log}{archived log}
+record the ten project modules and the terminal standard-axiom audit.
+This release revises and recompiles the text; it does not rerun Lean.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0pt}
+\bibitem{ABB}
+J.~M. Anderson, K.~F. Barth and D.~A. Brannan,
+\emph{Research problems in complex analysis},
+Bull. London Math. Soc. \textbf{9} (1977), 129--162.
+\href{https://doi.org/10.1112/blms/9.2.129}{doi:10.1112/blms/9.2.129}.
+
+\bibitem{Bishop}
+C.~J. Bishop,
+\emph{Boundary interpolation sets for conformal maps},
+Bull. London Math. Soc. \textbf{38} (2006), 607--616.
+\href{https://doi.org/10.1112/S0024609306018583}{doi:10.1112/S0024609306018583}.
+
+\bibitem{Evans}
+G.~C. Evans,
+\emph{Potentials and positively infinite singularities of harmonic functions},
+Monatsh. Math. Phys. \textbf{43} (1936), 419--424.
+\href{https://doi.org/10.1007/BF01707623}{doi:10.1007/BF01707623}.
+
+\bibitem{HL}
+W.~K. Hayman and E.~F. Lingham,
+\emph{Research Problems in Function Theory: Fiftieth Anniversary Edition},
+Springer, 2019, Problem 6.55.
+\href{https://doi.org/10.1007/978-3-030-25165-9}{doi:10.1007/978-3-030-25165-9};
+\href{https://arxiv.org/pdf/1809.07200\#page=139}{arXiv:1809.07200, PDF page 139}.
+
+\bibitem{Jesuraj}
+R.~Jesuraj,
+\emph{Continuous functions on polar sets},
+Proc. Amer. Math. Soc. \textbf{93} (1985), 262--266.
+\href{https://doi.org/10.1090/S0002-9939-1985-0770533-9}{doi:10.1090/S0002-9939-1985-0770533-9}.
+\end{thebibliography}
+\endgroup
+\end{document}

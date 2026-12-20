@@ -1,0 +1,327 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Shan Chenxi},pdftitle={Singular one-step unitary dilations of bilateral weighted shifts}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\D}{\mathbb D}
+\newcommand{\T}{\mathbb T}
+\newcommand{\TT}{\mathcal S}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\title{Singular one-step unitary dilations of bilateral weighted shifts}
+\author{Shan Chenxi\\ \small City University of Hong Kong}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A contractive bilateral weighted shift has a singular one-step
+unitary dilation if and only if the square-root defect weights
+are nonsummable on both half-lines. In this case the dilation can
+be chosen as a permutation of an orthonormal basis with all cycles
+finite. If either half-line sum converges, every one-step unitary
+dilation contains a reducing bilateral shift. An explicit
+completely nonunitary \(C_{11}\) example answers a question of
+Wu and Takahashi negatively. Its square-root defect belongs
+to every Schatten class \(\mathcal S_p\), \(p>1\), whereas
+trace-class square-root defect obstructs such a dilation in
+the completely nonunitary \(C_{11}\) class.
+\end{abstract}
+
+\section{Introduction and main theorem}
+
+A one-step unitary dilation of a contraction \(T\) on a complex
+Hilbert space \(H\) is a unitary \(U\) on a Hilbert space \(K\)
+with an isometry \(J:H\to K\) such that \(T=J^*UJ\).
+This is the convention in Halmos's dilation theorem \cite{Halmos}
+and in Wu and Takahashi \cite[p.~231]{WT}. A power dilation
+requires \(T^n=J^*U^nJ\) for all \(n\geq1\). Singularity and
+absolute continuity of unitaries are relative to normalized
+arclength on \(\T\). A pure-point unitary, one with an
+orthonormal eigenbasis, is singular.
+
+A contraction is completely nonunitary if it has no nonzero
+reducing subspace on which it acts unitarily. It is of class
+\(C_{11}\) if neither \(T^nx\) nor \(T^{*n}x\) tends to zero in
+norm for any nonzero \(x\). Wu and Takahashi asked whether every such
+completely nonunitary contraction lacks a singular
+one-step unitary dilation \cite[Question~5.1]{WT}. Their
+finite-defect obstruction \cite[Proposition~3.5]{WT} leaves open
+the case of two infinite defect indices. A bilateral weighted shift
+makes the obstruction visible in the two tails: local defects let a vector
+leave the orbit being compressed, but a summable tail can still preserve
+a bilateral-shift component. We first give an exact criterion for scalar
+weighted shifts and then use it to construct the counterexample.
+
+\begin{theorem}\label{thm:shift}
+Let \(T\) be the bilateral weighted shift on \(\ell^2(\Z)\)
+with \(Te_j=w_j e_{j+1}\) and \(|w_j|\leq1\). Set
+\(d_j=(1-|w_j|^2)^{1/2}\). The following are equivalent:
+\begin{enumerate}
+\item \(T\) admits a singular one-step unitary dilation.
+\item \(T\) admits a pure-point one-step unitary dilation.
+\item Both \(\sum_{j\geq0}d_j\) and \(\sum_{j<0}d_j\) diverge.
+\end{enumerate}
+In case~\textup{(3)} one may choose the dilating unitary to be
+a permutation of an orthonormal basis with all cycles finite.
+If either sum converges, every one-step unitary dilation has
+a reducing subspace on which it acts as an unweighted
+bilateral shift.
+\end{theorem}
+
+The two parts of the proof use the same geometry in different
+ways. Summable successive tracking errors produce a genuine
+bilateral orbit in any dilation. Divergent errors allow us to
+transfer each coordinate to a new finite cycle while prescribing
+all adjacent overlaps exactly. The gradual rotations are
+related to Berg's technique for shifts \cite{Berg,GM}; here
+the desired relation is an exact compression, not a perturbation
+modulo compact operators.
+
+\section{Proof of the shift criterion}
+
+We may take \(w_j\in[0,1]\). Indeed, conjugating by a diagonal
+unitary with entries \(u_j\) changes the weight to
+\(\overline{u_{j+1}}w_j u_j\). Set \(u_0=1\) and impose
+\(u_{j+1}=(w_j/|w_j|)u_j\) at each nonzero weight in both
+directions. At a zero weight use \(u_{j+1}=u_j\).
+Unitary equivalence changes only the embedding of the compression.
+Notice that
+\[
+ \sqrt{1-w_j}\leq d_j\leq\sqrt2\sqrt{1-w_j}.
+\]
+
+\paragraph{A summable tail.}
+Suppose \(T=J^*UJ\) and set \(f_j=U^{-j}Je_j\). Then
+\[
+ \norm{f_{j+1}-f_j}^2=\norm{Je_{j+1}-UJe_j}^2=2(1-w_j).
+\]
+If one tail sum of \(d_j\) is finite, \(f_j\) tends to a unit
+vector \(f\) along that end. For any fixed nonzero integer
+\(k\), the two vectors \(U^k f_{j+k}=U^{-j}Je_{j+k}\)
+and \(f_j=U^{-j}Je_j\) are orthogonal. Their limits give
+\(\langle U^k f,f\rangle=0\). Thus \((U^k f)_{k\in\Z}\)
+is orthonormal, and its closed span reduces \(U\), with
+restriction unitarily equivalent to the bilateral shift.
+In particular the scalar spectral measure of \(f\) is Haar,
+so a singular dilation is impossible.
+
+\paragraph{Two divergent tails.}
+Set \(\alpha_j=\arccos w_j\), so \(0\leq\alpha_j\leq\pi/2\)
+and \(\sin\alpha_j=d_j\). The accumulated angles are what let a coordinate disappear after finitely many steps. Both half-line angle sums diverge,
+since \(d_j\leq\alpha_j\). We construct real unit vectors
+\(g_j\) in an auxiliary space with orthonormal basis \(b_m\),
+\(m\in\Z\), such that
+\begin{equation}\label{eq:gpairs}
+ \langle g_{j+1},g_j\rangle=w_j,\qquad
+ \{j:g_j(m)\ne0\}\text{ is finite for every }m.
+\end{equation}
+On the right ray start with \(g_0=b_0\) and use a state
+\[
+ g_j=\cos\phi\,b_m+\sin\phi\,b_{m+1},
+ \qquad m\geq0,\quad 0\leq\phi\leq\pi/2.
+\]
+For the edge of angle \(\alpha=\alpha_j\), if
+\(\phi+\alpha<\pi/2\), keep \(m\) and replace \(\phi\) by
+\(\phi+\alpha\); the overlap is \(\cos\alpha\).
+Otherwise use the new base \(m+1\) and an angle \(\chi\)
+with
+\[
+ \cos\chi=\frac{w_j}{\sin\phi}\quad\text{when }\sin\phi>0.
+\]
+The quotient is in \([0,1]\) because
+\(\phi+\alpha\geq\pi/2\). If \(\sin\phi=0\), then \(w_j=0\);
+use \(\chi=0\). The old and new states share the coordinate
+\(b_{m+1}\), giving the overlap \(\sin\phi\cos\chi=w_j\)
+in both cases. This rule also allows endpoint values \(0\)
+and \(\pi/2\) of the angles.
+
+The base index tends to infinity: if it were eventually
+constant, the angles \(\alpha_j\) would accumulate in \(\phi\)
+by the first rule without reaching \(\pi/2\), contrary to
+their divergent sum. Each fixed coordinate therefore appears
+at only finitely many indices. Starting again from \(g_0=b_0\),
+apply the same procedure on the left ray with the edge weights
+\(w_{-1},w_{-2},\ldots\) and basis \(b_0,b_{-1},b_{-2},\ldots\).
+The overlaps are real and symmetric, giving \eqref{eq:gpairs}
+on both sides.
+
+To turn the finite coordinate windows into cycles without
+introducing a wraparound term in the compression, we add one
+slot to each window. For each nonempty coordinate support, let \(I_m\subset\Z\) be
+the smallest integer interval containing it. Attach an extra
+label \(*_m\) to \(I_m\), and let \(U_m\) be the cyclic permutation
+on \(\ell^2(I_m\cup\{*_m\})\) that moves each integer to its
+successor, the last integer to \(*_m\), and \(*_m\) to the
+first integer. Let \(U=\bigoplus_m U_m\), and, writing
+\(e_{m,j}\) for the basis vector at label \(j\) of its summand,
+put
+\[
+ Je_j=\bigoplus_{m:j\in I_m}g_j(m)e_{m,j}.
+\]
+These vectors have norm one and different integer labels are
+orthogonal in each summand. Thus \(J\) is an isometry.
+An integer label sent to the extra slot contributes nothing
+to a compression matrix entry, and the only other possible
+entry from \(Je_j\) is at \(Je_{j+1}\). Its value is
+\(\sum_m g_j(m)g_{j+1}(m)=w_j\). Hence \(J^*UJ=T\).
+Every summand is finite cyclic and has an orthonormal eigenbasis,
+so \(U\) has pure point spectral type. This proves
+Theorem~\ref{thm:shift}.
+
+For contrast, no singular power dilation is possible for these
+shifts. If \(T^n=J^*U^nJ\) for all \(n\ge1\), then
+\(\langle U^nJe_j,Je_j\rangle=\langle T^n e_j,e_j\rangle=0\)
+for every \(n\ge1\). The negative moments vanish by conjugation.
+Thus the scalar spectral measure of \(Je_j\) is Haar.
+
+\section{An example and the trace-class endpoint}
+
+\begin{corollary}\label{cor:witness}
+There is a completely nonunitary \(C_{11}\) contraction
+similar to a multiplicity-one absolutely continuous unitary
+which has a pure-point one-step unitary dilation. Its
+square-root defect belongs to every \(\TT_p\) with \(p>1\),
+but not to \(\TT_1\).
+\end{corollary}
+
+\begin{proof}
+Take \(w_j=(1-u_j)^{1/2}\), where
+\(u_j=1/[4(|j|+1)^2]\). One has
+\[
+ \sum_{j\in\Z}u_j
+ \leq \tfrac14\left(1+2\sum_{k\geq2}\frac{1}{k(k-1)}\right)
+ =\tfrac34 .
+\]
+Hence a finite product of squared weights is at least \(1/4\),
+by \(\prod(1-u_j)\geq1-\sum u_j\). Applying this to the iterates
+of \(T\) and \(T^*\) gives
+\(\norm{T^n x},\norm{T^{*n}x}\geq\norm{x}/2\), so \(T\)
+is \(C_{11}\). Since all \(u_j>0\),
+\(\norm{Tx}^2=\norm{x}^2-\sum_j u_j|x_j|^2<\norm{x}^2\)
+for every nonzero \(x\), ruling out a unitary reducing
+subspace. This is a pointwise strict inequality;
+\(\norm{T}=1\).
+
+The operator \((I-T^*T)^{1/2}\) is diagonal with entries
+\(1/[2(|j|+1)]\). Both defect indices are infinite, both
+tail sums diverge, and the claimed Schatten memberships
+follow from the \(p\)-series test. Theorem~\ref{thm:shift}
+gives the pure-point dilation, answering Question~5.1
+of \cite{WT} negatively. For similarity, set \(a_0=1\) and
+\(a_{j+1}=w_j a_j\) on both rays. The same product bound
+gives \(1/2\leq a_j\leq2\), and
+\(T\operatorname{diag}(a_j)=\operatorname{diag}(a_j)S\),
+where \(S e_j=e_{j+1}\). The shift \(S\) is multiplication
+by \(z\) on scalar \(L^2(\T)\).
+\end{proof}
+
+The trace-class obstruction extends to the completely
+nonunitary \(C_{11}\) class, by combining a result on polar
+decompositions with trace-class perturbation theory.
+
+\begin{proposition}\label{prop:trace}
+Let \(T\) be a nonzero completely nonunitary \(C_{11}\)
+contraction on a separable complex Hilbert space. If
+\(D_T=(I-T^*T)^{1/2}\in\TT_1\), every one-step unitary
+dilation of \(T\) has a nonzero absolutely continuous part.
+\end{proposition}
+
+\begin{proof}
+Both \(T\) and \(T^*\) are injective by \(C_{11}\).
+Since \(D_T\) is compact, \(\norm{D_T}<1\); otherwise \(D_T\)
+would have a \(1\)-eigenvector in \(\ker T\).
+It follows that \(T\) has closed range, and injectivity of
+\(T^*\) makes the range dense. Thus \(T\) is invertible
+and its polar factor \(V\) is unitary. Also
+\(D_{T^*}=VD_TV^*\in\TT_1\).
+
+This \(T\) is weak in the sense of \cite[Section~4]{BT}:
+\(I-T^*T\) is trace class and the spectrum is not the full disk,
+since \(0\) is in the resolvent. By \cite[Theorem~4.3]{BT},
+\(V\) could be purely singular only if \(T\) were the sum
+of a \(C_0\) contraction and a singular unitary. The unitary
+summand is absent, and \(C_{11}\) excludes \(C_0\) on a
+nonzero space since \(C_0\subset C_{00}\) in the
+Sz.-Nagy--Foia\c{s} theory \cite{SNF}.
+
+In a candidate unitary dilation, identify \(H\) with its image
+and write \(U=\begin{bmatrix}T&A\\B&C\end{bmatrix}\). We may
+restrict to the separable reducing span of \(U^kH\), \(k\in\Z\).
+Unitarity gives \(B^*B=D_T^2\), \(AA^*=D_{T^*}^2\),
+\(C^*C=I-A^*A\), \(CC^*=I-BB^*\).
+Thus \(A,B\in\TT_1\) and both have norm less than one.
+The last two identities make \(C\) invertible on the
+complement, so its polar factor \(W\) is unitary. Finally
+\(I-|T|=(I-T^*T)(I+|T|)^{-1}\) and the corresponding
+expression for \(C\) are trace class. Hence
+\(U-(V\oplus W)\in\TT_1\). The unitary Kato--Rosenblum theorem
+\cite{Carey} preserves the absolutely continuous part under
+this perturbation, and \(V\) has a nonzero such part.
+\end{proof}
+
+Bercovici and Timotin also give a bilateral weighted shift
+with absolutely continuous polar factor in their discussion
+of polar decompositions and one-step dilations
+\cite[Section~5]{BT}. Their example is of class \(C_{00}\);
+the polar spectral type there concerns a different
+operator from the compressing unitary. In Corollary~\ref{cor:witness}
+\(I-T^*T\) itself is trace class. The obstruction in
+Proposition~\ref{prop:trace} concerns its square root.
+
+\paragraph{Lean verification.}
+The \href{https://github.com/SS-SCX/math-results/blob/main/wu-takahashi.zip}{Lean archive}
+checks the one-step counterexample in
+\begin{quote}\small\texttt{WuTakahashi.WuTakahashi\_question51\_counterexample}.\end{quote}
+It verifies the finite-cycle criterion for complex weights and constructs a
+reducing bilateral shift when a real-gauge defect tail is summable.
+The \href{https://github.com/SS-SCX/math-results/blob/main/verification/wu-takahashi.log}{archived Lean 4.19.0 replay}
+records 16 clean project modules and six theorem-axiom checks. The
+\href{https://github.com/SS-SCX/math-results/blob/main/verification/wu-takahashi-complex.log}{separate complex-weight log}
+records the three added phase-normalization and classification modules.
+The terminal declarations use only standard axioms. This revision did not rerun Lean.
+The spectral interpretation, all-powers obstruction and separate
+trace-class perturbation argument are proved in the text, not in these checks.
+
+\paragraph{Author contribution and use of generative AI.}
+I guided the research, suggested ways to approach the problem, and reviewed the full proof. I also proposed revisions to clarify the motivation behind the key constructions. Generative AI developed the core argument and assisted with drafting and formalization.
+
+\begin{thebibliography}{9}
+\bibitem{Berg}
+I. D. Berg, \emph{On operators which almost commute with the shift},
+J. Operator Theory \textbf{11} (1984), 365--377.
+
+\bibitem{BT}
+H. Bercovici and D. Timotin,
+\emph{Weak contractions and trace class perturbations},
+Oper. Matrices \textbf{1} (2007), 65--85.
+\href{https://files.ele-math.com/articles/oam-01-05.pdf}{Full text}.
+
+\bibitem{Carey}
+R. W. Carey, \emph{Trace class perturbations of isometries and
+unitary dilations}, Proc. Amer. Math. Soc. \textbf{45} (1974),
+229--234.
+\href{https://www.jstor.org/stable/2040068}{Full text record}.
+
+\bibitem{GM}
+P. S. Guinand and L. W. Marcoux,
+\emph{On the \((\mathcal U+\mathcal K)\)-orbits of certain weighted shifts},
+Integral Equations Operator Theory \textbf{17} (1993), 516--543.
+
+\bibitem{Halmos}
+P. R. Halmos, \emph{Normal dilations and extensions of operators},
+Summa Brasil. Math. \textbf{2} (1950), 125--134.
+
+\bibitem{SNF}
+B. Sz.-Nagy and C. Foia\c{s}, \emph{Harmonic analysis of
+operators on Hilbert space}, North-Holland, Amsterdam, 1970.
+
+\bibitem{WT}
+P. Y. Wu and K. Takahashi, \emph{Singular unitary dilations},
+Integral Equations Operator Theory \textbf{33} (1999), 231--247.
+\href{https://doi.org/10.1007/BF01233966}{doi:10.1007/BF01233966}.
+\end{thebibliography}
+\end{document}

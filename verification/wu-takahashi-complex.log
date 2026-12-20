@@ -1,0 +1,12 @@
+Checking WuPhaseSequence
+'WuTakahashi.gaugeSeq_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuGaugeOperator
+'WuTakahashi.gauge_dilation_to_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WuTakahashi.gauge_dilation_from_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WuComplexClassification
+'WuTakahashi.complex_oneStep_finite_cycle_iff_both_nonsummable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WuTakahashi.complex_purePoint_one_step_forces_nonsummable_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,273 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A sharp shape dichotomy for the midpoint digamma defect},
+            pdfauthor={Shan Chenxi}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\title{A sharp shape dichotomy for the midpoint digamma defect}
+\author{Shan Chenxi\\City University of Hong Kong}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Elezovi\'c, Giordano and Pe\v{c}ari\'c asked whether the difference
+between the exponential of the digamma function at a midpoint and
+the corresponding root of a gamma ratio is decreasing and convex.
+On the full natural domain, the answer depends on the gap between the
+two shifts. For gaps of at least one, the defect is strictly decreasing
+and strictly convex. For smaller positive gaps, the positive defect
+increases near the left endpoint but tends to zero at infinity. It is then neither monotone
+nor convex nor concave. A rational example with both shifts and the
+argument positive also refutes the later complete-monotonicity conjecture
+of Qi, Guo and Chen.
+\end{abstract}
+
+Let \(\psi=\Gamma'/\Gamma\). For \(d>0\) and \(u>0\), put
+\[
+ E(v)=e^{\psi(v)},\qquad
+ G_d(u)=\left(\frac{\Gamma(u+d)}{\Gamma(u)}\right)^{1/d},
+ \qquad
+ F_d(u)=E(u+d/2)-G_d(u).
+\]
+With \(d=|t-s|\) and \(u=x+\min(s,t)\), this is the function in
+Elezovi\'c--Giordano--Pe\v{c}ari\'c~\cite[Open Problem~1,
+Eq.~(30)]{EGP}, and in Qi--Guo--Chen~\cite[Eq.~(26)]{QGC}.
+The latter paper asks for complete monotonicity on the natural
+domain \(x>-\min(s,t)\). Its separate Open Problem~2 concerns different
+functions; see Chen--Mansour--Zou~\cite[Conjecture~1]{CMZ}. In the
+equal-shift convention of~\cite{QGC} the defect is identically zero.
+
+The recurrence for the gamma function explains why the gap matters.
+At the left endpoint it gives a factor \(u^{1/d}\) in \(G_d(u)\), whose
+derivative tends to zero when \(d<1\). For \(d\ge1\), the signs instead
+come from comparing the curvatures of \(E\) and \(G_d\), which have the
+same asymptotic slope.
+
+\begin{theorem}\label{thm:shape}
+For every \(d>0\), \(F_d\) is positive on \((0,\infty)\) and
+\(F_d(u)\to0\) as \(u\to\infty\). Its shape on that interval is as
+follows.
+\begin{enumerate}
+\item If \(d\ge1\), then \(F_d'(u)<0<F_d''(u)\) for every \(u>0\).
+\item If \(0<d<1\), then
+\[
+ \lim_{u\downarrow0}F_d'(u)=E(d/2)\psi'(d/2)>0.
+\]
+On \((0,\infty)\) the function is neither nonincreasing nor
+nondecreasing, and is neither convex nor concave.
+\end{enumerate}
+Moreover, for \(s=x=1/2000\) and \(t=1001/2000\), the derivative
+with respect to \(x\) in the original problem is greater than
+\(98/3375\).
+\end{theorem}
+
+\begin{proof}
+First,
+\[
+ \log G_d(u)=\frac1d\int_0^d\psi(u+a)\,da
+ <\psi(u+d/2).
+\]
+The strict inequality is Jensen's inequality, since
+\(\psi''(v)=-2\sum_{n\ge0}(v+n)^{-3}<0\).
+This midpoint bound also follows from~\cite[Theorem~5]{EGP}.
+For fixed \(d\), the standard digamma asymptotic gives, uniformly
+for \(0\le a\le d\),
+\[
+ \psi(u+a)=\log u+\frac{a-\tfrac12}{u}+O_d(u^{-2})
+ \qquad(u\to\infty).
+\]
+It follows by exponentiation, both for the midpoint value and
+for the integral mean, that
+\begin{equation}\label{eq:slope}
+ E(u+d/2)=u+\frac{d-1}{2}+O_d(u^{-1}),\qquad
+ G_d(u)=u+\frac{d-1}{2}+O_d(u^{-1}).
+\end{equation}
+This proves positivity and the limit claim. The gamma identities,
+series and asymptotic used here and below may be found in~\cite{DLMF}.
+
+\medskip
+\noindent\emph{Gaps at least one.}
+The component curvatures are given in~\cite[Theorem~1 and
+Corollary~2]{EGP}. For clarity, the sign computation can be written
+as a sum of rational terms. Set \(G_0=E\) for this calculation.
+For \(d\ge0\) let \(a_n=((u+n)(u+d+n))^{-1}\). The trigamma series
+gives \((\log G_d)'=\sum_{n\ge0}a_n\): for \(d>0\), integrate
+\(\psi'\) over an interval of length \(d\) and divide by \(d\).
+On compact subintervals of \(u>0\) the series and its derivative
+converge uniformly. Squaring and differentiating give
+\[
+ \frac{G_d''}{G_d}
+ =\sum_{n\ge0}a_n\left(a_n+2\sum_{j>n}a_j
+              -\frac1{u+n}-\frac1{u+d+n}\right).
+\]
+For a given \(n\), the expression in parentheses is the sum over
+\(j\ge n\), with \(w=u+j\), of
+\[
+\begin{aligned}
+ &\frac1{w(w+d)}+\frac1{(w+1)(w+d+1)}
+ -\frac1{w(w+1)}-\frac1{(w+d)(w+d+1)}
+ \\
+ &\qquad=\frac{1-d^2}{w(w+1)(w+d)(w+d+1)}.
+\end{aligned}
+\]
+Indeed the two subtracted reciprocal products telescope, and the
+two added series sum to \(a_n+2\sum_{j>n}a_j\).
+Thus \(E''>0\) and \(G_d''<0\) for \(d>1\). At \(d=1\), the gamma
+recurrence gives \(G_1(u)=u\).
+
+The derivatives of \(u\mapsto E(u+d/2)\) and \(G_d\) are monotone
+in these respective regimes and tend to \(1\). To see the limit,
+the secant on \([u,2u]\) tends to \(1\) by~\eqref{eq:slope} and
+lies between the two endpoint derivatives, which have the same
+extended limit by monotonicity. The first derivative is therefore
+strictly below \(1\) by strict increase, while \(G_d'\) is strictly
+above \(1\) for \(d>1\) and equal to \(1\) for \(d=1\). Subtracting
+proves the strict signs in part~1.
+
+\medskip
+\noindent\emph{Smaller gaps.} The recurrence gives
+\[
+ G_d(u)=u^{1/d}
+       \left(\frac{\Gamma(u+d)}{\Gamma(u+1)}\right)^{1/d}.
+\]
+The parenthesized factor raised to \(1/d\) is smooth and positive
+at \(u=0\). Since \(1/d>1\), \(G_d'(u)\to0\) at that endpoint,
+whereas \(E'(u+d/2)\to E(d/2)\psi'(d/2)>0\).
+Because \(F_d>0\) and tends to zero at infinity, it has a negative
+derivative somewhere by the mean value theorem. The two signs rule
+out monotonicity. Convexity would propagate a positive derivative
+to a positive lower bound on all later derivatives; concavity
+would do the same with a negative upper bound. Both contradict the
+finite limit at infinity.
+
+\medskip
+\noindent\emph{A positive rational witness.}
+Take \(d=1/2\), \(u=1/1000\), and \(v=u+1/4=251/1000\).
+The function \(R(u)=\Gamma(u+1/2)/\Gamma(u+1)\) is decreasing
+because \(\psi\) is strictly increasing. Therefore
+\(R(u)<R(0)=\sqrt{\pi}\), and
+\[
+ G_{1/2}'(u)
+ =2uR(u)^2+2u^2R(u)R'(u)
+ <2\pi u<1/125.
+\]
+On the other hand \(1/4<v<1/3\). The digamma recurrence and the
+trigamma series yield
+\[
+ \psi(v)=\psi(1+v)-1/v>-5,\qquad
+ \psi'(v)>1/v^2>9.
+\]
+Here \(\psi(1)=-\gamma>-1\). Consequently
+\(E'(v)>9e^{-5}>1/27\), using \(e<3\).
+Subtraction gives the announced strict bound, since
+\(1/27-1/125=98/3375\). The values of \(u,d\) are realized by
+the stated positive \(s,t,x\), and \(du/dx=1\) at fixed shifts.
+\end{proof}
+
+\paragraph{Complete monotonicity.}
+The positive derivative in part~2 already refutes the universal
+statement of~\cite[Open Problem~1]{QGC}. Failure is not confined to
+the gaps where the first two derivatives fail. At \(d=1\) the
+function \(p(v)=e^{\psi(v)}-v+1/2\) satisfies
+\(F_1(u)=p(u+1/2)\). This is the Qi--Mortici defect
+\(Q(x)=e^{\psi(x+1)}-x\) up to a translation and addition of a
+constant~\cite[Section~1.1]{QM}:
+\[
+ Q(x)=F_1(x+1/2)+1/2\qquad (x>-1/2).
+\]
+TrureTuring~\cite{TT} already gives strict derivative
+violations of arbitrarily high order for that defect, including at
+a fixed positive point. The following short form of the analytic
+argument explains the obstruction at the boundary.
+
+If \(p\) were completely monotone on a tail, take \(v_0\) on that
+tail. The holomorphic extension of \(p\) to \(\operatorname{Re}v>0\)
+makes the Taylor expansion at \(v_0\) converge for \(0<v<v_0\).
+For every \(k\ge0\),
+\[
+ (-1)^k p^{(k)}(v)
+ =\sum_{j\ge0}
+   \frac{(-1)^{k+j}p^{(k+j)}(v_0)}{j!}(v_0-v)^j .
+\]
+All terms on the right would be nonnegative. It follows that \(p\)
+would be completely monotone on the entire positive axis.
+But \(p''(v)=E''(v)>0\), and \(p''(v)\to0\) as \(v\downarrow0\)
+because \(E(v)=e^{-1/v}e^{\psi(1+v)}\). A positive nonincreasing
+function cannot have that limit at its left endpoint. Thus \(F_1\)
+is not completely monotone even on a tail. Some signed derivative
+has a strict negative value at a positive \(u\). Smooth dependence
+of the same derivative at that \(u\) on \(d>0\) gives an
+\(\varepsilon>0\) for which every \(1<d<1+\varepsilon\) also fails
+complete monotonicity. This continuity consequence does not
+classify the remaining gaps.
+
+\paragraph{Lean companion.}
+The \href{https://github.com/SS-SCX/math-results/blob/main/gautschi-midpoint.zip}{Lean archive}
+uses Mathlib's real gamma function and defines the digamma function as
+the derivative of its logarithm. Its main theorem,
+\texttt{full\_midpoint\_shape}, gives positivity and decay
+for every positive gap, the strict first- and second-derivative signs
+for \(d\ge1\), and the endpoint slope, the shape exclusions and an
+interior maximum for \(0<d<1\). The archive also checks the change of
+variables and the rational counterexamples in the original parameters.
+It does not formalize the separate higher-order results at \(d=1\)
+and for gaps immediately above it.
+
+The \href{https://github.com/SS-SCX/math-results/blob/main/verification/gautschi-midpoint.log}{archived replay log}
+records a check of seven modules with Lean 4.19.0. This revision uses
+that record and does not report a new Lean run.
+
+\paragraph{Author contributions and use of generative AI.}
+I guided the research, suggested ways to approach the problem, and reviewed the full proof. I also proposed revisions to clarify the motivation behind the key constructions. Generative AI developed the core argument and assisted with drafting and formalization.
+
+\begin{thebibliography}{9}
+
+\bibitem{EGP}
+N.~Elezovi\'c, C.~Giordano and J.~Pe\v{c}ari\'c,
+The best bounds in Gautschi's inequality,
+\emph{Math.\ Inequal.\ Appl.} \textbf{3} (2000), no.~2, 239--252.
+\href{https://files.ele-math.com/articles/mia-03-26.pdf#page=13}
+     {Publisher PDF, p.~251}.
+
+\bibitem{QGC}
+F.~Qi, B.-N.~Guo and C.-P.~Chen,
+The best bounds in Gautschi--Kershaw inequalities,
+\emph{Math.\ Inequal.\ Appl.} \textbf{9} (2006), no.~3, 427--436.
+\href{https://files.ele-math.com/articles/mia-09-41.pdf#page=8}
+     {Publisher PDF, p.~434}.
+
+\bibitem{CMZ}
+Y.-C.~Chen, T.~Mansour and Q.~Zou,
+On the complete monotonicity of quotient of gamma functions,
+\emph{Math.\ Inequal.\ Appl.} \textbf{15} (2012), 395--402.
+\href{https://files.ele-math.com/articles/mia-15-33.pdf#page=2}
+     {Publisher PDF, p.~396}.
+
+\bibitem{QM}
+F.~Qi and C.~Mortici,
+Some inequalities for the trigamma function in terms of the
+digamma function,
+\emph{Appl.\ Math.\ Comput.} \textbf{271} (2015), 502--511.
+\href{https://arxiv.org/pdf/1503.03020v1#page=2}
+     {Preprint, Section~1.1}.
+
+\bibitem{TT}
+TrureTuring, \emph{Refutation of the Qi--Guo exp--digamma
+complete-monotonicity conjecture}, 2026.
+\href{https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Analytic/QiGuoExpDigamma/Refutation.html}{Proof blueprint} and
+\href{https://github.com/the-omega-institute/trureturing/blob/131bffa85f7409708215064b652bafc68b95fcdb/D5/S3/Analytic/QiGuoExpDigamma/Refutation.lean}{pinned source}.
+
+\bibitem{DLMF}
+NIST Digital Library of Mathematical Functions,
+\href{https://dlmf.nist.gov/5}{Chapter~5}, especially the
+digamma recurrence, the asymptotic formula (5.11.2), and the
+trigamma series (5.15.1).
+
+\end{thebibliography}
+\end{document}
+
