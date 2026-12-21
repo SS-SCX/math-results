@@ -65,7 +65,7 @@ Generative AI developed the mathematical argument and drafted this note. A separ
 
 ## Verification scope and downloadable material
 
-The full proof was independently reviewed. Lean checks the circle-reflection fiber bound, the even-m noncentral branch, and both parities for a centered extra point lying outside the finite hull of the other vertices. The odd noncentral branch, odd strictness and equality remain outside Lean.
+The full proof was independently reviewed. Lean checks even noncentral and both centered branches, odd nonregular bases, and regular odd bases with an off-axis extra point. The regular axial case is reduced to an exact count of pins seeing a new distance; the general geometric count for that case is not in Lean.
 
 - [Centered and even branches](fishburn-centered-even.lean) and [observed log](fishburn-centered-even.log)
 - [Earlier even branch](fishburn.lean) and [observed log](fishburn.log)
@@ -73,3 +73,7 @@ The full proof was independently reviewed. Lean checks the circle-reflection fib
 Toolchain of the observed Lean replay: Lean 4.19.0; Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The archived logs are not assertions of a new replay during this Git commit.
 
 The proof arguments, code, and drafting in this collection were developed with generative AI. Independent AI reviewers and, where stated, exact replays checked the recorded claims. This is a research archive, not peer review or a claim of publication priority.
+
+## Odd-base Lean extension
+
+The [combined module](fishburn-odd-regular-and-nonregular.lean) and its [observed replay log](fishburn-odd-regular-and-nonregular.log) verify the rotation/reflection count, the strict bound for odd nonregular root polygons, and the strict bound for regular odd polygons with an off-axis additional point. The axial reduction computes the sum in terms of the number of original pins gaining a new distance, closing the case of three old points. It does not prove the general geometric axial count for five or more old points. The independent classical proof above covers that remaining case.

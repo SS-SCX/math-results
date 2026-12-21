@@ -1,0 +1,25 @@
+<stdin>:992:4: warning: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'DragonConcrete.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonConcrete.junction_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonConcrete.junction_of_six_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonConcrete.traversal_simple_of_six_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonConcrete.traversal_simple_in_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'root860_0' depends on axioms: [propext]
+'root860_1' depends on axioms: [propext]
+'root860_2' depends on axioms: [propext]
+'root860_4' depends on axioms: [propext]
+'root860_5' depends on axioms: [propext]
+'DragonConcrete.traversal_simple_first_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- full-interval reduction run ---
+<stdin>:992:4: warning: 'congr 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'DragonConcrete.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonConcrete.junction_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonConcrete.junction_of_six_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonConcrete.traversal_simple_of_six_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonConcrete.traversal_simple_in_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonConcrete.traversal_simple_full_interval_of_verified_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
