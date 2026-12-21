@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+ce3efa9c26877b9d6c7416e0c245d795c2e6d23a3e464f4cc5977f0cd448536a  -
+'BremontFiniteTransform.single_ratio_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BremontFiniteTransform.single_ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BremontFiniteTransform.product_ratio_eq_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BremontFiniteTransform.product_ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BremontFiniteTransform.actual_defect_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BremontFiniteTransform.product_ratio_exp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BremontFiniteTransform.product_ratio_tendsto_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BremontFiniteTransform.complement_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BremontFiniteTransform.complement_factor_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BremontFiniteTransform.complement_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BremontFiniteTransform.complement_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]

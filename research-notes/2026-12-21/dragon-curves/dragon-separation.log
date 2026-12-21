@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+abcf244f837d6baba25015dc0d499d3d21ca50477289360e3bd227d9788f9c7e  -
+'DragonGeometryBridge.cross_same_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonGeometryBridge.cross_segment_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonGeometryBridge.strict_interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonGeometryBridge.segment_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonGeometryBridge.disk_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonGeometryBridge.disk_separated_integral_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DragonGeometryBridge.certificate_all_stages' depends on axioms: [propext, Classical.choice, Quot.sound]

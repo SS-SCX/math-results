@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+0c02a546be0aa381c9959c0e0b4a7930e8bb00571a90154b6fc3fc2d7c3a7517  -
+'GalvinSharpeTerminal.endpoint_gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GalvinSharpeTerminal.endpoint_ratio_le_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GalvinSharpeTerminal.endpoint_ratio_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GalvinSharpeTerminal.factor_gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GalvinSharpeTerminal.inverse_square_slack_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GalvinSharpeTerminal.factor_le_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GalvinSharpeTerminal.factor_eq_cast_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GalvinSharpeTerminal.normalized_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GalvinSharpeTerminal.normalized_step_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GalvinSharpeTerminal.reverse_coefficients_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GalvinSharpeTerminal.reverse_coefficients_step_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+9a2244c92347e4af51e5587567b7c2ca86cf2876bb7c4c38186a679b47de8da5  -
+'NandakumarLayerCake.point_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NandakumarLayerCake.finite_layer_cake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NandakumarLayerCake.layer_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NandakumarLayerCake.layer_compare_strict_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NandakumarLayerCake.layer_compare_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NandakumarLayerCake.path_threshold_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NandakumarLayerCake.path_upper_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NandakumarLayerCake.path_layer_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NandakumarLayerCake.major_axis_stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NandakumarLayerCake.major_axis_stretch_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

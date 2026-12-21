@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+81048930ce5b1f00686d7f19969fd7cc5bc22988b0794fad6338bcc870d7f36b  -
+'LanOuimetSun.weighted_rpow_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LanOuimetSun.rpow_finset_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LanOuimetSun.gauge_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LanOuimetSun.mixed_integral_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LanOuimetSun.mixed_integral_normalized_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]

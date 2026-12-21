@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+'DrivasRetakhSlices.mem_identical' depends on axioms: [propext, Quot.sound]
+'DrivasRetakhSlices.mem_exactlyTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DrivasRetakhSlices.card_identical' depends on axioms: [propext, Quot.sound]
+'DrivasRetakhSlices.card_exactlyTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DrivasRetakhSlices.uniform_identical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DrivasRetakhSlices.uniform_exactlyTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DrivasRetakhSlices.saddle_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DrivasRetakhSlices.saddle_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DrivasRetakhSlices.saddle_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

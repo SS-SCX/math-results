@@ -1,0 +1,16 @@
+Try this: ring_nf
+'BesselPhase.t_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.j_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.h_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.r_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.first_contact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.sharp_threshold_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.j_pos_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.j_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.unique_zero_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.j_subcritical_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.quotient_increases_where_J_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.j_plateau_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.j_infinity_from_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselPhase.quotient_unique_turn_of_J_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0.

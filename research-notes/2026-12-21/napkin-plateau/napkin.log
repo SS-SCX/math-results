@@ -1,0 +1,17 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+6c27fd5d379865bfa4c6966e4cc9ff72cf07a75c631309dd97ec736515da6f12  -
+'SparseNapkinRenewal.block_identities' depends on axioms: [propext]
+'SparseNapkinRenewal.block_prefix_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.geom_probability_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.geom_mean_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.conditional_seat_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.exact_weighted_seat_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.exact_weighted_skip_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.exact_weighted_reward_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.exact_weighted_active_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.threshold_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.reward_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.fair_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.budget_ratio_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.budget_excess_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseNapkinRenewal.budget_reward_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]

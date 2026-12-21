@@ -61,3 +61,7 @@ Read the README in each archive. Most bundles use Lean 4.19.0 and pin a Mathlib 
 ## Attribution
 
 The linked papers give the relevant prior work and disclosures. Generative AI contributed to mathematical arguments, drafting and formalization in this collection. Original source notices and third-party license files are retained where present. This index does not assert a blanket license or a historical priority claim.
+
+## Recent research notes
+
+- [21 December 2026 research batch](research-notes/2026-12-21/): proof notes, exact computation certificates, and scoped Lean sources and replay logs.

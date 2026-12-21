@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+9eead32488c5eeec319926893da1fed6c4866bca840557f4846542688efec97f  -
+'FishburnCircular.dot_cross_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FishburnCircular.eq_of_same_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FishburnCircular.reflect_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FishburnCircular.reflect_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FishburnCircular.reflect_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FishburnCircular.reflect_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FishburnCircular.same_circle_equal_distance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FishburnCircular.circle_fiber_card_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FishburnCircular.circle_card_le_twice_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FishburnCircular.circle_old_pin_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FishburnCircular.one_circular_exception_even' depends on axioms: [propext, Classical.choice, Quot.sound]

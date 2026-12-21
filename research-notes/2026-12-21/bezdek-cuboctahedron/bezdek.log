@@ -1,0 +1,14 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+86d70b0773ef854c9d155e45b69a5b2976ade6472b9de102767ea0fc8c805600  -
+'CuboctaVertexIndex.C_as_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.Q_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.distinct_difference_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.Q_difference_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.circumscribes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.inner_point_mem_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.inner_point_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.atom_in_scaled_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.indexed_gauge_sum_le_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.enclosure_gauge_sum_le_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.vertex_index_le_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuboctaVertexIndex.vertex_index_ne_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
