@@ -13,7 +13,7 @@ Run `node certificate.js`. It checks 10,680 decisions, with maximum depth 17, an
 
 ## Verification scope and downloadable material
 
-Independent exact integer replay of all 40 cells and 10,680 decisions. Lean checks the coefficient-to-sign bridge, invariant disk, separation predicates and synchronized-tree induction. These Lean files do not check the complete concrete tree.
+All 10,680 decisions pass independent exact integer replay and Lean’s executable evaluator. Lean kernel proofs are recorded for 201 of 240 root checks, covering 2,221 nodes. The kernel checks the bridge to the actual recursive junction conditional on the six root checks; the entire numerical interval is not yet a kernel theorem.
 
 - [dragon-bernstein.lean](dragon-bernstein.lean) and [observed log](dragon-bernstein.log)
 - [dragon-separation.lean](dragon-separation.lean) and [observed log](dragon-separation.log)
@@ -21,3 +21,9 @@ Independent exact integer replay of all 40 cells and 10,680 decisions. Lean chec
 Toolchain of the observed Lean replay: Lean 4.19.0; Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The archived logs are not assertions of a new replay during this Git commit.
 
 The proof arguments, code, and drafting in this collection were developed with generative AI. Independent AI reviewers and, where stated, exact replays checked the recorded claims. This is a research archive, not peer review or a claim of publication priority.
+
+## Additional Lean verification of the concrete checker
+
+- [Complete executable replay](DragonConcreteEval.lean) and [observed output](DragonConcreteEval.log): the empty failure list checks all 240 root trees and six extra right-endpoint checks. The stage counts are in [this table](DragonConcreteNodeCounts.tsv). This run uses `#eval`: a successful executable check does not itself create a theorem in the kernel.
+- [Concrete proof batch](DragonConcreteKernelShort.lean) and [one additional root](DragonConcreteKernel860Root3.lean): `decide +kernel` accepted all roots of indices 0, 1, 2, 4 and 5 for cells 860 through 899, plus index 3 of cell 860. Exactly 201 distinct root proofs cover 2,221 decision nodes. See the [recorded log tail](DragonConcreteKernelShort.log) and [isolated-root log](DragonConcreteKernel860Root3.log). The log tail does not contain every printed declaration.
+- [Semantic bridge](DragonConcreteSemantic.lean) and [observed log](DragonConcreteSemantic.log): `DragonConcrete.check_sound` connects the exact integer Boolean checker to the synchronized geometric separator. `DragonConcrete.junction_of_six_checks` checks the actual complex recursive polygon junction under the stated numerical bounds and six successful root hypotheses. This is conditional and is not the unconditional full-interval theorem.
