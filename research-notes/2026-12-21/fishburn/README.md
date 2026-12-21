@@ -65,7 +65,7 @@ Generative AI developed the mathematical argument and drafted this note. A separ
 
 ## Verification scope and downloadable material
 
-The full proof was independently reviewed. Lean checks even noncentral and both centered branches, odd nonregular bases, and regular odd bases with an off-axis extra point. The regular axial case is reduced to an exact count of pins seeing a new distance; the general geometric count for that case is not in Lean.
+The complete one-cocircular-exception inequality is Lean-verified for arbitrary positive circle radius and center, all orders n≥3, and finite extreme configurations. The formal result also proves strictness for a noncentral extra point when the circular base has odd size at least five. This is not the unrestricted Fishburn conjecture or an equality classification.
 
 - [Centered and even branches](fishburn-centered-even.lean) and [observed log](fishburn-centered-even.log)
 - [Earlier even branch](fishburn.lean) and [observed log](fishburn.log)
@@ -77,3 +77,9 @@ The proof arguments, code, and drafting in this collection were developed with g
 ## Odd-base Lean extension
 
 The [combined module](fishburn-odd-regular-and-nonregular.lean) and its [observed replay log](fishburn-odd-regular-and-nonregular.log) verify the rotation/reflection count, the strict bound for odd nonregular root polygons, and the strict bound for regular odd polygons with an off-axis additional point. The axial reduction computes the sum in terms of the number of original pins gaining a new distance, closing the case of three old points. It does not prove the general geometric axial count for five or more old points. The independent classical proof above covers that remaining case.
+
+## End-to-end Lean verification
+
+The [standalone source](FishburnOneCircularException.lean) contains the endpoint `FishburnCircular.fishburn_one_circular_exception` and the [observed clean replay](FishburnOneCircularException.log) records 103 standard-axiom audits. This endpoint applies to the actual pinned distances of an arbitrary finite configuration: at least two points on a circle of positive radius, one additional distinct point, and every point outside the convex hull of the other points. It proves the sum bound for all orders, with no case excluded. The formal strictness endpoint additionally requires the extra point not to be the center and the circular base to have odd size at least five; no equality classification is claimed. The earlier branch files above are retained as milestones.
+
+Exact UTF-8 source SHA-256: `c100a421440ec210b25626f6a76503d2aac05dc665c4ea548f1c77aa8f7907e6`. Replay with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`.
