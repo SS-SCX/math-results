@@ -65,9 +65,10 @@ Generative AI developed the mathematical argument and drafted this note. A separ
 
 ## Verification scope and downloadable material
 
-The full proof was independently reviewed. Lean checks the exact circle-reflection fiber bound and the entire even-m, noncentral branch, not the odd or centered branches.
+The full proof was independently reviewed. Lean checks the circle-reflection fiber bound, the even-m noncentral branch, and both parities for a centered extra point lying outside the finite hull of the other vertices. The odd noncentral branch, odd strictness and equality remain outside Lean.
 
-- [fishburn.lean](fishburn.lean) and [observed log](fishburn.log)
+- [Centered and even branches](fishburn-centered-even.lean) and [observed log](fishburn-centered-even.log)
+- [Earlier even branch](fishburn.lean) and [observed log](fishburn.log)
 
 Toolchain of the observed Lean replay: Lean 4.19.0; Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The archived logs are not assertions of a new replay during this Git commit.
 
