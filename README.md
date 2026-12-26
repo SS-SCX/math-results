@@ -64,6 +64,14 @@ The linked papers give the relevant prior work and disclosures. Generative AI co
 
 ## Recent research notes
 
+- [Brasco generalized Cheeger equality](papers/brasco-convex-cheeger.md): Complete convex-domain equality classification and square counterexamples. Not Lean-verified or peer-reviewed.
+- [Bogosel polygonality conjecture](papers/bogosel-nonpolygonality.md): Counterexample and near-full-area nonpolygonality for every noncircular regular C² strictly convex planar container. Not Lean-verified or peer-reviewed.
+- [Sharp planar torsion-gradient bound](papers/torsion-circumradius-sharp.md): Exact optimization at fixed circumradius and uniqueness; numerical approximation not interval-certified. Not Lean-verified or peer-reviewed.
+- [Nonsymmetric inertia Mahler](papers/inertia-mahler-planar-partial.md): All planar convex quadrilaterals and sharp local triangle stability, not the general conjecture. Not Lean-verified or peer-reviewed.
+- [Ten-triangle translation cover](papers/pentagon-ten-triangle-cover.md): Rhombus reformulation, local optimality and centered-symmetric optimum; unrestricted optimum remains open. Not Lean-verified or peer-reviewed.
+- [Shallit shifted Hankel determinants](papers/shallit-hankel-parity-partial.md): Infinite odd-valued orders and quantitative next-order bound for each fixed shift; not all determinants. Not Lean-verified or peer-reviewed.
+- [Shallit CFG separation](papers/shallit-cfg-separation-partial.md): Restricted sparse-run and cyclic-shift word classes; general separation question remains open. Not Lean-verified or peer-reviewed.
+
 - [Hawkins random-prime additive representation theorem](papers/hawkins-random-goldbach.md): almost-sure first- and second-order asymptotics for the number of unordered distinct pair representations; complete mathematical argument, not Lean-verified or peer-reviewed. Historical prize eligibility unconfirmed.
 
 - [21 December 2026 research batch](research-notes/2026-12-21/): proof notes, exact computation certificates, and scoped Lean sources and replay logs.
