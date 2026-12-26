@@ -64,4 +64,6 @@ The linked papers give the relevant prior work and disclosures. Generative AI co
 
 ## Recent research notes
 
+- [Hawkins random-prime additive representation theorem](papers/hawkins-random-goldbach.md): almost-sure first- and second-order asymptotics for the number of unordered distinct pair representations; complete mathematical argument, not Lean-verified or peer-reviewed. Historical prize eligibility unconfirmed.
+
 - [21 December 2026 research batch](research-notes/2026-12-21/): proof notes, exact computation certificates, and scoped Lean sources and replay logs.
