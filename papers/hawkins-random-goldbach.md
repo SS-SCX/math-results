@@ -112,4 +112,4 @@ This is a mathematical proof for the Hawkins probability model, not for the usua
 - D. Hawkins, *The random sieve*, Mathematics Magazine **31** (1958), 1–3.
 - W. Neudecker and D. Williams, [The “Riemann hypothesis” for the Hawkins random sieve](https://www.numdam.org/article/CM_1974__29_2_197_0.pdf), Compositio Mathematica **29** (1974), 197–200.
 - [Chance News 9.08](https://chance.dartmouth.edu/chance_news/recent_news/chance_news_9.08.html), July–August 2000, item 16.
-- T. Rivoal, [On the distribution of Hawkins' random “primes”](https://rivoal.perso.math.cnrs.fr/articles/randomsieve.pdf), Journal de Théorie des Nombres de Bordeaux **20** (2008), 799–808.
+- T. Rivoal, [On the distribution of Hawkins' random “primes”](https://rivoal.perso.math.cnrs.fr/articles/randomsieve.pdf), Journal de Théorie des Nombres de Bordeaux **20** (2008), 799–809.
