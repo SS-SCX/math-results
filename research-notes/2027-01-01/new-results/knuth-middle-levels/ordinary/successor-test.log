@@ -1,0 +1,16 @@
+2381 successor.cpp
+559d99a507cabaf9901555668041adb637625ef3e95f1a46f799626a3d5bcebe  successor.cpp
+7c9163d190338a124c3f33548821101216406c577b6d52fe48ccae70ecd09c3e  reference.cpp
+g++ (Debian 14.2.0-19) 14.2.0
+1 words 6 trees 1 shorter_orbits 1 pulls 0 OK
+2 words 20 trees 1 shorter_orbits 1 pulls 0 OK
+3 words 70 trees 2 shorter_orbits 2 pulls 1 OK
+4 words 252 trees 3 shorter_orbits 2 pulls 2 OK
+5 words 924 trees 6 shorter_orbits 3 pulls 5 OK
+6 words 3432 trees 14 shorter_orbits 5 pulls 13 OK
+7 words 12870 trees 34 shorter_orbits 6 pulls 33 OK
+8 words 48620 trees 95 shorter_orbits 10 pulls 94 OK
+9 words 184756 trees 280 shorter_orbits 18 pulls 279 OK
+10 words 705432 trees 854 shorter_orbits 27 pulls 853 OK
+11 words 2704156 trees 2694 shorter_orbits 43 pulls 2693 OK
+12 words 10400600 trees 8714 shorter_orbits 88 pulls 8713 OK

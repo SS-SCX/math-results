@@ -1,0 +1,5 @@
+PASS infinite extension certificate for 010201202101201020120210: 2304 short squares excluded
+PASS infinite extension certificate for 01021201021: 484 short squares excluded
+PASS lex certificate: all smaller choices and finite DFS (26 nodes)
+PASS all eight explicit left obstructions
+PASS repeated first-occurrence prefixes for morphism addendum
